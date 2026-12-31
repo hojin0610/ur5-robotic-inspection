@@ -1,0 +1,307 @@
+{
+  "experiment": "Exp1 same-camera-pose IK branch enumeration",
+  "source_stage": "<archive>/inspection_exp1_samepose_20261031/scene/0521_1.usda",
+  "reference_camera_world": {
+    "position_m": [
+      0.1001756891745473,
+      0.5497530841446108,
+      1.0701368637601738
+    ],
+    "rotation_xyzw": [
+      5.413001283507448e-06,
+      2.593358618274415e-05,
+      0.978688054260843,
+      0.20535260345384898
+    ]
+  },
+  "reference_consistency_check": {
+    "pos_err_m": 0.0,
+    "rot_err_deg": 5.697955346086899e-15
+  },
+  "position_tolerance_m": 0.001,
+  "rotation_tolerance_deg": 0.1,
+  "light_az_el_deg": [
+    270.0,
+    30.0
+  ],
+  "target_top_corners_world_m": [
+    [
+      0.05509136390058364,
+      0.4931730758008419,
+      0.7892361100188767
+    ],
+    [
+      0.05509136390058364,
+      0.6068274180324658,
+      0.7892361100188767
+    ],
+    [
+      0.14490832707169254,
+      0.4931730758008419,
+      0.7892361100188767
+    ],
+    [
+      0.14490832707169254,
+      0.6068274180324658,
+      0.7892361100188767
+    ]
+  ],
+  "target_bbox_world_m": {
+    "min": [
+      0.05509136390058364,
+      0.4931730758008419,
+      0.7507647399433388
+    ],
+    "max": [
+      0.14490832707169254,
+      0.6068274180324658,
+      0.7892361100188767
+    ]
+  },
+  "joint_order": [
+    "shoulder_pan_joint",
+    "shoulder_lift_joint",
+    "elbow_joint",
+    "wrist_1_joint",
+    "wrist_2_joint",
+    "wrist_3_joint"
+  ],
+  "n_seeds": 2002,
+  "n_converged": 1923,
+  "n_distinct_branches": 8,
+  "proxy_note": "geometric capsule proxies only; rendered semantic-mask metrics in Isaac Sim are the ground truth",
+  "branches": [
+    {
+      "q_rad": [
+        2.727944559412306,
+        -1.071591773805627,
+        1.199053762490719,
+        1.4433872913993107,
+        1.5707963267948966,
+        4.7691608242410555e-17
+      ],
+      "q_deg": [
+        156.29971,
+        -61.39768599999999,
+        68.70072000000002,
+        82.7,
+        90.0,
+        2.7325278704814547e-15
+      ],
+      "pos_err_m": 0.0,
+      "rot_err_deg": 2.5389522078372585e-15,
+      "joint_limits_ok": true,
+      "cluster_members": 205,
+      "joint_distance_to_B1_rad": 4.7691608242410555e-17,
+      "capsule_self_collision_loss": 0.008483505644226036,
+      "proxy_self_occlusion_hinge": 0.0,
+      "proxy_robot_shadow_hinge": 0.0,
+      "proxy_predicts_occlusion": false,
+      "proxy_predicts_shadow": false,
+      "branch_id": "br0"
+    },
+    {
+      "q_rad": [
+        2.727944559412306,
+        0.0726999277479185,
+        -1.1990537624907194,
+        2.6972031148272033,
+        1.5707963267948966,
+        8.153973379523325e-17
+      ],
+      "q_deg": [
+        156.29971,
+        4.165399030861754,
+        -68.70072000000003,
+        154.5383549691383,
+        90.0,
+        4.671882609087111e-15
+      ],
+      "pos_err_m": 2.486410087150353e-16,
+      "rot_err_deg": 1.97322610313189e-15,
+      "joint_limits_ok": true,
+      "cluster_members": 216,
+      "joint_distance_to_B1_rad": 2.938090760799447,
+      "capsule_self_collision_loss": 0.003744891671810663,
+      "proxy_self_occlusion_hinge": 0.0005783690327513559,
+      "proxy_robot_shadow_hinge": 0.000702385687680689,
+      "proxy_predicts_occlusion": true,
+      "proxy_predicts_shadow": true,
+      "branch_id": "br1"
+    },
+    {
+      "q_rad": [
+        0.017984893163817805,
+        -2.0700007407950247,
+        -1.1990527976331846,
+        1.6982090945844326,
+        -1.5708185616795423,
+        0.4316330500855785
+      ],
+      "q_deg": [
+        1.0304584732804465,
+        -118.6023060365088,
+        -68.70066471773546,
+        97.30021385042082,
+        -90.00127396504816,
+        24.730752068262525
+      ],
+      "pos_err_m": 2.482534153247273e-16,
+      "rot_err_deg": 6.17746426518495e-15,
+      "joint_limits_ok": true,
+      "cluster_members": 174,
+      "joint_distance_to_B1_rad": 4.920630272694415,
+      "capsule_self_collision_loss": 0.008483479813318519,
+      "proxy_self_occlusion_hinge": 0.0,
+      "proxy_robot_shadow_hinge": 0.0,
+      "proxy_predicts_occlusion": false,
+      "proxy_predicts_shadow": false,
+      "branch_id": "br2"
+    },
+    {
+      "q_rad": [
+        2.7279445883145987,
+        -1.513799744508177,
+        1.7742934319956412,
+        -1.831236997712193,
+        -1.5707965016389263,
+        -3.1415925614068225
+      ],
+      "q_deg": [
+        156.29971165597937,
+        -86.73433638830086,
+        101.65952527113238,
+        -104.92215125711664,
+        -90.00001001782498,
+        -179.99999471830483
+      ],
+      "pos_err_m": 2.5438405243138006e-16,
+      "rot_err_deg": 1.395076281439052e-14,
+      "joint_limits_ok": true,
+      "cluster_members": 294,
+      "joint_distance_to_B1_rad": 5.566760469349973,
+      "capsule_self_collision_loss": 0.0006426224999999809,
+      "proxy_self_occlusion_hinge": 0.0,
+      "proxy_robot_shadow_hinge": 0.0,
+      "proxy_predicts_occlusion": false,
+      "proxy_predicts_shadow": false,
+      "branch_id": "br3"
+    },
+    {
+      "q_rad": [
+        0.017984922066110503,
+        -1.6277931849542129,
+        -1.774294346231722,
+        -1.3103496295290529,
+        1.5708183868353727,
+        -2.709959637883994
+      ],
+      "q_deg": [
+        1.0304601292598363,
+        -93.26567941803461,
+        -101.65957765300129,
+        -75.07750345854572,
+        90.00126394721516,
+        -155.26924990155374
+      ],
+      "pos_err_m": 1.3877787807814457e-17,
+      "rot_err_deg": 1.1674350360221034e-14,
+      "joint_limits_ok": true,
+      "cluster_members": 285,
+      "joint_distance_to_B1_rad": 5.605442755981327,
+      "capsule_self_collision_loss": 0.0006426224999999801,
+      "proxy_self_occlusion_hinge": 0.0,
+      "proxy_robot_shadow_hinge": 0.0,
+      "proxy_predicts_occlusion": false,
+      "proxy_predicts_shadow": false,
+      "branch_id": "br4"
+    },
+    {
+      "q_rad": [
+        2.7279445883145987,
+        0.16219889059909742,
+        -1.7742934319956414,
+        0.04135123117181555,
+        -1.5707965016389263,
+        -3.1415925614068225
+      ],
+      "q_deg": [
+        156.29971165597937,
+        9.293311873032447,
+        -101.6595252711324,
+        2.3692510238148405,
+        -90.00001001782498,
+        -179.99999471830483
+      ],
+      "pos_err_m": 2.498001805406602e-16,
+      "rot_err_deg": 6.689536775263913e-15,
+      "joint_limits_ok": true,
+      "cluster_members": 264,
+      "joint_distance_to_B1_rad": 5.662856821275274,
+      "capsule_self_collision_loss": 0.0006957725164531298,
+      "proxy_self_occlusion_hinge": 0.00017070599909724192,
+      "proxy_robot_shadow_hinge": 0.00042057014611159233,
+      "proxy_predicts_occlusion": true,
+      "proxy_predicts_shadow": true,
+      "branch_id": "br5"
+    },
+    {
+      "q_rad": [
+        0.01798492206611051,
+        2.9793926644923836,
+        1.7742943462317218,
+        3.10024644292008,
+        1.5708183868353724,
+        -2.709959637883994
+      ],
+      "q_deg": [
+        1.0304601292598368,
+        170.70662518765047,
+        101.65957765300128,
+        177.63103662976667,
+        90.00126394721515,
+        -155.26924990155374
+      ],
+      "pos_err_m": 3.1401849173675503e-16,
+      "rot_err_deg": 8.322803604895497e-15,
+      "joint_limits_ok": true,
+      "cluster_members": 297,
+      "joint_distance_to_B1_rad": 5.845880718248191,
+      "capsule_self_collision_loss": 0.0006957679556670965,
+      "proxy_self_occlusion_hinge": 9.931875701818603e-05,
+      "proxy_robot_shadow_hinge": 9.387312960145628e-05,
+      "proxy_predicts_occlusion": true,
+      "proxy_predicts_shadow": true,
+      "branch_id": "br6"
+    },
+    {
+      "q_rad": [
+        0.017984893163817767,
+        3.0688937730057084,
+        1.1990527976331848,
+        0.44439429269691627,
+        -1.5708185616795423,
+        0.43163305008557834
+      ],
+      "q_deg": [
+        1.0304584732804443,
+        175.8346609672064,
+        68.70066471773548,
+        25.461917411234683,
+        -90.00127396504816,
+        24.730752068262515
+      ],
+      "pos_err_m": 2.220446049250313e-16,
+      "rot_err_deg": 7.081421913407328e-15,
+      "joint_limits_ok": true,
+      "cluster_members": 188,
+      "joint_distance_to_B1_rad": 5.961672597930463,
+      "capsule_self_collision_loss": 0.003745057672728355,
+      "proxy_self_occlusion_hinge": 0.0005868719464955564,
+      "proxy_robot_shadow_hinge": 0.0,
+      "proxy_predicts_occlusion": true,
+      "proxy_predicts_shadow": false,
+      "branch_id": "br7"
+    }
+  ]
+}

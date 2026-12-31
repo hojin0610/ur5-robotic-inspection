@@ -1,0 +1,53 @@
+{
+  "target": "C5 (paper target)",
+  "shape": "UNCHANGED original mesh (YCB 008_pudding_box)",
+  "mesh_path": "/ur5/Cube/_08_pudding_box",
+  "local_bbox_extent_m_before": [
+    0.113654,
+    0.089817,
+    0.038471
+  ],
+  "local_bbox_extent_m_after_C5": [
+    0.113654,
+    0.089817,
+    0.038471
+  ],
+  "world_bbox_corner_maxdiff_m": 0.0,
+  "scale_xformop": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "semantic_label": "target_cube",
+  "orig_material_path": "/ur5/Cube/Looks/OmniPBR",
+  "removed_map": "Materials/Textures/008_pudding_box_COLOR.png",
+  "c5_material": {
+    "name": "C5_painted_steel_blue",
+    "diffuseColor_linear": [
+      0.3,
+      0.34,
+      0.4
+    ],
+    "roughness": 0.5,
+    "metallic": 0.15,
+    "shader": "UsdPreviewSurface",
+    "textures": "none (brand diffuse_texture removed)",
+    "colorspace": "linear (UsdPreviewSurface diffuseColor)"
+  },
+  "c5_material_path": "/World/Looks/C5_painted_steel_blue",
+  "material_only_change_confirmed": true,
+  "original_scene_preserved": "<archive>/inspection_exp4_ablation_20261102/scene/0521_1.usda",
+  "c5_separate_version": "<archive>/inspection_exp4geom_20261105/scene/c5_target_override.usda",
+  "preview_source": "results/target_candidates/C5_painted_steel_blue.png (approved)",
+  "c5_scene_verify": {
+    "opens": true,
+    "bound_material": "/World/Looks/C5_painted_steel_blue",
+    "local_extent_m": [
+      0.113654,
+      0.089817,
+      0.038471
+    ],
+    "mesh_present": true,
+    "robot_present": true
+  }
+}

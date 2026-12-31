@@ -1,0 +1,9 @@
+# Analyses, geometric evaluation (cached meshes) and figure data panels.
+# Versions as bundled with Isaac Sim 6.0.1 (python.sh), which was used for all runs.
+numpy==2.3.1
+scipy==1.17.0
+matplotlib==3.10.8
+pillow>=10
+
+# Rendering, USD access (pxr) and PhysX checks need NVIDIA Isaac Sim 6.0.1 (standalone install,
+# https://docs.isaacsim.omniverse.nvidia.com) and an RTX GPU; run those scripts with $ISAAC_SIM/python.sh.

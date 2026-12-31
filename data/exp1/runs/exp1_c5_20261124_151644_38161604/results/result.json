@@ -1,0 +1,1061 @@
+{
+  "run_id": "exp1_c5_20261124_151644_38161604",
+  "experiment": "Exp1 same-camera-pose IK branch enumeration",
+  "started_utc": "2026-11-24T06:16:44.055562+00:00",
+  "source_stage": "<archive>/inspection_exp1_samepose_20261031/scene/0521_1.usda",
+  "reference_camera_world_xyzw": [
+    0.1001756891745473,
+    0.5497530841446108,
+    1.0701368637601738,
+    5.413001283507448e-06,
+    2.593358618274415e-05,
+    0.978688054260843,
+    0.20535260345384898
+  ],
+  "light_az_el_deg": [
+    270.0,
+    30.0
+  ],
+  "preregistered": {
+    "position_tol_m": 0.001,
+    "rotation_tol_deg": 0.1,
+    "joint_tol_rad": 0.002,
+    "darken_threshold_linear": 0.03,
+    "occlusion_free_visible_ratio": 0.99,
+    "shadow_free_darkening_ratio": 0.01,
+    "repeat_noise_p99_limit_linear": 0.01,
+    "repeat_mask_min_iou": 0.99,
+    "darkening_threshold_method": "adaptive tau = max(0.03, 3*repeat_noise_p99); fixed 0.03 and a 0.03-0.15 sweep also reported",
+    "metric_valid_definition": "deterministic semantic-mask geometry (IoU>=0.99) + camera/PhysX-USD/joint/exposure gates; luminance noise absorbed by 3-sigma tau and reported via repeat_noise_within_0p01",
+    "occlusion_source": "deterministic semantic target mask (noise-independent)",
+    "render": "RealTimePathTracing",
+    "subframes": 1024,
+    "repeats": 3,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  "branches": [
+    {
+      "branch_id": "br0",
+      "q_rad": [
+        2.727944559412306,
+        -1.071591773805627,
+        1.199053762490719,
+        1.4433872913993107,
+        1.5707963267948966,
+        4.7691608242410555e-17
+      ],
+      "q_deg": [
+        156.29971,
+        -61.39768599999999,
+        68.70072000000002,
+        82.7,
+        90.0,
+        2.7325278704814547e-15
+      ],
+      "proxy_self_occlusion_hinge": 0.0,
+      "proxy_robot_shadow_hinge": 0.0,
+      "max_joint_err_rad": 4.0411949157714844e-05,
+      "camera_err_to_reference": {
+        "position_m": 2.4475223515354637e-05,
+        "rotation_deg": 0.003056162853415617
+      },
+      "camera_err_to_physx": {
+        "position_m": 9.194163354277134e-14,
+        "rotation_deg": 1.0535191501872021e-10
+      },
+      "physx_usd_link_err": {
+        "base_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 7.6244446703157974e-06
+        },
+        "shoulder_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 2.6688427321497073e-06
+        },
+        "upper_arm_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 8.784418551695272e-08
+        },
+        "forearm_link": {
+          "position_m": 0.0,
+          "rotation_deg": 1.6433810944832863e-06
+        },
+        "wrist_1_link": {
+          "position_m": 2.7755575615628914e-17,
+          "rotation_deg": 5.950685536959877e-06
+        },
+        "wrist_2_link": {
+          "position_m": 1.1188630228279524e-16,
+          "rotation_deg": 2.7135809509738442e-06
+        },
+        "wrist_3_link": {
+          "position_m": 0.0,
+          "rotation_deg": 1.0535993113640485e-10
+        }
+      },
+      "external_camera_pose": [
+        1.4,
+        -0.35,
+        1.4,
+        0.5076385776859096,
+        0.2746021853181602,
+        0.3885472322027787,
+        0.7182811167022822
+      ],
+      "external_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br0_external.png",
+      "m0_pixels": 23575,
+      "m1_pixels": 23575,
+      "common_pixels": 23575,
+      "visible_ratio": 1.0,
+      "self_occluded_fraction": 0.0,
+      "darkening_threshold_adaptive": 0.03,
+      "darkening_ratio": 0.0001696712619300106,
+      "darkening_ratio_adaptive": 0.0001696712619300106,
+      "darkening_ratio_fixed_003": 0.0001696712619300106,
+      "darkening_threshold_sensitivity": {
+        "0.030": 0.0001696712619300106,
+        "0.050": 4.241781548250265e-05,
+        "0.080": 4.241781548250265e-05,
+        "0.100": 4.241781548250265e-05,
+        "0.150": 0.0
+      },
+      "darkening_pixels": 4,
+      "mean_luminance_drop_common": -0.005725950002670288,
+      "hidden_noise_p99": 0.005323469638824463,
+      "visible_noise_p99": 0.006951034069061279,
+      "repeat_noise_within_0p01": true,
+      "hidden_mask_iou": 1.0,
+      "visible_mask_iou": 1.0,
+      "visible_rgb_mean": 89.46497980753581,
+      "hidden_rgb_mean": 101.18862915039062,
+      "darkening_mask_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br0_darkening_mask.png",
+      "visible_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br0_visible_0.png",
+      "hidden_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br0_hidden_0.png",
+      "collision": {
+        "n_shapes": 7,
+        "nonadjacent_self_overlaps": [],
+        "external_overlaps": [],
+        "errors": [],
+        "collision_free": true
+      },
+      "joint_limits_ok": true,
+      "gates": {
+        "joint_ok": true,
+        "physx_usd_ok": true,
+        "camera_ref_ok": true,
+        "camera_physx_ok": true,
+        "not_saturated": true,
+        "geometry_stable": true,
+        "nonempty_masks": true
+      },
+      "metric_valid": true,
+      "occlusion_free": true,
+      "shadow_free": true,
+      "inspection_valid": true,
+      "inspection_valid_reason": "all preregistered criteria satisfied"
+    },
+    {
+      "branch_id": "br1",
+      "q_rad": [
+        2.727944559412306,
+        0.0726999277479185,
+        -1.1990537624907194,
+        2.6972031148272033,
+        1.5707963267948966,
+        8.153973379523325e-17
+      ],
+      "q_deg": [
+        156.29971,
+        4.165399030861754,
+        -68.70072000000003,
+        154.5383549691383,
+        90.0,
+        4.671882609087111e-15
+      ],
+      "proxy_self_occlusion_hinge": 0.0005783690327513559,
+      "proxy_robot_shadow_hinge": 0.000702385687680689,
+      "max_joint_err_rad": 2.2567808628082275e-05,
+      "camera_err_to_reference": {
+        "position_m": 1.0940256637248088e-05,
+        "rotation_deg": 0.0008799398038441228
+      },
+      "camera_err_to_physx": {
+        "position_m": 1.215260100619032e-07,
+        "rotation_deg": 6.888750886215361e-06
+      },
+      "physx_usd_link_err": {
+        "base_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 7.6244446703157974e-06
+        },
+        "shoulder_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 9.637948047540635e-06
+        },
+        "upper_arm_link": {
+          "position_m": 1.1102230246251585e-16,
+          "rotation_deg": 1.860162583679658e-06
+        },
+        "forearm_link": {
+          "position_m": 8.429369710029268e-08,
+          "rotation_deg": 9.815782591226388e-06
+        },
+        "wrist_1_link": {
+          "position_m": 1.228781230999094e-07,
+          "rotation_deg": 8.103202886014623e-06
+        },
+        "wrist_2_link": {
+          "position_m": 1.2128666487410446e-07,
+          "rotation_deg": 5.115677917462181e-06
+        },
+        "wrist_3_link": {
+          "position_m": 1.2128666487666197e-07,
+          "rotation_deg": 6.888750884803227e-06
+        }
+      },
+      "external_camera_pose": [
+        1.4,
+        -0.35,
+        1.4,
+        0.5076385776859096,
+        0.2746021853181602,
+        0.3885472322027787,
+        0.7182811167022822
+      ],
+      "external_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br1_external.png",
+      "m0_pixels": 23570,
+      "m1_pixels": 16754,
+      "common_pixels": 16754,
+      "visible_ratio": 0.7108188375053034,
+      "self_occluded_fraction": 0.2891811624946966,
+      "darkening_threshold_adaptive": 0.03,
+      "darkening_ratio": 0.7039032668646584,
+      "darkening_ratio_adaptive": 0.7039032668646584,
+      "darkening_ratio_fixed_003": 0.7039032668646584,
+      "darkening_threshold_sensitivity": {
+        "0.030": 0.7039032668646584,
+        "0.050": 0.7033092914722104,
+        "0.080": 0.7026304624522698,
+        "0.100": 0.7024607551972847,
+        "0.150": 0.7015273652948664
+      },
+      "darkening_pixels": 16591,
+      "mean_luminance_drop_common": 0.6448974013328552,
+      "hidden_noise_p99": 0.005488872062414885,
+      "visible_noise_p99": 0.0004843684728257358,
+      "repeat_noise_within_0p01": true,
+      "hidden_mask_iou": 1.0,
+      "visible_mask_iou": 1.0,
+      "visible_rgb_mean": 60.68668111165365,
+      "hidden_rgb_mean": 100.98460261027019,
+      "darkening_mask_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br1_darkening_mask.png",
+      "visible_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br1_visible_0.png",
+      "hidden_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br1_hidden_0.png",
+      "external_delta_vs_prev": {
+        "mean_abs_8bit": 11.295227141203704,
+        "pixels_gt25": 62232
+      },
+      "collision": {
+        "n_shapes": 7,
+        "nonadjacent_self_overlaps": [],
+        "external_overlaps": [],
+        "errors": [],
+        "collision_free": true
+      },
+      "joint_limits_ok": true,
+      "gates": {
+        "joint_ok": true,
+        "physx_usd_ok": true,
+        "camera_ref_ok": true,
+        "camera_physx_ok": true,
+        "not_saturated": true,
+        "geometry_stable": true,
+        "nonempty_masks": true
+      },
+      "metric_valid": true,
+      "occlusion_free": false,
+      "shadow_free": false,
+      "inspection_valid": false,
+      "inspection_valid_reason": "failed: occlusion_free,shadow_free"
+    },
+    {
+      "branch_id": "br2",
+      "q_rad": [
+        0.017984893163817805,
+        -2.0700007407950247,
+        -1.1990527976331846,
+        1.6982090945844326,
+        -1.5708185616795423,
+        0.4316330500855785
+      ],
+      "q_deg": [
+        1.0304584732804465,
+        -118.6023060365088,
+        -68.70066471773546,
+        97.30021385042082,
+        -90.00127396504816,
+        24.730752068262525
+      ],
+      "proxy_self_occlusion_hinge": 0.0,
+      "proxy_robot_shadow_hinge": 0.0,
+      "max_joint_err_rad": 4.0531158447265625e-05,
+      "camera_err_to_reference": {
+        "position_m": 2.4508647482201633e-05,
+        "rotation_deg": 0.0030468482744972765
+      },
+      "camera_err_to_physx": {
+        "position_m": 1.1088065738207969e-07,
+        "rotation_deg": 1.4150811777124901e-05
+      },
+      "physx_usd_link_err": {
+        "base_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 7.6244446703157974e-06
+        },
+        "shoulder_link": {
+          "position_m": 1.1443916997606657e-16,
+          "rotation_deg": 6.652790762016054e-06
+        },
+        "upper_arm_link": {
+          "position_m": 6.006850103670699e-08,
+          "rotation_deg": 1.4102797341443953e-05
+        },
+        "forearm_link": {
+          "position_m": 1.228781230931777e-07,
+          "rotation_deg": 1.589575926326867e-05
+        },
+        "wrist_1_link": {
+          "position_m": 1.700626643078525e-07,
+          "rotation_deg": 1.4083133391956074e-05
+        },
+        "wrist_2_link": {
+          "position_m": 1.228781230931777e-07,
+          "rotation_deg": 1.4681360753429353e-05
+        },
+        "wrist_3_link": {
+          "position_m": 1.228781230931777e-07,
+          "rotation_deg": 1.4150811771646636e-05
+        }
+      },
+      "external_camera_pose": [
+        1.4,
+        -0.35,
+        1.4,
+        0.5076385776859096,
+        0.2746021853181602,
+        0.3885472322027787,
+        0.7182811167022822
+      ],
+      "external_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br2_external.png",
+      "m0_pixels": 23574,
+      "m1_pixels": 23574,
+      "common_pixels": 23574,
+      "visible_ratio": 1.0,
+      "self_occluded_fraction": 0.0,
+      "darkening_threshold_adaptive": 0.04010263457894325,
+      "darkening_ratio": 0.7020446254348011,
+      "darkening_ratio_adaptive": 0.7020446254348011,
+      "darkening_ratio_fixed_003": 0.7050139984728939,
+      "darkening_threshold_sensitivity": {
+        "0.030": 0.7050139984728939,
+        "0.050": 0.6994570289301774,
+        "0.080": 0.6927547297870535,
+        "0.100": 0.6889369644523627,
+        "0.150": 0.6810044964791719
+      },
+      "darkening_pixels": 16550,
+      "mean_luminance_drop_common": 0.4458378553390503,
+      "hidden_noise_p99": 0.006063282489776611,
+      "visible_noise_p99": 0.01336754485964775,
+      "repeat_noise_within_0p01": false,
+      "hidden_mask_iou": 1.0,
+      "visible_mask_iou": 1.0,
+      "visible_rgb_mean": 55.37398020426432,
+      "hidden_rgb_mean": 101.11760330200195,
+      "darkening_mask_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br2_darkening_mask.png",
+      "visible_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br2_visible_0.png",
+      "hidden_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br2_hidden_0.png",
+      "external_delta_vs_prev": {
+        "mean_abs_8bit": 15.029099633487654,
+        "pixels_gt25": 86431
+      },
+      "collision": {
+        "n_shapes": 7,
+        "nonadjacent_self_overlaps": [],
+        "external_overlaps": [],
+        "errors": [],
+        "collision_free": true
+      },
+      "joint_limits_ok": true,
+      "gates": {
+        "joint_ok": true,
+        "physx_usd_ok": true,
+        "camera_ref_ok": true,
+        "camera_physx_ok": true,
+        "not_saturated": true,
+        "geometry_stable": true,
+        "nonempty_masks": true
+      },
+      "metric_valid": true,
+      "occlusion_free": true,
+      "shadow_free": false,
+      "inspection_valid": false,
+      "inspection_valid_reason": "failed: shadow_free"
+    },
+    {
+      "branch_id": "br3",
+      "q_rad": [
+        2.7279445883145987,
+        -1.513799744508177,
+        1.7742934319956412,
+        -1.831236997712193,
+        -1.5707965016389263,
+        -3.1415925614068225
+      ],
+      "q_deg": [
+        156.29971165597937,
+        -86.73433638830086,
+        101.65952527113238,
+        -104.92215125711664,
+        -90.00001001782498,
+        -179.99999471830483
+      ],
+      "proxy_self_occlusion_hinge": 0.0,
+      "proxy_robot_shadow_hinge": 0.0,
+      "max_joint_err_rad": 3.170967102050781e-05,
+      "camera_err_to_reference": {
+        "position_m": 2.7301910199779478e-05,
+        "rotation_deg": 0.0032520444403641184
+      },
+      "camera_err_to_physx": {
+        "position_m": 3.1062547388571764e-14,
+        "rotation_deg": 3.562418615101182e-11
+      },
+      "physx_usd_link_err": {
+        "base_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 7.6244446703157974e-06
+        },
+        "shoulder_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 6.10251310505105e-06
+        },
+        "upper_arm_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 2.5288733510915495e-06
+        },
+        "forearm_link": {
+          "position_m": 1.3985787785349405e-17,
+          "rotation_deg": 7.5520850074713726e-06
+        },
+        "wrist_1_link": {
+          "position_m": 5.551115123125783e-17,
+          "rotation_deg": 1.3941011557396533e-06
+        },
+        "wrist_2_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 8.580751080147994e-06
+        },
+        "wrist_3_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 3.5633672300859054e-11
+        }
+      },
+      "external_camera_pose": [
+        1.4,
+        -0.35,
+        1.4,
+        0.5076385776859096,
+        0.2746021853181602,
+        0.3885472322027787,
+        0.7182811167022822
+      ],
+      "external_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br3_external.png",
+      "m0_pixels": 23575,
+      "m1_pixels": 23575,
+      "common_pixels": 23575,
+      "visible_ratio": 1.0,
+      "self_occluded_fraction": 0.0,
+      "darkening_threshold_adaptive": 0.03,
+      "darkening_ratio": 0.00029692470837751854,
+      "darkening_ratio_adaptive": 0.00029692470837751854,
+      "darkening_ratio_fixed_003": 0.00029692470837751854,
+      "darkening_threshold_sensitivity": {
+        "0.030": 0.00029692470837751854,
+        "0.050": 4.241781548250265e-05,
+        "0.080": 4.241781548250265e-05,
+        "0.100": 0.0,
+        "0.150": 0.0
+      },
+      "darkening_pixels": 7,
+      "mean_luminance_drop_common": -0.007431209087371826,
+      "hidden_noise_p99": 0.006165146827697754,
+      "visible_noise_p99": 0.0056322538293898106,
+      "repeat_noise_within_0p01": true,
+      "hidden_mask_iou": 1.0,
+      "visible_mask_iou": 1.0,
+      "visible_rgb_mean": 91.96619542439778,
+      "hidden_rgb_mean": 101.11738204956055,
+      "darkening_mask_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br3_darkening_mask.png",
+      "visible_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br3_visible_0.png",
+      "hidden_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br3_hidden_0.png",
+      "external_delta_vs_prev": {
+        "mean_abs_8bit": 14.451765528549382,
+        "pixels_gt25": 92819
+      },
+      "collision": {
+        "n_shapes": 7,
+        "nonadjacent_self_overlaps": [],
+        "external_overlaps": [],
+        "errors": [],
+        "collision_free": true
+      },
+      "joint_limits_ok": true,
+      "gates": {
+        "joint_ok": true,
+        "physx_usd_ok": true,
+        "camera_ref_ok": true,
+        "camera_physx_ok": true,
+        "not_saturated": true,
+        "geometry_stable": true,
+        "nonempty_masks": true
+      },
+      "metric_valid": true,
+      "occlusion_free": true,
+      "shadow_free": true,
+      "inspection_valid": true,
+      "inspection_valid_reason": "all preregistered criteria satisfied"
+    },
+    {
+      "branch_id": "br4",
+      "q_rad": [
+        0.017984922066110503,
+        -1.6277931849542129,
+        -1.774294346231722,
+        -1.3103496295290529,
+        1.5708183868353727,
+        -2.709959637883994
+      ],
+      "q_deg": [
+        1.0304601292598363,
+        -93.26567941803461,
+        -101.65957765300129,
+        -75.07750345854572,
+        90.00126394721516,
+        -155.26924990155374
+      ],
+      "proxy_self_occlusion_hinge": 0.0,
+      "proxy_robot_shadow_hinge": 0.0,
+      "max_joint_err_rad": 3.170967102050781e-05,
+      "camera_err_to_reference": {
+        "position_m": 2.7321077991827635e-05,
+        "rotation_deg": 0.003231769083047095
+      },
+      "camera_err_to_physx": {
+        "position_m": 8.595494431769654e-15,
+        "rotation_deg": 9.834889257335158e-12
+      },
+      "physx_usd_link_err": {
+        "base_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 7.6244446703157974e-06
+        },
+        "shoulder_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 5.523582498877106e-06
+        },
+        "upper_arm_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 1.6413784472274238e-06
+        },
+        "forearm_link": {
+          "position_m": 5.421010862427522e-20,
+          "rotation_deg": 1.9082578805909826e-06
+        },
+        "wrist_1_link": {
+          "position_m": 5.721958498152797e-17,
+          "rotation_deg": 1.1592337327454898e-08
+        },
+        "wrist_2_link": {
+          "position_m": 1.1188630228279524e-16,
+          "rotation_deg": 1.0054530271112767e-06
+        },
+        "wrist_3_link": {
+          "position_m": 0.0,
+          "rotation_deg": 9.83493821815691e-12
+        }
+      },
+      "external_camera_pose": [
+        1.4,
+        -0.35,
+        1.4,
+        0.5076385776859096,
+        0.2746021853181602,
+        0.3885472322027787,
+        0.7182811167022822
+      ],
+      "external_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br4_external.png",
+      "m0_pixels": 23572,
+      "m1_pixels": 23572,
+      "common_pixels": 23572,
+      "visible_ratio": 1.0,
+      "self_occluded_fraction": 0.0,
+      "darkening_threshold_adaptive": 0.04197743162512779,
+      "darkening_ratio": 0.6899711522144918,
+      "darkening_ratio_adaptive": 0.6899711522144918,
+      "darkening_ratio_fixed_003": 0.6938316646869167,
+      "darkening_threshold_sensitivity": {
+        "0.030": 0.6938316646869167,
+        "0.050": 0.6878075683013745,
+        "0.080": 0.6805531987103343,
+        "0.100": 0.6766502630239267,
+        "0.150": 0.6676141184456135
+      },
+      "darkening_pixels": 16264,
+      "mean_luminance_drop_common": 0.43440955877304077,
+      "hidden_noise_p99": 0.005150421056896448,
+      "visible_noise_p99": 0.01399247720837593,
+      "repeat_noise_within_0p01": false,
+      "hidden_mask_iou": 1.0,
+      "visible_mask_iou": 1.0,
+      "visible_rgb_mean": 55.58993021647135,
+      "hidden_rgb_mean": 101.1191012064616,
+      "darkening_mask_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br4_darkening_mask.png",
+      "visible_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br4_visible_0.png",
+      "hidden_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br4_hidden_0.png",
+      "external_delta_vs_prev": {
+        "mean_abs_8bit": 10.69635513117284,
+        "pixels_gt25": 80467
+      },
+      "collision": {
+        "n_shapes": 7,
+        "nonadjacent_self_overlaps": [],
+        "external_overlaps": [],
+        "errors": [],
+        "collision_free": true
+      },
+      "joint_limits_ok": true,
+      "gates": {
+        "joint_ok": true,
+        "physx_usd_ok": true,
+        "camera_ref_ok": true,
+        "camera_physx_ok": true,
+        "not_saturated": true,
+        "geometry_stable": true,
+        "nonempty_masks": true
+      },
+      "metric_valid": true,
+      "occlusion_free": true,
+      "shadow_free": false,
+      "inspection_valid": false,
+      "inspection_valid_reason": "failed: shadow_free"
+    },
+    {
+      "branch_id": "br5",
+      "q_rad": [
+        2.7279445883145987,
+        0.16219889059909742,
+        -1.7742934319956414,
+        0.04135123117181555,
+        -1.5707965016389263,
+        -3.1415925614068225
+      ],
+      "q_deg": [
+        156.29971165597937,
+        9.293311873032447,
+        -101.6595252711324,
+        2.3692510238148405,
+        -90.00001001782498,
+        -179.99999471830483
+      ],
+      "proxy_self_occlusion_hinge": 0.00017070599909724192,
+      "proxy_robot_shadow_hinge": 0.00042057014611159233,
+      "max_joint_err_rad": 1.0624527931213379e-05,
+      "camera_err_to_reference": {
+        "position_m": 5.201758922479878e-06,
+        "rotation_deg": 0.00044516462661231115
+      },
+      "camera_err_to_physx": {
+        "position_m": 9.607919340242253e-08,
+        "rotation_deg": 1.339648700325922e-05
+      },
+      "physx_usd_link_err": {
+        "base_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 7.6244446703157974e-06
+        },
+        "shoulder_link": {
+          "position_m": 2.6668472207681963e-15,
+          "rotation_deg": 1.0075421168812644e-05
+        },
+        "upper_arm_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 1.5855670079996108e-05
+        },
+        "forearm_link": {
+          "position_m": 1.125012998296286e-07,
+          "rotation_deg": 1.7753573979866702e-05
+        },
+        "wrist_1_link": {
+          "position_m": 5.3726900748371916e-08,
+          "rotation_deg": 1.8202845394910163e-05
+        },
+        "wrist_2_link": {
+          "position_m": 8.971687099853224e-08,
+          "rotation_deg": 1.4209413739829046e-05
+        },
+        "wrist_3_link": {
+          "position_m": 9.541398640621973e-08,
+          "rotation_deg": 1.3396486996549243e-05
+        }
+      },
+      "external_camera_pose": [
+        1.4,
+        -0.35,
+        1.4,
+        0.5076385776859096,
+        0.2746021853181602,
+        0.3885472322027787,
+        0.7182811167022822
+      ],
+      "external_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br5_external.png",
+      "m0_pixels": 23570,
+      "m1_pixels": 17185,
+      "common_pixels": 17185,
+      "visible_ratio": 0.7291047942299533,
+      "self_occluded_fraction": 0.27089520577004667,
+      "darkening_threshold_adaptive": 0.03,
+      "darkening_ratio": 0.722274077216801,
+      "darkening_ratio_adaptive": 0.722274077216801,
+      "darkening_ratio_fixed_003": 0.722274077216801,
+      "darkening_threshold_sensitivity": {
+        "0.030": 0.722274077216801,
+        "0.050": 0.7215528213831142,
+        "0.080": 0.7210012728044124,
+        "0.100": 0.7207467119219346,
+        "0.150": 0.7198981756470089
+      },
+      "darkening_pixels": 17024,
+      "mean_luminance_drop_common": 0.6454579830169678,
+      "hidden_noise_p99": 0.006165146827697754,
+      "visible_noise_p99": 0.0004922497319057584,
+      "repeat_noise_within_0p01": true,
+      "hidden_mask_iou": 1.0,
+      "visible_mask_iou": 1.0,
+      "visible_rgb_mean": 56.0096549987793,
+      "hidden_rgb_mean": 101.10313542683919,
+      "darkening_mask_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br5_darkening_mask.png",
+      "visible_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br5_visible_0.png",
+      "hidden_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br5_hidden_0.png",
+      "external_delta_vs_prev": {
+        "mean_abs_8bit": 15.408885513117283,
+        "pixels_gt25": 89723
+      },
+      "collision": {
+        "n_shapes": 7,
+        "nonadjacent_self_overlaps": [],
+        "external_overlaps": [],
+        "errors": [],
+        "collision_free": true
+      },
+      "joint_limits_ok": true,
+      "gates": {
+        "joint_ok": true,
+        "physx_usd_ok": true,
+        "camera_ref_ok": true,
+        "camera_physx_ok": true,
+        "not_saturated": true,
+        "geometry_stable": true,
+        "nonempty_masks": true
+      },
+      "metric_valid": true,
+      "occlusion_free": false,
+      "shadow_free": false,
+      "inspection_valid": false,
+      "inspection_valid_reason": "failed: occlusion_free,shadow_free"
+    },
+    {
+      "branch_id": "br6",
+      "q_rad": [
+        0.01798492206611051,
+        2.9793926644923836,
+        1.7742943462317218,
+        3.10024644292008,
+        1.5708183868353724,
+        -2.709959637883994
+      ],
+      "q_deg": [
+        1.0304601292598368,
+        170.70662518765047,
+        101.65957765300128,
+        177.63103662976667,
+        90.00126394721515,
+        -155.26924990155374
+      ],
+      "proxy_self_occlusion_hinge": 9.931875701818603e-05,
+      "proxy_robot_shadow_hinge": 9.387312960145628e-05,
+      "max_joint_err_rad": 1.0967254638671875e-05,
+      "camera_err_to_reference": {
+        "position_m": 5.1769453968843975e-06,
+        "rotation_deg": 0.00042882026785627194
+      },
+      "camera_err_to_physx": {
+        "position_m": 6.486448923677662e-14,
+        "rotation_deg": 7.435300651145721e-11
+      },
+      "physx_usd_link_err": {
+        "base_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 7.6244446703157974e-06
+        },
+        "shoulder_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 3.6129277960259965e-06
+        },
+        "upper_arm_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 4.439133261625657e-06
+        },
+        "forearm_link": {
+          "position_m": 1.1102569054260746e-16,
+          "rotation_deg": 6.550309255715241e-07
+        },
+        "wrist_1_link": {
+          "position_m": 1.3877787807814457e-17,
+          "rotation_deg": 1.0859551927425362e-07
+        },
+        "wrist_2_link": {
+          "position_m": 0.0,
+          "rotation_deg": 8.651637079067991e-06
+        },
+        "wrist_3_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 7.435434552487081e-11
+        }
+      },
+      "external_camera_pose": [
+        1.4,
+        -0.35,
+        1.4,
+        0.5076385776859096,
+        0.2746021853181602,
+        0.3885472322027787,
+        0.7182811167022822
+      ],
+      "external_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br6_external.png",
+      "m0_pixels": 23570,
+      "m1_pixels": 16682,
+      "common_pixels": 16682,
+      "visible_ratio": 0.7077641069155707,
+      "self_occluded_fraction": 0.2922358930844293,
+      "darkening_threshold_adaptive": 0.03,
+      "darkening_ratio": 0.7008485362749257,
+      "darkening_ratio_adaptive": 0.7008485362749257,
+      "darkening_ratio_fixed_003": 0.7008485362749257,
+      "darkening_threshold_sensitivity": {
+        "0.030": 0.7008485362749257,
+        "0.050": 0.7000848536274926,
+        "0.080": 0.6995757318625371,
+        "0.100": 0.6993635977938056,
+        "0.150": 0.6984302078913873
+      },
+      "darkening_pixels": 16519,
+      "mean_luminance_drop_common": 0.6452803015708923,
+      "hidden_noise_p99": 0.005374397151172161,
+      "visible_noise_p99": 0.0005031420732848346,
+      "repeat_noise_within_0p01": true,
+      "hidden_mask_iou": 1.0,
+      "visible_mask_iou": 1.0,
+      "visible_rgb_mean": 59.90402348836263,
+      "hidden_rgb_mean": 101.09596379597981,
+      "darkening_mask_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br6_darkening_mask.png",
+      "visible_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br6_visible_0.png",
+      "hidden_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br6_hidden_0.png",
+      "external_delta_vs_prev": {
+        "mean_abs_8bit": 10.26309268904321,
+        "pixels_gt25": 64977
+      },
+      "collision": {
+        "n_shapes": 7,
+        "nonadjacent_self_overlaps": [],
+        "external_overlaps": [],
+        "errors": [],
+        "collision_free": true
+      },
+      "joint_limits_ok": true,
+      "gates": {
+        "joint_ok": true,
+        "physx_usd_ok": true,
+        "camera_ref_ok": true,
+        "camera_physx_ok": true,
+        "not_saturated": true,
+        "geometry_stable": true,
+        "nonempty_masks": true
+      },
+      "metric_valid": true,
+      "occlusion_free": false,
+      "shadow_free": false,
+      "inspection_valid": false,
+      "inspection_valid_reason": "failed: occlusion_free,shadow_free"
+    },
+    {
+      "branch_id": "br7",
+      "q_rad": [
+        0.017984893163817767,
+        3.0688937730057084,
+        1.1990527976331848,
+        0.44439429269691627,
+        -1.5708185616795423,
+        0.43163305008557834
+      ],
+      "q_deg": [
+        1.0304584732804443,
+        175.8346609672064,
+        68.70066471773548,
+        25.461917411234683,
+        -90.00127396504816,
+        24.730752068262515
+      ],
+      "proxy_self_occlusion_hinge": 0.0005868719464955564,
+      "proxy_robot_shadow_hinge": 0.0,
+      "max_joint_err_rad": 2.288818359375e-05,
+      "camera_err_to_reference": {
+        "position_m": 1.107673624320877e-05,
+        "rotation_deg": 0.0008523900854395423
+      },
+      "camera_err_to_physx": {
+        "position_m": 1.6975342733024246e-07,
+        "rotation_deg": 1.073707668164567e-05
+      },
+      "physx_usd_link_err": {
+        "base_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 7.6244446703157974e-06
+        },
+        "shoulder_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 3.873448467595388e-06
+        },
+        "upper_arm_link": {
+          "position_m": 1.1102230246251565e-16,
+          "rotation_deg": 6.291814217745379e-06
+        },
+        "forearm_link": {
+          "position_m": 8.979900933795532e-08,
+          "rotation_deg": 1.1398228659320707e-05
+        },
+        "wrist_1_link": {
+          "position_m": 1.7896908744371404e-07,
+          "rotation_deg": 1.0439418091103347e-05
+        },
+        "wrist_2_link": {
+          "position_m": 1.7896908744371404e-07,
+          "rotation_deg": 9.662418951246533e-06
+        },
+        "wrist_3_link": {
+          "position_m": 1.789690874442918e-07,
+          "rotation_deg": 1.073707667935632e-05
+        }
+      },
+      "external_camera_pose": [
+        1.4,
+        -0.35,
+        1.4,
+        0.5076385776859096,
+        0.2746021853181602,
+        0.3885472322027787,
+        0.7182811167022822
+      ],
+      "external_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br7_external.png",
+      "m0_pixels": 23570,
+      "m1_pixels": 16299,
+      "common_pixels": 16299,
+      "visible_ratio": 0.6915146372507425,
+      "self_occluded_fraction": 0.30848536274925753,
+      "darkening_threshold_adaptive": 0.03,
+      "darkening_ratio": 0.6845990666100976,
+      "darkening_ratio_adaptive": 0.6845990666100976,
+      "darkening_ratio_fixed_003": 0.6845990666100976,
+      "darkening_threshold_sensitivity": {
+        "0.030": 0.6845990666100976,
+        "0.050": 0.6839626644039033,
+        "0.080": 0.6832838353839626,
+        "0.100": 0.6831565549427238,
+        "0.150": 0.682308018667798
+      },
+      "darkening_pixels": 16136,
+      "mean_luminance_drop_common": 0.6427741646766663,
+      "hidden_noise_p99": 0.005887956358492374,
+      "visible_noise_p99": 0.0005133732920512557,
+      "repeat_noise_within_0p01": true,
+      "hidden_mask_iou": 1.0,
+      "visible_mask_iou": 1.0,
+      "visible_rgb_mean": 65.81560134887695,
+      "hidden_rgb_mean": 101.08794021606445,
+      "darkening_mask_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br7_darkening_mask.png",
+      "visible_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br7_visible_0.png",
+      "hidden_png": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/br7_hidden_0.png",
+      "external_delta_vs_prev": {
+        "mean_abs_8bit": 5.8832224151234565,
+        "pixels_gt25": 32746
+      },
+      "collision": {
+        "n_shapes": 7,
+        "nonadjacent_self_overlaps": [],
+        "external_overlaps": [],
+        "errors": [],
+        "collision_free": true
+      },
+      "joint_limits_ok": true,
+      "gates": {
+        "joint_ok": true,
+        "physx_usd_ok": true,
+        "camera_ref_ok": true,
+        "camera_physx_ok": true,
+        "not_saturated": true,
+        "geometry_stable": true,
+        "nonempty_masks": true
+      },
+      "metric_valid": true,
+      "occlusion_free": false,
+      "shadow_free": false,
+      "inspection_valid": false,
+      "inspection_valid_reason": "failed: occlusion_free,shadow_free"
+    }
+  ],
+  "version": "6.0.1-rc.7+release.42383.32955d8d.gl",
+  "status": "complete",
+  "target_material": {
+    "name": "C5_painted_steel_blue",
+    "diffuseColor_linear": [
+      0.3,
+      0.34,
+      0.4
+    ],
+    "roughness": 0.5,
+    "metallic": 0.15,
+    "bound_prims": [
+      "/ur5/Cube/_08_pudding_box"
+    ],
+    "note": "runtime binding swap; original OmniPBR/scene untouched"
+  },
+  "dof_order": [
+    "shoulder_pan_joint",
+    "shoulder_lift_joint",
+    "elbow_joint",
+    "wrist_1_joint",
+    "wrist_2_joint",
+    "wrist_3_joint"
+  ],
+  "boards": {
+    "wrist": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/all_wrist_visible.png",
+    "external": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/images/all_external.png"
+  },
+  "completed_utc": "2026-11-24T06:33:02.578651+00:00",
+  "n_branches": 8,
+  "n_inspection_valid": 2,
+  "n_metric_valid": 8
+}

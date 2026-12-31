@@ -1,0 +1,69 @@
+{
+  "_note": "Summary of the settings used in Experiments 1-4, for reference. The experiment scripts define these values themselves (module-level constants); this file is documentation and is not read by them. Paper (final manuscript): Table 1 (parameters), Table 2 (experiments and lights), Table 3 (selection strategies), Appendix Tables A2-A3 (sampling ranges, lights), Appendix A.5 (statistics).",
+  "software": {
+    "isaac_sim": "6.0.1-rc.7 (standalone install, headless SimulationApp)",
+    "python": "3.12 (Isaac Sim bundled interpreter, python.sh)",
+    "numpy": "2.3.1", "scipy": "1.17.0", "matplotlib": "3.10.8"
+  },
+  "hardware_of_original_runs": {
+    "cpu": "Intel Core i9-14900KF", "gpu": "NVIDIA GeForce RTX 4070 Ti (12 GB)", "os": "Ubuntu 24.04",
+    "nvidia_driver": "595.99.02 for all archived renders; 595.112.07 for the 2026-12-30 package check"
+  },
+  "scene": {
+    "stage": "configs/scene/0521_1.usda (UR5 on a shop table; sublayer ur5_base.usd)",
+    "target_override": "configs/scene/c5_target_override.usda (YCB 008_pudding_box mesh, unbranded painted-steel material)",
+    "target_material": {"diffuseColor_linear": [0.30, 0.34, 0.40], "metallic": 0.15, "roughness": 0.5},
+    "wrist_camera": "/ur5/wrist_3_link/Camera",
+    "distant_light_prim": "/ur5/DistantLight (child of /ur5; world azimuth = label azimuth + 90 deg, see src/ur5_inspection/light_frame.py)",
+    "light_azimuth_convention": "label azimuth in the /ur5 parent frame; elevation above the horizontal"
+  },
+  "inverse_kinematics": {
+    "solver": "multi-start damped least squares on the UR5 DH model (src/ur5_inspection/case1_solver_np.py)",
+    "position_tolerance_m": 0.001, "rotation_tolerance_deg": 0.1,
+    "seeds_exp1": "2002 multi-starts (1923 converged), clustered into 8 distinct branches",
+    "seeds_exp2_exp4": "q_start + 180 random starts (181 per placement)", "cluster_threshold_m": 0.002
+  },
+  "geometric_measures": {
+    "sight_path_O": "4 rays camera -> target top-face corners, tested against link meshes base..wrist_1 (wrist_2/wrist_3 excluded: they carry the camera)",
+    "illumination_path_S": "9 x 9 grid on the target top face, rays of 5 m towards the light, tested against all 7 link meshes; S = blocked fraction",
+    "mesh_source": "visual meshes of configs/scene/ur5_base.usd, cached in data/geometry/ur5_mesh_cache.npz (neither is included; both are prepared from the Isaac Sim UR5 asset with experiments/exp4/build_mesh_cache.py --fetch-asset --install, see README)",
+    "capsule_proxy": "src/ur5_inspection/case1_solver_np.py world_capsules (Appendix A.2, Table A1)"
+  },
+  "rendering": {
+    "render_mode": "RealTimePathTracing (/rtx/rtpt/cached/enabled = false, histogram off)",
+    "exposure": {"time": 0.02, "fStop": 5.0, "responsivity": 1.1026709},
+    "wrist_resolution_px": [512, 512],
+    "exp1": {"subframes": 1024, "repeats": 3, "settle_steps": 60},
+    "exp2_exp3_exp4": {"subframes": 256, "repeats": 2}
+  },
+  "image_measures": {
+    "V": "|M0 n M1| / |M0| (M0 robot-hidden target mask, M1 robot-present target mask)",
+    "D": "fraction of R = M0 n M1 with luminance drop Y0 - Y1 > tau",
+    "tau": "max(0.03, 3 * p99 of the repeat-noise map on R)",
+    "measurable": "status ok and |R| >= 500 px",
+    "success_exp1": "V >= 0.99 and D <= 0.01 (Fig. 3)",
+    "success_exp2_exp4": "V >= 0.99 and D <= 0.05"
+  },
+  "experiments": {
+    "exp1": {"camera_pose": "data/exp1/offline_branches.json reference_camera_world", "light": {"az": 270.0, "el": 30.0}, "branches": 8},
+    "exp2": {"placements": "123 (120 hard + 3 all-clear by the capsule sight measure)", "seed": 0, "target_xy_range_m": {"x": [-0.05, 0.30], "y": [0.42, 0.68]}, "target_z_m": 0.77, "camera_height_m": [0.25, 0.35], "yaw_deg": [-20, 20],
+             "candidates": "980 IK candidates, 960 eligible (pose reached, collision-free, no target overlap, no query error; data/exp2/exp23_geom_checks.json)",
+             "rules": ["Pose (min ||q - q_start||_2)", "Collision (min capsule collision measure)", "Occ (min mesh O)", "Occ+Collision (min collision measure among min-O configurations)"],
+             "tie_break": "lowest stored branch index",
+             "visibility": "V of the Exp3 G1 renders (mask-based, identical under all six lights)"},
+    "exp3": {"placements": "the 123 Exp2 placements (111 paired measurable)", "lights": {
+               "G1": "distant az 285 el 30, 5000", "G2": "distant, random az 0-360 / el 20-60 (seed 11), 5000",
+               "G3": "one sphere light r = 0.05 m, 30000, random position in x[-0.3,0.3] y[0.3,0.8] z[0.6,1.1] (seed 12)",
+               "G4": "distant az 285 el 30 (3000) + two sphere lights (15000; seed 13)",
+               "S1": "distant az 265-305 / el 20-40 (seed 21), 5000",
+               "S2": "distant, per placement direction maximizing the capsule shadow proxy over the candidate branches (120 evaluations)"}},
+    "exp4": {"placements": 25, "seed": 5050, "lights": {"G1": "distant az 285 el 30, 5000", "S1": "distant az 265-305 / el 20-40, 5000, per placement"},
+             "rules": ["Pose (min joint distance to q_start)", "Occ (min O)", "Shadow (min S)", "Full (min S over O = 0)", "Oracle (min rendered D, evaluation only)"],
+             "tie_break": "lowest stored branch index",
+             "rvis_sweep": {"azimuth_labels_deg": "5-355 in steps of 10", "elevations_deg": [5, 10, 15, 20, 25, 30, 40, 50, 60], "directions": 324,
+                            "R_vis": "fraction of the minimum-S eligible configurations with O = 0 (Eq. 21)"},
+             "table4_light": {"placement": "h004", "az": 325.0, "el": 5.0}},
+    "statistics": {"exp2_exp3_paired_bootstrap": "5000 placement resamples (seed 0)", "exp4_bootstrap": "2000 placement resamples (seed 2026)",
+                   "binary_tests": "exact McNemar, Holm correction (18 tests in Exp3, 6 in Exp4)"}
+  }
+}

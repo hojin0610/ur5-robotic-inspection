@@ -1,0 +1,596 @@
+{
+ "scope": "T9 K_pass-primary matched-sample common-region sensitivity (no re-render); does not replace frozen full-candidate evaluation",
+ "host": {
+  "python": "3.12.13",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "machine": "x86_64",
+  "numpy": "2.3.1",
+  "cpu_count": 32,
+  "scipy": "1.17.0",
+  "usd": null,
+  "simulation_app_loaded": false,
+  "cpu_model": "Intel(R) Core(TM) i9-14900KF",
+  "gpu": "NVIDIA GeForce RTX 4070 Ti, 595.99.02, 12282 MiB",
+  "cpu_governor": "powersave",
+  "thread_env": {
+   "OMP_NUM_THREADS": null,
+   "OPENBLAS_NUM_THREADS": null,
+   "MKL_NUM_THREADS": null
+  }
+ },
+ "npz_dir": "<archive>/rev2_handoff_20261203/remaining_experiments_handoff/outputs/isaac/t9_full",
+ "floor_px": 500,
+ "group_definitions": {
+  "K_pass": "eligible AND V>=0.99 AND D measurable on R (PRIMARY)",
+  "K_elig": "eligible AND status ok",
+  "K_meas": "status ok"
+ },
+ "set_verification": {
+  "n_units": 50,
+  "expected_units": 50,
+  "units_match": true,
+  "missing_units": [],
+  "n_branch_ids": 400,
+  "expected_branches": 400,
+  "branches_match": true,
+  "n_status_ok": 368,
+  "n_not_measurable_R": 32
+ },
+ "per_group_matched_effects": {
+  "K_pass": {
+   "n_in_group": 258,
+   "measurement_range": {
+    "n_R_measurable": 258,
+    "n_C_measurable": 258,
+    "n_matched": 258,
+    "n_excluded_by_common_def": 0
+   },
+   "effect1_threshold_on_R": {
+    "D_adapt_R": {
+     "n": 258,
+     "success": 120,
+     "mean_D": 0.36987
+    },
+    "D_fix03_R": {
+     "n": 258,
+     "success": 120,
+     "mean_D": 0.36991
+    },
+    "D_fix05_R": {
+     "n": 258,
+     "success": 126,
+     "mean_D": 0.36046
+    }
+   },
+   "effect2_sample_exclusion": {
+    "n_excluded": 0,
+    "excluded_mean_D_adapt_R": null,
+    "excluded_success_on_R": 0,
+    "reasons_note": "excluded because unit common<500px or branch not co-visible with C; NOT a shadow failure"
+   },
+   "effect3_region_matched": {
+    "n_matched": 258,
+    "R_adapt": {
+     "success": 120,
+     "mean_D": 0.36987
+    },
+    "C_adapt": {
+     "success": 120,
+     "mean_D": 0.36988
+    },
+    "mean_abs_delta_D": 4e-05
+   },
+   "effect5_classification_flips_matched": [],
+   "D_tauR_C_vs_D_adapt_C": {
+    "max_abs_numeric_diff": 0.0,
+    "n_classification_differs": 0
+   }
+  },
+  "K_elig": {
+   "n_in_group": 360,
+   "measurement_range": {
+    "n_R_measurable": 360,
+    "n_C_measurable": 312,
+    "n_matched": 312,
+    "n_excluded_by_common_def": 48
+   },
+   "effect1_threshold_on_R": {
+    "D_adapt_R": {
+     "n": 360,
+     "success": 120,
+     "mean_D": 0.48406
+    },
+    "D_fix03_R": {
+     "n": 360,
+     "success": 120,
+     "mean_D": 0.48415
+    },
+    "D_fix05_R": {
+     "n": 360,
+     "success": 126,
+     "mean_D": 0.47645
+    }
+   },
+   "effect2_sample_exclusion": {
+    "n_excluded": 48,
+    "excluded_mean_D_adapt_R": 0.2091,
+    "excluded_success_on_R": 19,
+    "reasons_note": "excluded because unit common<500px or branch not co-visible with C; NOT a shadow failure"
+   },
+   "effect3_region_matched": {
+    "n_matched": 312,
+    "R_adapt": {
+     "success": 101,
+     "mean_D": 0.52637
+    },
+    "C_adapt": {
+     "success": 103,
+     "mean_D": 0.52179
+    },
+    "mean_abs_delta_D": 0.00938
+   },
+   "effect5_classification_flips_matched": [
+    {
+     "case": "h004",
+     "light": "S1",
+     "b": 5,
+     "V": 0.9998,
+     "D_R": 0.0581,
+     "D_C": 0.0022
+    },
+    {
+     "case": "h008",
+     "light": "S1",
+     "b": 7,
+     "V": 1.0,
+     "D_R": 0.093,
+     "D_C": 0.0007
+    },
+    {
+     "case": "h013",
+     "light": "G1",
+     "b": 7,
+     "V": 1.0,
+     "D_R": 0.0498,
+     "D_C": 0.0917
+    },
+    {
+     "case": "h015",
+     "light": "S1",
+     "b": 0,
+     "V": 0.9999,
+     "D_R": 0.0915,
+     "D_C": 0.0179
+    }
+   ],
+   "D_tauR_C_vs_D_adapt_C": {
+    "max_abs_numeric_diff": 0.003325,
+    "n_classification_differs": 0
+   }
+  },
+  "K_meas": {
+   "n_in_group": 368,
+   "measurement_range": {
+    "n_R_measurable": 368,
+    "n_C_measurable": 320,
+    "n_matched": 320,
+    "n_excluded_by_common_def": 48
+   },
+   "effect1_threshold_on_R": {
+    "D_adapt_R": {
+     "n": 368,
+     "success": 121,
+     "mean_D": 0.48694
+    },
+    "D_fix03_R": {
+     "n": 368,
+     "success": 121,
+     "mean_D": 0.48702
+    },
+    "D_fix05_R": {
+     "n": 368,
+     "success": 127,
+     "mean_D": 0.47937
+    }
+   },
+   "effect2_sample_exclusion": {
+    "n_excluded": 48,
+    "excluded_mean_D_adapt_R": 0.2091,
+    "excluded_success_on_R": 19,
+    "reasons_note": "excluded because unit common<500px or branch not co-visible with C; NOT a shadow failure"
+   },
+   "effect3_region_matched": {
+    "n_matched": 320,
+    "R_adapt": {
+     "success": 102,
+     "mean_D": 0.52862
+    },
+    "C_adapt": {
+     "success": 104,
+     "mean_D": 0.52335
+    },
+    "mean_abs_delta_D": 0.00996
+   },
+   "effect5_classification_flips_matched": [
+    {
+     "case": "h004",
+     "light": "S1",
+     "b": 5,
+     "V": 0.9998,
+     "D_R": 0.0581,
+     "D_C": 0.0022
+    },
+    {
+     "case": "h008",
+     "light": "S1",
+     "b": 7,
+     "V": 1.0,
+     "D_R": 0.093,
+     "D_C": 0.0007
+    },
+    {
+     "case": "h013",
+     "light": "G1",
+     "b": 7,
+     "V": 1.0,
+     "D_R": 0.0498,
+     "D_C": 0.0917
+    },
+    {
+     "case": "h015",
+     "light": "S1",
+     "b": 0,
+     "V": 0.9999,
+     "D_R": 0.0915,
+     "D_C": 0.0179
+    }
+   ],
+   "D_tauR_C_vs_D_adapt_C": {
+    "max_abs_numeric_diff": 0.003325,
+    "n_classification_differs": 0
+   }
+  }
+ },
+ "table9_frozen_picks": {
+  "variants": {
+   "D_adapt_R (R)": {
+    "G1": {
+     "pose": {
+      "success": 9,
+      "n_total": 25,
+      "n_measurable": 23
+     },
+     "occ": {
+      "success": 13,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "shadow": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "full": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     }
+    },
+    "S1": {
+     "pose": {
+      "success": 9,
+      "n_total": 25,
+      "n_measurable": 23
+     },
+     "occ": {
+      "success": 12,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "shadow": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "full": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     }
+    }
+   },
+   "D_fix03_R (R)": {
+    "G1": {
+     "pose": {
+      "success": 9,
+      "n_total": 25,
+      "n_measurable": 23
+     },
+     "occ": {
+      "success": 13,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "shadow": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "full": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     }
+    },
+    "S1": {
+     "pose": {
+      "success": 9,
+      "n_total": 25,
+      "n_measurable": 23
+     },
+     "occ": {
+      "success": 12,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "shadow": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "full": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     }
+    }
+   },
+   "D_fix05_R (R)": {
+    "G1": {
+     "pose": {
+      "success": 9,
+      "n_total": 25,
+      "n_measurable": 23
+     },
+     "occ": {
+      "success": 14,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "shadow": {
+      "success": 25,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "full": {
+      "success": 25,
+      "n_total": 25,
+      "n_measurable": 25
+     }
+    },
+    "S1": {
+     "pose": {
+      "success": 9,
+      "n_total": 25,
+      "n_measurable": 23
+     },
+     "occ": {
+      "success": 12,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "shadow": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "full": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     }
+    }
+   },
+   "D_adapt_C (C, K_pass)": {
+    "G1": {
+     "pose": {
+      "success": 9,
+      "n_total": 25,
+      "n_measurable": 23
+     },
+     "occ": {
+      "success": 13,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "shadow": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "full": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     }
+    },
+    "S1": {
+     "pose": {
+      "success": 9,
+      "n_total": 25,
+      "n_measurable": 23
+     },
+     "occ": {
+      "success": 12,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "shadow": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "full": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     }
+    }
+   },
+   "D_tauR_C (C, K_pass)": {
+    "G1": {
+     "pose": {
+      "success": 9,
+      "n_total": 25,
+      "n_measurable": 23
+     },
+     "occ": {
+      "success": 13,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "shadow": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "full": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     }
+    },
+    "S1": {
+     "pose": {
+      "success": 9,
+      "n_total": 25,
+      "n_measurable": 23
+     },
+     "occ": {
+      "success": 12,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "shadow": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     },
+     "full": {
+      "success": 24,
+      "n_total": 25,
+      "n_measurable": 25
+     }
+    }
+   },
+   "D_adapt_C (C, K_elig)": {
+    "G1": {
+     "pose": {
+      "success": 7,
+      "n_total": 25,
+      "n_measurable": 20
+     },
+     "occ": {
+      "success": 10,
+      "n_total": 25,
+      "n_measurable": 22
+     },
+     "shadow": {
+      "success": 21,
+      "n_total": 25,
+      "n_measurable": 22
+     },
+     "full": {
+      "success": 21,
+      "n_total": 25,
+      "n_measurable": 22
+     }
+    },
+    "S1": {
+     "pose": {
+      "success": 8,
+      "n_total": 25,
+      "n_measurable": 20
+     },
+     "occ": {
+      "success": 10,
+      "n_total": 25,
+      "n_measurable": 22
+     },
+     "shadow": {
+      "success": 21,
+      "n_total": 25,
+      "n_measurable": 22
+     },
+     "full": {
+      "success": 21,
+      "n_total": 25,
+      "n_measurable": 22
+     }
+    }
+   },
+   "D_adapt_C (C, K_meas)": {
+    "G1": {
+     "pose": {
+      "success": 7,
+      "n_total": 25,
+      "n_measurable": 20
+     },
+     "occ": {
+      "success": 10,
+      "n_total": 25,
+      "n_measurable": 22
+     },
+     "shadow": {
+      "success": 21,
+      "n_total": 25,
+      "n_measurable": 22
+     },
+     "full": {
+      "success": 21,
+      "n_total": 25,
+      "n_measurable": 22
+     }
+    },
+    "S1": {
+     "pose": {
+      "success": 8,
+      "n_total": 25,
+      "n_measurable": 20
+     },
+     "occ": {
+      "success": 10,
+      "n_total": 25,
+      "n_measurable": 22
+     },
+     "shadow": {
+      "success": 21,
+      "n_total": 25,
+      "n_measurable": 22
+     },
+     "full": {
+      "success": 21,
+      "n_total": 25,
+      "n_measurable": 22
+     }
+    }
+   }
+  },
+  "stored_reference_combined": {
+   "G1": {
+    "pose": 9,
+    "occ": 14,
+    "shadow": 25,
+    "full": 25
+   },
+   "S1": {
+    "pose": 9,
+    "occ": 12,
+    "shadow": 24,
+    "full": 24
+   }
+  },
+  "note": "success counts over 25 placements per cond; n_measurable shows evaluation scope; not-measurable is NOT a shadow failure"
+ }
+}

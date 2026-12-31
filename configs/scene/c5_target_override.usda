@@ -1,0 +1,37 @@
+#usda 1.0
+(
+    subLayers = [
+        @./0521_1.usda@
+    ]
+)
+
+over "World"
+{
+    over "Looks"
+    {
+        over "C5_painted_steel_blue"
+        {
+            token outputs:surface.connect = </World/Looks/C5_painted_steel_blue/Shader.outputs:surface>
+
+            over "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.3, 0.34, 0.4)
+                float inputs:metallic = 0.15
+                float inputs:roughness = 0.5
+            }
+        }
+    }
+}
+
+over "ur5"
+{
+    over "Cube"
+    {
+        over "_08_pudding_box"
+        {
+            rel material:binding = </World/Looks/C5_painted_steel_blue>
+        }
+    }
+}
+

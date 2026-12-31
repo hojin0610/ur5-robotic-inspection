@@ -1,0 +1,556 @@
+{
+  "scope": "T4 control: same-link capsule-vs-mesh sight + FP/FN attribution + missing-variant timing; ALL 200 poses with V present (D-measurable filter removed, review \u00a73); no RGB",
+  "n_records": 200,
+  "v_pass": 0.99,
+  "poses_added_by_dropping_dmeasurable": {
+    "count": 16,
+    "cases": [
+      {
+        "case": "h003",
+        "branch": 1,
+        "V": 0.0,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "forearm_link",
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h003",
+        "branch": 2,
+        "V": 0.0,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "forearm_link",
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h003",
+        "branch": 6,
+        "V": 0.0,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "forearm_link",
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h003",
+        "branch": 7,
+        "V": 0.0,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "forearm_link",
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h011",
+        "branch": 0,
+        "V": 0.013,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "forearm_link",
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h011",
+        "branch": 1,
+        "V": 0.0015,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "forearm_link",
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h011",
+        "branch": 2,
+        "V": 0.0001,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "forearm_link",
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h011",
+        "branch": 4,
+        "V": 0.0161,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "forearm_link",
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h021",
+        "branch": 1,
+        "V": 0.0247,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h021",
+        "branch": 2,
+        "V": 0.0185,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h021",
+        "branch": 4,
+        "V": 0.019,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h021",
+        "branch": 6,
+        "V": 0.0238,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h023",
+        "branch": 1,
+        "V": 0.0,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "forearm_link",
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h023",
+        "branch": 5,
+        "V": 0.0,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "forearm_link",
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h023",
+        "branch": 6,
+        "V": 0.0,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "forearm_link",
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h023",
+        "branch": 7,
+        "V": 0.0,
+        "occluded_true": true,
+        "cap4_block_exist": true,
+        "mesh4_block_exist": true,
+        "cap4_blocking_capsules": [
+          "fore",
+          "upper"
+        ],
+        "mesh4_blocking_links": [
+          "forearm_link",
+          "upper_arm_link"
+        ]
+      }
+    ]
+  },
+  "timing_provenance": "missing_variant_timing_ms is single-pose ray-test FUNCTION cost only; mesh preparation (USD read + per-vertex transform, ~2.3-2.8 s) NOT included; do not use as full-method cost",
+  "exclusion_sets": {
+    "existing": {
+      "capsule_skip": [
+        "w2"
+      ],
+      "mesh_exclude": [
+        "wrist_2_link",
+        "wrist_3_link"
+      ]
+    },
+    "matched": {
+      "capsule_keep": [
+        "upper",
+        "fore",
+        "w1"
+      ],
+      "mesh_keep": [
+        "forearm_link",
+        "upper_arm_link",
+        "wrist_1_link"
+      ],
+      "rationale": "both use exactly the three arm segments upper_arm/forearm/wrist_1"
+    }
+  },
+  "confusion_vs_V": {
+    "cap4_block_exist": {
+      "tp": 62,
+      "fp": 16,
+      "tn": 116,
+      "fn": 6,
+      "n": 200,
+      "acc": 0.89
+    },
+    "cap81_block_exist": {
+      "tp": 62,
+      "fp": 16,
+      "tn": 116,
+      "fn": 6,
+      "n": 200,
+      "acc": 0.89
+    },
+    "capm4_block_matched": {
+      "tp": 62,
+      "fp": 16,
+      "tn": 116,
+      "fn": 6,
+      "n": 200,
+      "acc": 0.89
+    },
+    "mesh4_block_exist": {
+      "tp": 68,
+      "fp": 0,
+      "tn": 132,
+      "fn": 0,
+      "n": 200,
+      "acc": 1.0
+    },
+    "mesh81_block_exist": {
+      "tp": 68,
+      "fp": 0,
+      "tn": 132,
+      "fn": 0,
+      "n": 200,
+      "acc": 1.0
+    },
+    "meshm4_block_matched": {
+      "tp": 68,
+      "fp": 0,
+      "tn": 132,
+      "fn": 0,
+      "n": 200,
+      "acc": 1.0
+    }
+  },
+  "capsule_FP_attribution": {
+    "count": 16,
+    "by_capsule": {
+      "fore": 16
+    },
+    "cases": [
+      {
+        "case": "h001",
+        "branch": 4,
+        "V": 0.9999,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h001",
+        "branch": 6,
+        "V": 0.9999,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h006",
+        "branch": 4,
+        "V": 0.9999,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h006",
+        "branch": 7,
+        "V": 1.0,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h009",
+        "branch": 5,
+        "V": 0.9998,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h009",
+        "branch": 6,
+        "V": 0.9998,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h016",
+        "branch": 1,
+        "V": 0.9998,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h016",
+        "branch": 5,
+        "V": 0.9998,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h017",
+        "branch": 2,
+        "V": 1.0,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h017",
+        "branch": 6,
+        "V": 1.0,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h018",
+        "branch": 1,
+        "V": 0.9998,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h018",
+        "branch": 2,
+        "V": 0.9998,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h020",
+        "branch": 2,
+        "V": 0.9998,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h020",
+        "branch": 3,
+        "V": 0.9998,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h024",
+        "branch": 2,
+        "V": 0.9998,
+        "blocking_capsules": [
+          "fore"
+        ]
+      },
+      {
+        "case": "h024",
+        "branch": 6,
+        "V": 0.9998,
+        "blocking_capsules": [
+          "fore"
+        ]
+      }
+    ]
+  },
+  "capsule_FN_attribution": {
+    "count": 6,
+    "by_mesh_link": {
+      "upper_arm_link": 6
+    },
+    "cases": [
+      {
+        "case": "h000",
+        "branch": 4,
+        "V": 0.5646,
+        "mesh_blocking_links": [
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h007",
+        "branch": 4,
+        "V": 0.507,
+        "mesh_blocking_links": [
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h014",
+        "branch": 1,
+        "V": 0.9874,
+        "mesh_blocking_links": [
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h014",
+        "branch": 3,
+        "V": 0.9731,
+        "mesh_blocking_links": [
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h015",
+        "branch": 6,
+        "V": 0.5044,
+        "mesh_blocking_links": [
+          "upper_arm_link"
+        ]
+      },
+      {
+        "case": "h019",
+        "branch": 5,
+        "V": 0.5996,
+        "mesh_blocking_links": [
+          "upper_arm_link"
+        ]
+      }
+    ]
+  },
+  "missing_variant_timing_ms": {
+    "capsule_4ray": {
+      "mean_ms": 0.2,
+      "sd_ms": 0.0044,
+      "n": 5
+    },
+    "capsule_81ray": {
+      "mean_ms": 3.9683,
+      "sd_ms": 0.0143,
+      "n": 5
+    },
+    "mesh_4ray": {
+      "mean_ms": 24.3998,
+      "sd_ms": 3.8525,
+      "n": 5
+    },
+    "mesh_81ray": {
+      "mean_ms": 410.9207,
+      "sd_ms": 2.1663,
+      "n": 5
+    }
+  },
+  "env": {
+    "cpu": "i9-14900KF",
+    "gpu": "RTX 4070 Ti",
+    "note": "user GUI (full.kit) running concurrently; geometry is CPU-bound"
+  }
+}

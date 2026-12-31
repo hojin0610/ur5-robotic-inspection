@@ -1,0 +1,16 @@
+stage,level,mean_s,median_s,sd_s,min_s,max_s,n,note
+t_IK_181starts,per_placement,1.625339,,,,,1,numpy multi-start
+t_cluster_refine,per_placement,0.028640,,,,,1,numpy
+t_selection_4way,per_placement,0.00003015,,,,,1,numpy argmin
+t_elig_collision,per_branch,0.000922,0.000746,0.000409,0.000548,0.002508,200,PhysX overlap, per branch
+t_capsule_O,per_branch,0.00043072,,,,,200,numpy sight proxy
+t_raytest_S,per_branch,0.492385,0.490761,0.005599,0.483690,0.519921,400,mesh 9x9 shadow, per branch per cond
+t_mesh_usd_read,per_branch,0.492646,,,,,6,config-independent
+t_mesh_py_xform,per_branch,2.343251,,,,,6,FROZEN per-vertex Python
+t_mesh_np_xform,per_branch,0.109053,,,,,6,optimized numpy (identical tris)
+t_render_vis,per_branch,14.019760,14.073324,0.336767,13.333304,14.805599,64,robot-visible 256subframes x2, per branch
+t_render_hid,per_branch,13.244746,13.083876,0.268882,12.954832,13.720493,8,robot-hidden ref, shared per placement-cond
+t_image,per_branch,0.001257,0.001227,0.000136,0.001049,0.001802,64,V/D combine, per branch
+t_geometry[frozen_as_implemented],per_branch,3.328712,,,,,200,A_opt=4.71 A_tot=4.49
+t_geometry[optimized_numpy_xform],per_branch,1.094514,,,,,200,A_opt=14.32 A_tot=12.20
+t_geometry[raytest_only],per_branch,0.492815,,,,,200,A_opt=31.81 A_tot=22.68

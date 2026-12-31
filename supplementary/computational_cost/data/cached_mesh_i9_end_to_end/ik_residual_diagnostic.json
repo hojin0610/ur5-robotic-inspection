@@ -1,0 +1,60 @@
+[
+ {
+  "tag": "single_thread_env",
+  "env": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1"
+  },
+  "numpy": "2.3.1",
+  "orig_enumerate_case": {
+   "timed_s": [
+    2.979480644,
+    2.959576137,
+    2.980991919
+   ],
+   "mean_s": 2.9733495666666667,
+   "n_branches": 8,
+   "max_q_diff_vs_orig": 0.0
+  },
+  "harness_residual_1FK": {
+   "timed_s": [
+    1.76744256,
+    1.775418331,
+    1.765623673
+   ],
+   "mean_s": 1.769494854666667,
+   "n_branches": 8,
+   "max_q_diff_vs_orig": 0.0
+  }
+ },
+ {
+  "tag": "default_thread_env",
+  "env": {
+   "OMP_NUM_THREADS": null,
+   "OPENBLAS_NUM_THREADS": null,
+   "MKL_NUM_THREADS": null
+  },
+  "numpy": "2.3.1",
+  "orig_enumerate_case": {
+   "timed_s": [
+    2.956237579,
+    2.976077696,
+    2.971769419
+   ],
+   "mean_s": 2.9680282313333333,
+   "n_branches": 8,
+   "max_q_diff_vs_orig": 0.0
+  },
+  "harness_residual_1FK": {
+   "timed_s": [
+    1.751627015,
+    1.753704768,
+    1.754469223
+   ],
+   "mean_s": 1.753267002,
+   "n_branches": 8,
+   "max_q_diff_vs_orig": 0.0
+  }
+ }
+]

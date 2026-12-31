@@ -1,0 +1,81 @@
+{
+ "scope": "T20/T21 supplementary pose-application cost decomposition over frozen 200 configs; no render",
+ "host": {
+  "python": "3.12.13",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "machine": "x86_64",
+  "numpy": "2.3.1",
+  "cpu_count": 32,
+  "scipy": "1.17.0",
+  "usd": "(0, 25, 11)",
+  "simulation_app_loaded": true,
+  "cpu_model": "Intel(R) Core(TM) i9-14900KF",
+  "gpu": "NVIDIA GeForce RTX 4070 Ti, 595.99.02, 12282 MiB",
+  "cpu_governor": "powersave",
+  "thread_env": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "16",
+   "MKL_NUM_THREADS": "1"
+  }
+ },
+ "gpu_note": "a separate isaacsim.exp.full.kit process held ~3.6GB VRAM during this run (not spawned by this script); these are CPU articulation ops, GPU-util low",
+ "n_configs": 200,
+ "per_branch_costs_ms": {
+  "t_set_joints": {
+   "mean_ms": 0.2497,
+   "median_ms": 0.2177,
+   "sd_ms": 0.0782,
+   "min_ms": 0.1578,
+   "max_ms": 0.6589,
+   "n": 200
+  },
+  "t_sim_update": {
+   "mean_ms": 0.0033,
+   "median_ms": 0.0029,
+   "sd_ms": 0.0016,
+   "min_ms": 0.0021,
+   "max_ms": 0.0207,
+   "n": 200
+  },
+  "t_kit_update": {
+   "mean_ms": 6.5842,
+   "median_ms": 6.4754,
+   "sd_ms": 1.3503,
+   "min_ms": 4.2548,
+   "max_ms": 17.5438,
+   "n": 200
+  },
+  "t_joint_readback": {
+   "mean_ms": 0.0905,
+   "median_ms": 0.0846,
+   "sd_ms": 0.0198,
+   "min_ms": 0.0587,
+   "max_ms": 0.1885,
+   "n": 200
+  },
+  "t_set_branch_full": {
+   "mean_ms": 229.2779,
+   "median_ms": 227.2859,
+   "sd_ms": 14.2728,
+   "min_ms": 215.68,
+   "max_ms": 366.1765,
+   "n": 200
+  }
+ },
+ "reconciliation_with_frozen_A": {
+  "set_branch_full_s": 0.2293,
+  "note": "set_branch (set joints + kinematic update + settle42) is COMMON: already inside t_render_vis, and the geometry pass (finalval2_fkgeom) pays it per branch too. The earlier t_geometry EXCLUDED it; adding it to the geometry side (common-inclusive) lowers A_optical slightly. It does NOT increase speedup.",
+  "A_optical_frozen_as_before": {
+   "frozen": 4.73,
+   "opt": 14.39,
+   "raytest": 31.97
+  },
+  "A_optical_common_inclusive_geometry+set_branch": {
+   "frozen": 4.43,
+   "opt": 11.9,
+   "raytest": 21.82
+  }
+ },
+ "kit_running_during_timing": true
+}

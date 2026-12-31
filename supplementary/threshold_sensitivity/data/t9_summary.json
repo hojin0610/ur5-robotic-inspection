@@ -1,0 +1,107 @@
+{
+ "host": {
+  "python": "3.12.13",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "machine": "x86_64",
+  "numpy": "2.3.1",
+  "cpu_count": 32,
+  "scipy": "1.17.0",
+  "usd": null,
+  "simulation_app_loaded": false,
+  "cpu_model": "Intel(R) Core(TM) i9-14900KF",
+  "gpu": "NVIDIA GeForce RTX 4070 Ti, 595.99.02, 12282 MiB",
+  "cpu_governor": "powersave",
+  "thread_env": {
+   "OMP_NUM_THREADS": null,
+   "OPENBLAS_NUM_THREADS": null,
+   "MKL_NUM_THREADS": null
+  }
+ },
+ "npz_dir": "<archive>/rev2_handoff_20261203/remaining_experiments_handoff/outputs/isaac/t9_full",
+ "common": "eligible_measurable",
+ "n_obs": 400,
+ "status_agreement_with_stored": 400,
+ "rerender_vs_stored_absdiff_D": {
+  "n": 368,
+  "median_ms": 0.00020884683123547493,
+  "p25_ms": 6.938067276762716e-05,
+  "p75_ms": 0.000753078036122401,
+  "min_ms": 0.0,
+  "max_ms": 0.21219395103216515,
+  "mean_ms": 0.0022685848207464106,
+  "sum_ms": 0.8348392140346791
+ },
+ "outcomes": {
+  "D_adapt_R:G1": {
+   "pose": "9/25",
+   "occ": "13/25",
+   "shadow": "24/25",
+   "full": "24/25",
+   "oracle": "24/25"
+  },
+  "D_adapt_R:S1": {
+   "pose": "9/25",
+   "occ": "12/25",
+   "shadow": "24/25",
+   "full": "24/25",
+   "oracle": "24/25"
+  },
+  "D_fix03_R:G1": {
+   "pose": "9/25",
+   "occ": "13/25",
+   "shadow": "24/25",
+   "full": "24/25",
+   "oracle": "24/25"
+  },
+  "D_fix03_R:S1": {
+   "pose": "9/25",
+   "occ": "12/25",
+   "shadow": "24/25",
+   "full": "24/25",
+   "oracle": "24/25"
+  },
+  "D_fix05_R:G1": {
+   "pose": "9/25",
+   "occ": "14/25",
+   "shadow": "25/25",
+   "full": "25/25",
+   "oracle": "25/25"
+  },
+  "D_fix05_R:S1": {
+   "pose": "9/25",
+   "occ": "12/25",
+   "shadow": "24/25",
+   "full": "24/25",
+   "oracle": "24/25"
+  },
+  "D_adapt_C:G1": {
+   "pose": "7/25",
+   "occ": "11/25",
+   "shadow": "22/25",
+   "full": "22/25",
+   "oracle": "22/25"
+  },
+  "D_adapt_C:S1": {
+   "pose": "8/25",
+   "occ": "11/25",
+   "shadow": "22/25",
+   "full": "22/25",
+   "oracle": "22/25"
+  },
+  "D_tauR_C:G1": {
+   "pose": "7/25",
+   "occ": "11/25",
+   "shadow": "22/25",
+   "full": "22/25",
+   "oracle": "22/25"
+  },
+  "D_tauR_C:S1": {
+   "pose": "8/25",
+   "occ": "11/25",
+   "shadow": "22/25",
+   "full": "22/25",
+   "oracle": "22/25"
+  }
+ }
+}

@@ -1,0 +1,255 @@
+{
+  "root_layer": "<archive>/inspection_exp1_prelim_20261031/scene/0521_1.usda",
+  "used_layers": [
+    "<isaac-sim>/kit/resources/models/camera/camera.usd",
+    "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Props/Mounts/ThorlabsTable/table_instanceable.usd",
+    "anon:0x72ea4c05b910",
+    "<archive>/inspection_exp1_prelim_20261031/scene/0521_1.usda",
+    "<archive>/inspection_exp1_prelim_20261031/scene/ur5_base.usd",
+    "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Props/Mounts/ThorlabsTable/Props/instaceable_meshes.usd",
+    "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Samples/Examples/FrankaNutBolt/SubUSDs/Shop_Table/Shop_Table.usd",
+    "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/Props/YCB/Axis_Aligned/008_pudding_box.usd"
+  ],
+  "meters_per_unit": 1.0,
+  "target": {
+    "path": "/ur5/Cube",
+    "composed_meshes": [
+      "/ur5/Cube/_08_pudding_box"
+    ],
+    "world_bbox_min_m": [
+      0.05509136390058364,
+      0.4931730758008419,
+      0.7507647399433388
+    ],
+    "world_bbox_max_m": [
+      0.14490832707169254,
+      0.6068274180324658,
+      0.7892361100188767
+    ],
+    "world_bbox_size_m": [
+      0.0898169631711089,
+      0.11365434223162385,
+      0.038471370075537914
+    ],
+    "world_pose": {
+      "position_m": [
+        0.09999993608518755,
+        0.5499999965771483,
+        0.77
+      ],
+      "rotation_xyzw": [
+        0.0,
+        0.0,
+        0.7071067932881645,
+        -0.7071067690849303
+      ]
+    },
+    "semantic": "target_cube",
+    "asset_paths": [
+      {
+        "prim": "/ur5/Cube/Looks/OmniPBR/Shader",
+        "attr": "info:mdl:sourceAsset",
+        "path": "OmniPBR.mdl",
+        "resolved": "<isaac-sim>/kit/mdl/core/Base/OmniPBR.mdl"
+      },
+      {
+        "prim": "/ur5/Cube/Looks/OmniPBR/Shader",
+        "attr": "inputs:diffuse_texture",
+        "path": "Materials/Textures/008_pudding_box_COLOR.png",
+        "resolved": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/Props/YCB/Axis_Aligned/Materials/Textures/008_pudding_box_COLOR.png"
+      }
+    ],
+    "unresolved_asset_paths": []
+  },
+  "camera": {
+    "path": "/ur5/wrist_3_link/Camera",
+    "local_translate": "(0, 0, 0.05)",
+    "local_orient": "(6.123233995736766e-17, 1, 0, 0)",
+    "local_scale": "(0.20000000298023224, 0.20000000298023224, 0.05)",
+    "lens": {
+      "focalLength": "18.14756202697754",
+      "horizontalAperture": "20.954999923706055",
+      "verticalAperture": "15.290800094604492",
+      "clippingRange": "(0.01, 10000000)",
+      "exposure:time": "1.0",
+      "exposure:fStop": "1.0"
+    }
+  },
+  "lights": [
+    {
+      "path": "/ur5/wrist_3_link/InspectionLight",
+      "type": "DiskLight",
+      "intensity": "500.0",
+      "color": "(1, 1, 1)",
+      "visibility": "inherited",
+      "orient": "(0, 1, 0, 0)",
+      "radius": "0.029999999329447746",
+      "angle": null
+    },
+    {
+      "path": "/ur5/DistantLight",
+      "type": "DistantLight",
+      "intensity": "3000.0",
+      "color": "(1, 1, 1)",
+      "visibility": "inherited",
+      "orient": "(0.6532814824381883, 0.2705980500730985, 0.27059805007309845, 0.6532814824381882)",
+      "radius": null,
+      "angle": "1.0"
+    },
+    {
+      "path": "/World/case1_light",
+      "type": "SphereLight",
+      "intensity": "5000.0",
+      "color": "(1, 1, 1)",
+      "visibility": "inherited",
+      "orient": null,
+      "radius": "0.05000000074505806",
+      "angle": null
+    }
+  ],
+  "joint_specs": [
+    {
+      "path": "/ur5/joints/shoulder_pan_joint",
+      "name": "shoulder_pan_joint",
+      "axis": "Z",
+      "lower_deg": "-360.0",
+      "upper_deg": "360.0",
+      "saved_state_deg": "156.29942321777344"
+    },
+    {
+      "path": "/ur5/joints/shoulder_lift_joint",
+      "name": "shoulder_lift_joint",
+      "axis": "Z",
+      "lower_deg": "-360.0",
+      "upper_deg": "360.0",
+      "saved_state_deg": "-61.39537048339844"
+    },
+    {
+      "path": "/ur5/joints/elbow_joint",
+      "name": "elbow_joint",
+      "axis": "Z",
+      "lower_deg": "-180.0",
+      "upper_deg": "180.0",
+      "saved_state_deg": "68.7014389038086"
+    },
+    {
+      "path": "/ur5/joints/wrist_1_joint",
+      "name": "wrist_1_joint",
+      "axis": "Z",
+      "lower_deg": "-360.0",
+      "upper_deg": "360.0",
+      "saved_state_deg": "82.69999694824219"
+    },
+    {
+      "path": "/ur5/joints/wrist_2_joint",
+      "name": "wrist_2_joint",
+      "axis": "Z",
+      "lower_deg": "-360.0",
+      "upper_deg": "360.0",
+      "saved_state_deg": "90.0"
+    },
+    {
+      "path": "/ur5/joints/wrist_3_joint",
+      "name": "wrist_3_joint",
+      "axis": "Z",
+      "lower_deg": "-360.0",
+      "upper_deg": "360.0",
+      "saved_state_deg": "3.8758982690012544e-09"
+    }
+  ],
+  "robot_base": {
+    "path": "/ur5",
+    "translate": "(0, 0.05, 0.79)",
+    "orient": "(-0.70710677, 0, 0, 0.70710677)",
+    "scale": "(1, 1, 1)"
+  },
+  "physx_self_collisions_enabled": "False",
+  "external_geometry": {
+    "/Shop_Table": {
+      "prim_valid": true,
+      "composed_gprims": [
+        "/Shop_Table/shop_table"
+      ]
+    },
+    "/table_instanceable": {
+      "prim_valid": true,
+      "composed_gprims": [
+        "/__Prototype_11/Cube",
+        "/__Prototype_15/visuals"
+      ]
+    }
+  },
+  "renderable_collision_gprims": [],
+  "lights_after_setup": [
+    {
+      "path": "/ur5/wrist_3_link/InspectionLight",
+      "type": "DiskLight",
+      "intensity": "0.0",
+      "color": "(1, 1, 1)",
+      "visibility": "inherited",
+      "orient": "(0, 1, 0, 0)",
+      "radius": "0.029999999329447746",
+      "angle": null
+    },
+    {
+      "path": "/ur5/DistantLight",
+      "type": "DistantLight",
+      "intensity": "5000.0",
+      "color": "(1, 1, 1)",
+      "visibility": "inherited",
+      "orient": "(0.8660254037844386, -9.184850993605148e-17, 0.5, 0)",
+      "radius": null,
+      "angle": "1.0"
+    },
+    {
+      "path": "/World/case1_light",
+      "type": "SphereLight",
+      "intensity": "0.0",
+      "color": "(1, 1, 1)",
+      "visibility": "inherited",
+      "orient": null,
+      "radius": "0.05000000074505806",
+      "angle": null
+    }
+  ],
+  "exposure": {
+    "resolution": [
+      512,
+      512
+    ],
+    "histogram_auto_exposure_enabled": false,
+    "camera_auto_exposure_enabled": false,
+    "exposure_time": 0.02,
+    "f_stop": 5.0,
+    "responsivity": 1.1026709
+  },
+  "inspection_region": "all visible pixels of the composed pudding-box target",
+  "solver_target_half_extent_base_m": [
+    0.057,
+    0.045,
+    0.019
+  ],
+  "experimental_target_half_extent_base_m": [
+    0.056827171115811925,
+    0.04490848158555445,
+    0.019235685037768957
+  ],
+  "solver_extent_matches_scene_within_5mm": true,
+  "solver_sampling": "prior solver used 15 surface points; preliminary image metric uses all target pixels and no solver ray sampling",
+  "source_stage": "<archive>/ur5 (2)/configuration/0521_1.usda",
+  "run_stage": "<archive>/inspection_exp1_prelim_20261031/scene/0521_1.usda",
+  "isaac_version": "6.0.1-rc.7+release.42383.32955d8d.gl",
+  "host_platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+  "renderer_settings": {
+    "/rtx/rendermode": "RealTimePathTracing",
+    "/rtx/pathtracing/spp": 1,
+    "/rtx/pathtracing/totalSpp": 512,
+    "/rtx/post/histogram/enabled": false,
+    "/rtx/post/tonemap/op": 6
+  },
+  "gpu_query": {
+    "returncode": 0,
+    "stdout": "NVIDIA GeForce RTX 5090, 32607 MiB, 595.99.02",
+    "stderr": ""
+  }
+}

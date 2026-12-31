@@ -1,0 +1,3689 @@
+{
+  "_R_parent": [
+    [
+      -3.422854200071287e-08,
+      -0.9999999999989995,
+      0.0
+    ],
+    [
+      0.9999999999989995,
+      -3.422854200071287e-08,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.9999999999989999
+    ]
+  ],
+  "_frozen": {
+    "shadow": "mesh blocking-ratio 9x9 top grid, light dir=az_el_to_dir@R_parent",
+    "FAR": 5.0
+  },
+  "_failed_cases": [],
+  "h000": {
+    "oriented_top_corners_world": [
+      [
+        0.0851300633230486,
+        0.5651173518705817,
+        0.7892361100188766
+      ],
+      [
+        0.17120978614143695,
+        0.5907565307570803,
+        0.7892361100188766
+      ],
+      [
+        0.11757386854883334,
+        0.4561921100220618,
+        0.7892361100188766
+      ],
+      [
+        0.20365359136722166,
+        0.4818312889085604,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.7550926208496094e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.7407
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.892903722307538
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.719329833984375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0494,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.942091507199147
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.9788742065429688e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0006924954997661415,
+        "dist_start_rad": 3.6853040108985504
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.135204315185547e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0123,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.426848583568077
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.775161743164062e-06,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.696941723884776
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.0176172256469727e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0007576862902223975,
+        "dist_start_rad": 5.852166362178917
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.135204315185547e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.7407
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.044581484193722
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.745359420776367e-06,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 9.694699059457332e-05,
+        "dist_start_rad": 6.087583504466047
+      }
+    }
+  },
+  "h001": {
+    "oriented_top_corners_world": [
+      [
+        -0.08555443720635739,
+        0.7219491017064984,
+        0.7892361100188766
+      ],
+      [
+        0.002621234300888328,
+        0.7390411211515712,
+        0.7892361100188766
+      ],
+      [
+        -0.06392620362500526,
+        0.610371647346589,
+        0.7892361100188766
+      ],
+      [
+        0.024249467882240465,
+        0.6274636667916617,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.0265579223632812e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8765,
+          "S1": 0.6914
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.765284217523308
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.0287930965423584e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.5926,
+          "S1": 0.2469
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 8.040491893560127
+      },
+      "2": {
+        "collision_free": false,
+        "pose_ok": true,
+        "self_hits": [
+          [
+            "base_link",
+            "upper_arm_link"
+          ]
+        ],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 0.00010186433792114258,
+        "shadow_mesh_ratio": {
+          "G1": 0.6914,
+          "S1": 0.7284
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.149337186906264
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.6597251892089844e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 8.538722636722092
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 7.367134094238281e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.321,
+          "S1": 0.9506
+        },
+        "occ_proxy": 0.00020308496686385552,
+        "dist_start_rad": 7.257416670232021
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 0.00010156631469726562,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.068969040327911
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 7.358193397521973e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9753,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.00020298030435363806,
+        "dist_start_rad": 4.221247174398255
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.6597251892089844e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.5432,
+          "S1": 0.7284
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 8.500152713783066
+      }
+    }
+  },
+  "h002": {
+    "oriented_top_corners_world": [
+      [
+        0.23899649295372793,
+        0.494405512783346,
+        0.7892361100188766
+      ],
+      [
+        0.32875822831501345,
+        0.49125637966532937,
+        0.7892361100188766
+      ],
+      [
+        0.23501158134781058,
+        0.3808210539486082,
+        0.7892361100188766
+      ],
+      [
+        0.3247733167090961,
+        0.37767192083059165,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.063678741455078e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.6296,
+          "S1": 0.9012
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.741577766135024
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.7434358596801758e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 0.9506
+        },
+        "occ_proxy": 0.0009638498627063686,
+        "dist_start_rad": 5.649132351032763
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.063678741455078e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.581250049557944
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.24249267578125e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.7037,
+          "S1": 0.8765
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.491393920738657
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.230571746826172e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.385000249482074
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 1,
+        "query_errors": 0,
+        "joint_err_rad": 9.298324584960938e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.9136,
+          "S1": 0.7531
+        },
+        "occ_proxy": 5.83403102111196e-06,
+        "dist_start_rad": 6.725789927811231
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.71661376953125e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 0.9753
+        },
+        "occ_proxy": 0.0007915110353327708,
+        "dist_start_rad": 4.967570981038105
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.298324584960938e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.9753,
+          "S1": 0.8889
+        },
+        "occ_proxy": 0.0004083216828458859,
+        "dist_start_rad": 5.726412325701399
+      }
+    }
+  },
+  "h003": {
+    "oriented_top_corners_world": [
+      [
+        0.0609021890004394,
+        0.5135593123498606,
+        0.7892361100188766
+      ],
+      [
+        0.14980072650926646,
+        0.5263708775647794,
+        0.7892361100188766
+      ],
+      [
+        0.07711393775847564,
+        0.40106714368246627,
+        0.7892361100188766
+      ],
+      [
+        0.16601247526730267,
+        0.413878708897385,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.8133392333984375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.8889
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 3.112205964455336
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.265108585357666e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9877,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0012488999306460738,
+        "dist_start_rad": 5.013992948338348
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.239776611328125e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9506,
+          "S1": 0.9506
+        },
+        "occ_proxy": 0.00041506873942120763,
+        "dist_start_rad": 5.0407481464624455
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.170967102050781e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.69183981433537
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.170967102050781e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.8642
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.102545080317447
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.8133392333984375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.994402639637114
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 6.198883056640625e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.9506,
+          "S1": 0.9506
+        },
+        "occ_proxy": 0.00027247041406486434,
+        "dist_start_rad": 3.5185405450928546
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 6.318092346191406e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.9877,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0012032052399336111,
+        "dist_start_rad": 7.609355920024823
+      }
+    }
+  },
+  "h004": {
+    "oriented_top_corners_world": [
+      [
+        0.1924454043989913,
+        0.48941988717459955,
+        0.7892361100188766
+      ],
+      [
+        0.27701074721176017,
+        0.5196818925513641,
+        0.7892361100188766
+      ],
+      [
+        0.2307389321493053,
+        0.3824109410919325,
+        0.7892361100188766
+      ],
+      [
+        0.31530427496207414,
+        0.4126729464686971,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.2901763916015625e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.228834613054857
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 7.763504981994629e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.9012,
+          "S1": 0.9012
+        },
+        "occ_proxy": 4.262649166396809e-05,
+        "dist_start_rad": 6.711723146591037
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 7.3909759521484375e-06,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 0.9506
+        },
+        "occ_proxy": 5.0924660716894644e-05,
+        "dist_start_rad": 4.43630156003339
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.2901763916015625e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8642,
+          "S1": 0.0247
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.818402201654303
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.8773134797811508e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.6173,
+          "S1": 0.679
+        },
+        "occ_proxy": 0.0005663426255229738,
+        "dist_start_rad": 4.799301874910518
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.921985626220703e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8642,
+          "S1": 0.0741
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.634907066656199
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.921985626220703e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.472123391758602
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.9073486328125e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9383,
+          "S1": 0.7654
+        },
+        "occ_proxy": 0.0005668141178255731,
+        "dist_start_rad": 4.572394383718106
+      }
+    }
+  },
+  "h005": {
+    "oriented_top_corners_world": [
+      [
+        -0.01284449492245765,
+        0.5564344882783296,
+        0.7892361100188766
+      ],
+      [
+        0.07693018845949495,
+        0.559189918940605,
+        0.7892361100188766
+      ],
+      [
+        -0.009357774223804786,
+        0.44283364502416717,
+        0.7892361100188766
+      ],
+      [
+        0.08041690915814781,
+        0.44558907568644257,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 7.137656211853027e-06,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0006462249193512507,
+        "dist_start_rad": 6.852362462358269
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.4781951904296875e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.963,
+          "S1": 0.963
+        },
+        "occ_proxy": 0.0003031540137373722,
+        "dist_start_rad": 4.041917781671791
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.1948089599609375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.02749907323364
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.24249267578125e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.886263065111896
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.1948089599609375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.4815,
+          "S1": 0.5802
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.23105050924707
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 6.4373016357421875e-06,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0002906000342525,
+        "dist_start_rad": 8.060572558750172
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.5109777450561523e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0005644384411008747,
+        "dist_start_rad": 6.365034989822299
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.24249267578125e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.5062,
+          "S1": 0.7407
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.952385308545917
+      }
+    }
+  },
+  "h006": {
+    "oriented_top_corners_world": [
+      [
+        0.05948417522354392,
+        0.6474633260947058,
+        0.7892361100188766
+      ],
+      [
+        0.14583681204151394,
+        0.6721677445061603,
+        0.7892361100188766
+      ],
+      [
+        0.09074513497212568,
+        0.5381927389960508,
+        0.7892361100188766
+      ],
+      [
+        0.17709777179009567,
+        0.5628971574075053,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.254413604736328e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0617,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.023956944879375
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.254413604736328e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.493051674890477
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.430511474609375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8642,
+          "S1": 0.7531
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.942589546429201
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.4692544937133789e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8272,
+          "S1": 0.716
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.428278501569469
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.62396240234375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0006966859854571178,
+        "dist_start_rad": 6.705370902328823
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 5.817413330078125e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0247
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.972801393515118
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 5.817413330078125e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.1235,
+          "S1": 0.037
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.884700281783705
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.6654993891716003e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0006972302938222343,
+        "dist_start_rad": 5.764201058767732
+      }
+    }
+  },
+  "h007": {
+    "oriented_top_corners_world": [
+      [
+        0.2209168866471695,
+        0.5332030954366087,
+        0.7892361100188766
+      ],
+      [
+        0.31007733647331215,
+        0.5223633370784007,
+        0.7892361100188766
+      ],
+      [
+        0.20720026138295455,
+        0.4203795030427822,
+        0.7892361100188766
+      ],
+      [
+        0.29636071120909724,
+        0.40953974468457416,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.254413604736328e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9506,
+          "S1": 0.6914
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 3.2749383441462925
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.156763553619385e-06,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.00018447090002361374,
+        "dist_start_rad": 6.775401248561204
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.254413604736328e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 8.40984672868944
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 4.172325134277344e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9506,
+          "S1": 0.8025
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.508308833972476
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.298324584960938e-06,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.927463535261246
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.1696090698242188e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9753,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0005530509012889179,
+        "dist_start_rad": 7.538706767323097
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 4.1604042053222656e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.976310722040283
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.147536724805832e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.7654,
+          "S1": 0.8148
+        },
+        "occ_proxy": 0.0005571605341355523,
+        "dist_start_rad": 3.957026242453535
+      }
+    }
+  },
+  "h008": {
+    "oriented_top_corners_world": [
+      [
+        -0.05079506990949468,
+        0.5812176841407491,
+        0.7892361100188766
+      ],
+      [
+        0.03442636123561698,
+        0.6095795220227243,
+        0.7892361100188766
+      ],
+      [
+        -0.014906013237222153,
+        0.4733785241826819,
+        0.7892361100188766
+      ],
+      [
+        0.0703154179078895,
+        0.501740362064657,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.968311309814453e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 2.7534105799068667
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.049041748046875e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8272,
+          "S1": 0.9136
+        },
+        "occ_proxy": 5.302633470657019e-05,
+        "dist_start_rad": 7.990572278868365
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.968311309814453e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8148,
+          "S1": 0.0123
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 3.667867753145942
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.1948089599609375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.805097154119748
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.8909573554992676e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 0.8765
+        },
+        "occ_proxy": 0.0008706627273077024,
+        "dist_start_rad": 6.4936807653349895
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.8596649169921875e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 0.9506
+        },
+        "occ_proxy": 0.0006980963370044253,
+        "dist_start_rad": 6.936110117162781
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.0341405868530273e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.642,
+          "S1": 0.4691
+        },
+        "occ_proxy": 0.0002630957901841351,
+        "dist_start_rad": 4.035334515591373
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.3020973205566406e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8148,
+          "S1": 0.1111
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.595971962771885
+      }
+    }
+  },
+  "h009": {
+    "oriented_top_corners_world": [
+      [
+        0.12658356689186454,
+        0.6886035074849155,
+        0.7892361100188766
+      ],
+      [
+        0.2140572634702674,
+        0.708985817986278,
+        0.7892361100188766
+      ],
+      [
+        0.15237533326960506,
+        0.5779143318786113,
+        0.7892361100188766
+      ],
+      [
+        0.23984902984800793,
+        0.5982966423799737,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.0254403352737427e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.963,
+          "S1": 0.8765
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 8.082138463637639
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.002716064453125e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.963,
+          "S1": 0.8148
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.0341601158454825
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.7789344787597656e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0494,
+          "S1": 0.2593
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.846127014731617
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.7789344787597656e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 9.450367989628587
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 0.00011396408081054688,
+        "shadow_mesh_ratio": {
+          "G1": 0.1358,
+          "S1": 0.3704
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.407163805305561
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 8.210539817810059e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.3704,
+          "S1": 0.5185
+        },
+        "occ_proxy": 0.00018199734601406575,
+        "dist_start_rad": 4.0584082019912415
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 8.249282836914062e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.5062,
+          "S1": 0.8148
+        },
+        "occ_proxy": 0.00018202174173817805,
+        "dist_start_rad": 6.9967355170932315
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 0.00011348724365234375,
+        "shadow_mesh_ratio": {
+          "G1": 0.0123,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.914030590297013
+      }
+    }
+  },
+  "h010": {
+    "oriented_top_corners_world": [
+      [
+        0.012057672607763636,
+        0.47891622828111924,
+        0.7892361100188766
+      ],
+      [
+        0.10096118531446484,
+        0.4916932233454473,
+        0.7892361100188766
+      ],
+      [
+        0.028225676313068007,
+        0.36641776400061243,
+        0.7892361100188766
+      ],
+      [
+        0.11712918901976921,
+        0.3791947590649405,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.337860107421875e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.756923202398859
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.4318695068359375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0864,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.477780188458756
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.4199485778808594e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.845115087506307
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 6.67572021484375e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.6667,
+          "S1": 0.7284
+        },
+        "occ_proxy": 0.0005350998551793555,
+        "dist_start_rad": 9.987263840328481
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.337860107421875e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0247,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.139722677779226
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 6.67572021484375e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.6667,
+          "S1": 0.679
+        },
+        "occ_proxy": 0.0008220723336540797,
+        "dist_start_rad": 6.579047521809786
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.417533874511719e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.8148,
+          "S1": 0.8148
+        },
+        "occ_proxy": 0.0011661769667372002,
+        "dist_start_rad": 7.550716489212205
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.417533874511719e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.8519,
+          "S1": 0.8642
+        },
+        "occ_proxy": 0.00022616103834811893,
+        "dist_start_rad": 8.229830867909467
+      }
+    }
+  },
+  "h011": {
+    "oriented_top_corners_world": [
+      [
+        -0.05318700465213446,
+        0.5485647422175929,
+        0.7892361100188766
+      ],
+      [
+        0.035778072167222445,
+        0.5362237017026942,
+        0.7892361100188766
+      ],
+      [
+        -0.06880335167016371,
+        0.43598837473711455,
+        0.7892361100188766
+      ],
+      [
+        0.020161725149193184,
+        0.42364733422221584,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.3589859008789062e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0010499971282680021,
+        "dist_start_rad": 6.238177508309334
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 7.092952728271484e-06,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0004273579636165193,
+        "dist_start_rad": 6.967458740427533
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.3247132301330566e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0003542431178735258,
+        "dist_start_rad": 6.112102052521733
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.8133392333984375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.129923605407499
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 6.9141387939453125e-06,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0010861640270875671,
+        "dist_start_rad": 7.795267181131436
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.135204315185547e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9383,
+          "S1": 0.5679
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.482361686060296
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.135204315185547e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.5611509168899005
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.7894973754882812e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9136,
+          "S1": 0.6173
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 3.6714743921453428
+      }
+    }
+  },
+  "h012": {
+    "oriented_top_corners_world": [
+      [
+        0.01580086125916251,
+        0.4693212205638729,
+        0.7892361100188766
+      ],
+      [
+        0.10409601766582251,
+        0.48578486322240655,
+        0.7892361100188766
+      ],
+      [
+        0.036633947142488604,
+        0.3575925700669428,
+        0.7892361100188766
+      ],
+      [
+        0.1249291035491486,
+        0.3740562127254764,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 8.940696716308594e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.8519,
+          "S1": 0.8519
+        },
+        "occ_proxy": 0.001553111169969256,
+        "dist_start_rad": 6.16066750057116
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 6.67572021484375e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.7654,
+          "S1": 0.7284
+        },
+        "occ_proxy": 0.0010829750471998828,
+        "dist_start_rad": 5.57970041665379
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.1696090698242188e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0617,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.703511573055828
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.147125244140625e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0247,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.162102755265443
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 6.67572021484375e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.7778,
+          "S1": 0.8148
+        },
+        "occ_proxy": 0.0005595343027712315,
+        "dist_start_rad": 7.093909700468337
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.1696090698242188e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0247
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.338621451939481
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.059906005859375e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.9012,
+          "S1": 0.9012
+        },
+        "occ_proxy": 0.0003995650936236508,
+        "dist_start_rad": 5.0258285200753825
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.147125244140625e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.392741306504772
+      }
+    }
+  },
+  "h013": {
+    "oriented_top_corners_world": [
+      [
+        0.04117282396309924,
+        0.5863076164232753,
+        0.7892361100188766
+      ],
+      [
+        0.13083251422698314,
+        0.5916204420602454,
+        0.7892361100188766
+      ],
+      [
+        0.04789567109199771,
+        0.4728522854080751,
+        0.7892361100188766
+      ],
+      [
+        0.13755536135588162,
+        0.4781651110450451,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.298324584960938e-06,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.00015985743709814632,
+        "dist_start_rad": 7.281882615655411
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.123283386230469e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.148830566624462
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.492039680480957e-06,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.000625821037646579,
+        "dist_start_rad": 7.929819844020066
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.635883331298828e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.1481,
+          "S1": 0.8025
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.541733738566398
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.9788742065429688e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0005534656203407147,
+        "dist_start_rad": 7.5406913513277205
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.6716461181640625e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.925195453420577
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.9505620002746582e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0005683504689999362,
+        "dist_start_rad": 8.49128347210258
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.123283386230469e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0617,
+          "S1": 0.7654
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.739310844350166
+      }
+    }
+  },
+  "h014": {
+    "oriented_top_corners_world": [
+      [
+        -0.015435898871184114,
+        0.6242219907735774,
+        0.7892361100188766
+      ],
+      [
+        0.07099387205638713,
+        0.6486551827851015,
+        0.7892361100188766
+      ],
+      [
+        0.015481851115088558,
+        0.5148537982079437,
+        0.7892361100188766
+      ],
+      [
+        0.10191162204265981,
+        0.5392869902194678,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.5317072868347168e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 0.8642
+        },
+        "occ_proxy": 0.0007613360608691422,
+        "dist_start_rad": 3.917400988168196
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.2874603271484375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.6543,
+          "S1": 0.2593
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.626174990926429
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.5987625122070312e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 0.8395
+        },
+        "occ_proxy": 0.0007119060081579616,
+        "dist_start_rad": 4.1946540503519065
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.2576580047607422e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.3457,
+          "S1": 0.4938
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.96703902842003
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 4.1484832763671875e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.4815
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.443755198509343
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.0279159545898438e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.4074
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.85049459581028
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 4.1425228118896484e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.6543,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.798534490754765
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.0279159545898438e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.6296,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.998674254863621
+      }
+    }
+  },
+  "h015": {
+    "oriented_top_corners_world": [
+      [
+        0.16938535829454904,
+        0.5407210284253509,
+        0.7892361100188766
+      ],
+      [
+        0.2581518507789138,
+        0.554417596845494,
+        0.7892361100188766
+      ],
+      [
+        0.18671698970333636,
+        0.428395949471463,
+        0.7892361100188766
+      ],
+      [
+        0.27548348218770113,
+        0.4420925178916061,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.2782554626464844e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.6667,
+          "S1": 0.0988
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 2.0903824247955
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.2782554626464844e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.7234550072454375
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.15284526348114e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.7531,
+          "S1": 0.679
+        },
+        "occ_proxy": 0.0006154237012245741,
+        "dist_start_rad": 5.996862584983788
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.119510650634766e-06,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 0.9877
+        },
+        "occ_proxy": 4.3908295388970744e-05,
+        "dist_start_rad": 6.8607133124482935
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.193450927734375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9506,
+          "S1": 0.8395
+        },
+        "occ_proxy": 0.0005982119364731846,
+        "dist_start_rad": 7.495415017845468
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 4.172325134277344e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.679,
+          "S1": 0.1481
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.303832363919711
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.298324584960938e-06,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 0.9877
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 8.152683021830097
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 4.1961669921875e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.194909441880648
+      }
+    }
+  },
+  "h016": {
+    "oriented_top_corners_world": [
+      [
+        -0.07270382410655853,
+        0.7137070574997548,
+        0.7892361100188766
+      ],
+      [
+        0.016515048827469916,
+        0.703359164629893,
+        0.7892361100188766
+      ],
+      [
+        -0.08579804300698804,
+        0.6008095365319548,
+        0.7892361100188766
+      ],
+      [
+        0.00342082992704041,
+        0.590461643662093,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.7978250980377197e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8889,
+          "S1": 0.9136
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.498932999024663
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 5.6743621826171875e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.3827,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0004773171023494217,
+        "dist_start_rad": 6.166162090782027
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.528594970703125e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.5185,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 8.678571880427778
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 8.487701416015625e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.43553874661549
+      },
+      "4": {
+        "collision_free": false,
+        "pose_ok": true,
+        "self_hits": [
+          [
+            "base_link",
+            "upper_arm_link"
+          ]
+        ],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 8.434057235717773e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.679,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.080073149913471
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 5.733966827392578e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 0.3333
+        },
+        "occ_proxy": 0.00047710709694851817,
+        "dist_start_rad": 6.764160765615899
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.7881393432617188e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9136,
+          "S1": 0.5679
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.438474714272167
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.516674041748047e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.585077577968767
+      }
+    }
+  },
+  "h017": {
+    "oriented_top_corners_world": [
+      [
+        -0.020984849899789028,
+        0.6466282107576748,
+        0.7892361100188766
+      ],
+      [
+        0.06367331085855957,
+        0.6766295772511872,
+        0.7892361100188766
+      ],
+      [
+        0.01697886552697378,
+        0.5395018128891617,
+        0.7892361100188766
+      ],
+      [
+        0.10163702628532238,
+        0.569503179382674,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 5.2869319915771484e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.7284,
+          "S1": 0.5556
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.021776890454885
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.1948089599609375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.7284,
+          "S1": 0.4074
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.89732557861572
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.2920390367507935e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 0.9877
+        },
+        "occ_proxy": 0.0007016647186507049,
+        "dist_start_rad": 6.47457397111118
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 5.14984130859375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.82206479450157
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.4066696166992188e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8642,
+          "S1": 0.9259
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 8.988226250553927
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.1948089599609375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.845084962858438
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.2901763916015625e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 0.9383
+        },
+        "occ_proxy": 0.0006967019954532497,
+        "dist_start_rad": 6.356740184069349
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.4007091522216797e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.6667,
+          "S1": 0.716
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.385518341810797
+      }
+    }
+  },
+  "h018": {
+    "oriented_top_corners_world": [
+      [
+        0.06179028432489435,
+        0.7286312674478234,
+        0.7892361100188766
+      ],
+      [
+        0.1515833306151089,
+        0.7265588262815098,
+        0.7892361100188766
+      ],
+      [
+        0.059167818221770384,
+        0.6150071877779524,
+        0.7892361100188766
+      ],
+      [
+        0.14896086451198493,
+        0.6129347466116389,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.0429491996765137e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.2716,
+          "S1": 0.1728
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 2.4582574884995347
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 6.747245788574219e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.963,
+          "S1": 0.8642
+        },
+        "occ_proxy": 0.00020237053648025866,
+        "dist_start_rad": 6.383244335884667
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 6.774067878723145e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0002023131596507299,
+        "dist_start_rad": 5.120662753447155
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.250640869140625e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.603898737256054
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.0742416381835938e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.6049,
+          "S1": 0.6914
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.162562803427407
+      },
+      "5": {
+        "collision_free": false,
+        "pose_ok": true,
+        "self_hits": [
+          [
+            "base_link",
+            "upper_arm_link"
+          ]
+        ],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.322166442871094e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.3827,
+          "S1": 0.7654
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.6469170290446415
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.3974647521972656e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.235252041598801
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.3974647521972656e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.2963,
+          "S1": 0.7654
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.405171168618455
+      }
+    }
+  },
+  "h019": {
+    "oriented_top_corners_world": [
+      [
+        0.19017553196173692,
+        0.5419240142754599,
+        0.7892361100188766
+      ],
+      [
+        0.27959109820937633,
+        0.5504059177810683,
+        0.7892361100188766
+      ],
+      [
+        0.20090852877485924,
+        0.4287775976786594,
+        0.7892361100188766
+      ],
+      [
+        0.2903240950224986,
+        0.43725950118426793,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.325939178466797e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8519,
+          "S1": 0.4691
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 2.606932852316608
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 4.172325134277344e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.1459425112838995
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.325939178466797e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.462739834792901
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.715557098388672e-06,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 1.3357724732127585e-05,
+        "dist_start_rad": 7.008414488530546
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.1997839212417603e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9259,
+          "S1": 0.9136
+        },
+        "occ_proxy": 0.0006659192799949296,
+        "dist_start_rad": 6.408482418210811
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.0013580322265625e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 9.243714917942976
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.1696090698242188e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9877,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0006386380980845104,
+        "dist_start_rad": 8.475066985744439
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 4.1484832763671875e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8272,
+          "S1": 0.5926
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.129776236637126
+      }
+    }
+  },
+  "h021": {
+    "oriented_top_corners_world": [
+      [
+        -0.09499965711233674,
+        0.4978940179449695,
+        0.7892361100188766
+      ],
+      [
+        -0.006943033396801718,
+        0.5155891357542728,
+        0.7892361100188766
+      ],
+      [
+        -0.07260826313697573,
+        0.3864672066061926,
+        0.7892361100188766
+      ],
+      [
+        0.015448360578559292,
+        0.4041623244154959,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.2782554626464844e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.444600807704653
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.049041748046875e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.679,
+          "S1": 0.716
+        },
+        "occ_proxy": 0.00025371853824845313,
+        "dist_start_rad": 4.958421448839898
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 7.152557373046875e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.4444,
+          "S1": 0.5309
+        },
+        "occ_proxy": 0.0004965795435257324,
+        "dist_start_rad": 5.664016318958206
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.8014183044433594e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.145422014621583
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 7.152557373046875e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.8519,
+          "S1": 0.6543
+        },
+        "occ_proxy": 0.0005701028746831251,
+        "dist_start_rad": 7.076870976684258
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.8014183044433594e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8889,
+          "S1": 0.1605
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.561324078622551
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.0557472705841064e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8765,
+          "S1": 0.7531
+        },
+        "occ_proxy": 0.0005371876140314433,
+        "dist_start_rad": 7.137654664490755
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.2782554626464844e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.8889,
+          "S1": 0.0741
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.043052076868835
+      }
+    }
+  },
+  "h022": {
+    "oriented_top_corners_world": [
+      [
+        -0.08231578082261842,
+        0.5972649518506363,
+        0.7892361100188766
+      ],
+      [
+        0.007318116588109012,
+        0.5915334067336863,
+        0.7892361100188766
+      ],
+      [
+        -0.08956847538980087,
+        0.4838422591000127,
+        0.7892361100188766
+      ],
+      [
+        6.542202092656851e-05,
+        0.4781107139830626,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.0994415283203125e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.18585497333926
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.909272193908691e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.8148,
+          "S1": 0.8519
+        },
+        "occ_proxy": 0.00035377632234565726,
+        "dist_start_rad": 5.492618539145345
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 9.775161743164062e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.9259,
+          "S1": 0.9383
+        },
+        "occ_proxy": 0.0006707225033251919,
+        "dist_start_rad": 7.284427046692203
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.421306610107422e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.7778,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.633409635875349
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.0875205993652344e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.7037,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.524281617548915
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.9073486328125e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0006039164371819536,
+        "dist_start_rad": 6.737932573701215
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.882016658782959e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0005630893340099165,
+        "dist_start_rad": 3.3989463805100817
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.457069396972656e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 3.1488316576915545
+      }
+    }
+  },
+  "h023": {
+    "oriented_top_corners_world": [
+      [
+        0.14559517617895743,
+        0.51633643957209,
+        0.7892361100188766
+      ],
+      [
+        0.2310298456830668,
+        0.4886235649253117,
+        0.7892361100188766
+      ],
+      [
+        0.11052731728741841,
+        0.408227447892164,
+        0.7892361100188766
+      ],
+      [
+        0.1959619867915278,
+        0.38051457324538573,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.8967857360839844e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.6914
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.527226707595263
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.309812068939209e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9877,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.000694515794945893,
+        "dist_start_rad": 3.7995333550661368
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.8848648071289062e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.321,
+          "S1": 0.6296
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.6523215434879255
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.147125244140625e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.6914
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 8.188761581501936
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.147125244140625e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.2222,
+          "S1": 0.6296
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.711519866793046
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.3113021850585938e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9753,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.0003568627350833091,
+        "dist_start_rad": 4.706343607877976
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 6.4373016357421875e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.9753,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.00044527128304875025,
+        "dist_start_rad": 3.2255124282510317
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 6.496906280517578e-06,
+        "shadow_mesh_ratio": {
+          "G1": 0.9753,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.000689671289038157,
+        "dist_start_rad": 6.78603420223558
+      }
+    }
+  },
+  "h024": {
+    "oriented_top_corners_world": [
+      [
+        0.125709438825207,
+        0.6976031902226335,
+        0.7892361100188766
+      ],
+      [
+        0.2127300846874456,
+        0.6753659833795224,
+        0.7892361100188766
+      ],
+      [
+        0.0975704874657585,
+        0.5874873047851644,
+        0.7892361100188766
+      ],
+      [
+        0.1845911333279971,
+        0.5652500979420534,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.075599670410156e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 3.1718639162388915
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.7404556274414062e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.2222,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 8.65127295183652
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 4.38690185546875e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 1.0
+        },
+        "occ_proxy": 0.000536587520497234,
+        "dist_start_rad": 5.338166449617864
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 6.175041198730469e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 3.960558493837248
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.063678741455078e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.9383
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 7.812729164658158
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 1.7642974853515625e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.2222,
+          "S1": 0.642
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 3.7665900683955
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 4.326179623603821e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 0.9753
+        },
+        "occ_proxy": 0.0005365083914009219,
+        "dist_start_rad": 4.865989527894319
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 6.222724914550781e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.9259
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 4.511196176601449
+      }
+    }
+  },
+  "h020": {
+    "oriented_top_corners_world": [
+      [
+        0.1979611073005489,
+        0.6865839358949953,
+        0.7892361100188766
+      ],
+      [
+        0.28307021299207064,
+        0.7152810838866308,
+        0.7892361100188766
+      ],
+      [
+        0.23427446523208617,
+        0.57888691251448,
+        0.7892361100188766
+      ],
+      [
+        0.3193835709236079,
+        0.6075840605061155,
+        0.7892361100188766
+      ]
+    ],
+    "branches": {
+      "0": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 0.00010418891906738281,
+        "shadow_mesh_ratio": {
+          "G1": 0.6667,
+          "S1": 0.037
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.939450065660724
+      },
+      "1": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.288818359375e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0617,
+          "S1": 0.3333
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.070471141303076
+      },
+      "2": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 8.04513692855835e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.9136,
+          "S1": 0.6914
+        },
+        "occ_proxy": 2.9363509605856923e-05,
+        "dist_start_rad": 5.336213596172263
+      },
+      "3": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 8.034706115722656e-05,
+        "shadow_mesh_ratio": {
+          "G1": 1.0,
+          "S1": 0.7407
+        },
+        "occ_proxy": 2.9363856974129528e-05,
+        "dist_start_rad": 6.4500986906177875
+      },
+      "4": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 0.00010472536087036133,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0494
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.62354879587538
+      },
+      "5": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 2.244114875793457e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.5556,
+          "S1": 0.321
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 3.6357709219930285
+      },
+      "6": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.445148468017578e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.0,
+          "S1": 0.0123
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 5.584714171418767
+      },
+      "7": {
+        "collision_free": true,
+        "pose_ok": true,
+        "self_hits": [],
+        "ext_hits": [],
+        "target_overlap_shapes": 0,
+        "query_errors": 0,
+        "joint_err_rad": 3.445148468017578e-05,
+        "shadow_mesh_ratio": {
+          "G1": 0.6296,
+          "S1": 0.0
+        },
+        "occ_proxy": 0.0,
+        "dist_start_rad": 6.271388588132717
+      }
+    }
+  }
+}

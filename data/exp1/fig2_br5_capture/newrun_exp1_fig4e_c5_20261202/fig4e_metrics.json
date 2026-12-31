@@ -1,0 +1,27 @@
+{
+  "run_id": "exp1_fig4e_c5_20261202_204457_9de1a644",
+  "branch": "br5",
+  "resolution": [
+    512,
+    512
+  ],
+  "repeats": 3,
+  "tau": 0.03,
+  "dev0_noise_p99": 0.005238100420683622,
+  "dev1_noise_p99": 0.000513178703840822,
+  "m0_px": 23570,
+  "overlap_px": 17185,
+  "m1_px": 17185,
+  "darkened_px": 17022,
+  "V_newrun": 0.729105,
+  "visible_region_darkening_newrun": 0.990515,
+  "darkening_over_M0_newrun": 0.722189,
+  "ORIGINAL_run": "exp1_c5_20261124_151644_38161604",
+  "ORIGINAL_m0_px": 23570,
+  "ORIGINAL_overlap_px": 17185,
+  "ORIGINAL_darkened_px": 17024,
+  "ORIGINAL_tau": 0.03,
+  "ORIGINAL_V_pct": 72.91,
+  "ORIGINAL_visible_darkening_pct": 99.06,
+  "definition": "Y = linear luminance (sRGB->linear) @ [0.2126,0.7152,0.0722]; y0,y1 = mean over 3 repeats (hidden,visible); diff = y0 - y1; dark = overlap & (diff > tau); tau = max(0.03, 3*max(dev0,dev1))"
+}

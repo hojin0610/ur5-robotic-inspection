@@ -1,0 +1,101 @@
+case,light,candidate_set,common_px,n_ref_branches,common_ge_500
+h000,G1,measurable (status ok),11084,8,True
+h000,S1,measurable (status ok),11084,8,True
+h001,G1,measurable (status ok),20842,8,True
+h001,S1,measurable (status ok),20842,8,True
+h002,G1,measurable (status ok),8722,8,True
+h002,S1,measurable (status ok),8722,8,True
+h003,G1,measurable (status ok),24498,4,True
+h003,S1,measurable (status ok),24498,4,True
+h004,G1,measurable (status ok),2259,8,True
+h004,S1,measurable (status ok),2259,8,True
+h005,G1,measurable (status ok),92,8,False
+h005,S1,measurable (status ok),92,8,False
+h006,G1,measurable (status ok),22090,8,True
+h006,S1,measurable (status ok),22090,8,True
+h007,G1,measurable (status ok),8128,8,True
+h007,S1,measurable (status ok),8128,8,True
+h008,G1,measurable (status ok),15737,8,True
+h008,S1,measurable (status ok),15737,8,True
+h009,G1,measurable (status ok),17675,8,True
+h009,S1,measurable (status ok),17675,8,True
+h010,G1,measurable (status ok),0,8,False
+h010,S1,measurable (status ok),0,8,False
+h011,G1,measurable (status ok),27519,4,True
+h011,S1,measurable (status ok),27519,4,True
+h012,G1,measurable (status ok),0,8,False
+h012,S1,measurable (status ok),0,8,False
+h013,G1,measurable (status ok),10217,8,True
+h013,S1,measurable (status ok),10217,8,True
+h014,G1,measurable (status ok),29182,8,True
+h014,S1,measurable (status ok),29182,8,True
+h015,G1,measurable (status ok),7709,8,True
+h015,S1,measurable (status ok),7709,8,True
+h016,G1,measurable (status ok),19418,8,True
+h016,S1,measurable (status ok),19418,8,True
+h017,G1,measurable (status ok),24271,8,True
+h017,S1,measurable (status ok),24271,8,True
+h018,G1,measurable (status ok),24949,8,True
+h018,S1,measurable (status ok),24949,8,True
+h019,G1,measurable (status ok),10734,8,True
+h019,S1,measurable (status ok),10734,8,True
+h020,G1,measurable (status ok),30923,8,True
+h020,S1,measurable (status ok),30923,8,True
+h021,G1,measurable (status ok),20088,4,True
+h021,S1,measurable (status ok),20088,4,True
+h022,G1,measurable (status ok),12978,8,True
+h022,S1,measurable (status ok),12978,8,True
+h023,G1,measurable (status ok),24373,4,True
+h023,S1,measurable (status ok),24373,4,True
+h024,G1,measurable (status ok),33208,8,True
+h024,S1,measurable (status ok),33208,8,True
+h000,G1,eligible_measurable (eligible AND status ok),11084,8,True
+h000,S1,eligible_measurable (eligible AND status ok),11084,8,True
+h001,G1,eligible_measurable (eligible AND status ok),20842,7,True
+h001,S1,eligible_measurable (eligible AND status ok),20842,7,True
+h002,G1,eligible_measurable (eligible AND status ok),8723,7,True
+h002,S1,eligible_measurable (eligible AND status ok),8723,7,True
+h003,G1,eligible_measurable (eligible AND status ok),24498,4,True
+h003,S1,eligible_measurable (eligible AND status ok),24498,4,True
+h004,G1,eligible_measurable (eligible AND status ok),2259,8,True
+h004,S1,eligible_measurable (eligible AND status ok),2259,8,True
+h005,G1,eligible_measurable (eligible AND status ok),92,8,False
+h005,S1,eligible_measurable (eligible AND status ok),92,8,False
+h006,G1,eligible_measurable (eligible AND status ok),22090,8,True
+h006,S1,eligible_measurable (eligible AND status ok),22090,8,True
+h007,G1,eligible_measurable (eligible AND status ok),8128,8,True
+h007,S1,eligible_measurable (eligible AND status ok),8128,8,True
+h008,G1,eligible_measurable (eligible AND status ok),15737,8,True
+h008,S1,eligible_measurable (eligible AND status ok),15737,8,True
+h009,G1,eligible_measurable (eligible AND status ok),17675,8,True
+h009,S1,eligible_measurable (eligible AND status ok),17675,8,True
+h010,G1,eligible_measurable (eligible AND status ok),0,8,False
+h010,S1,eligible_measurable (eligible AND status ok),0,8,False
+h011,G1,eligible_measurable (eligible AND status ok),27519,4,True
+h011,S1,eligible_measurable (eligible AND status ok),27519,4,True
+h012,G1,eligible_measurable (eligible AND status ok),0,8,False
+h012,S1,eligible_measurable (eligible AND status ok),0,8,False
+h013,G1,eligible_measurable (eligible AND status ok),10217,8,True
+h013,S1,eligible_measurable (eligible AND status ok),10217,8,True
+h014,G1,eligible_measurable (eligible AND status ok),29182,8,True
+h014,S1,eligible_measurable (eligible AND status ok),29182,8,True
+h015,G1,eligible_measurable (eligible AND status ok),7709,8,True
+h015,S1,eligible_measurable (eligible AND status ok),7709,8,True
+h016,G1,eligible_measurable (eligible AND status ok),19418,7,True
+h016,S1,eligible_measurable (eligible AND status ok),19418,7,True
+h017,G1,eligible_measurable (eligible AND status ok),24271,8,True
+h017,S1,eligible_measurable (eligible AND status ok),24271,8,True
+h018,G1,eligible_measurable (eligible AND status ok),24949,7,True
+h018,S1,eligible_measurable (eligible AND status ok),24949,7,True
+h019,G1,eligible_measurable (eligible AND status ok),10734,8,True
+h019,S1,eligible_measurable (eligible AND status ok),10734,8,True
+h020,G1,eligible_measurable (eligible AND status ok),30923,8,True
+h020,S1,eligible_measurable (eligible AND status ok),30923,8,True
+h021,G1,eligible_measurable (eligible AND status ok),20088,4,True
+h021,S1,eligible_measurable (eligible AND status ok),20088,4,True
+h022,G1,eligible_measurable (eligible AND status ok),12978,8,True
+h022,S1,eligible_measurable (eligible AND status ok),12978,8,True
+h023,G1,eligible_measurable (eligible AND status ok),24373,4,True
+h023,S1,eligible_measurable (eligible AND status ok),24373,4,True
+h024,G1,eligible_measurable (eligible AND status ok),33208,8,True
+h024,S1,eligible_measurable (eligible AND status ok),33208,8,True

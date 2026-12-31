@@ -1,0 +1,3091 @@
+{
+  "scope": "C5 (unbranded painted-steel target) TARGET-CHANGE eval on the SAME finalval2 25 cases (NOT a new independent sample). Geometric selection reused from finalval2_geom (material-independent, verified); V/D/oracle recomputed from C5 render. Selection=geometry only; render=eval only. C5 render completed ALL 25/25 cases (render skip=[]). Geometry (eligibility/mesh-shadow scores/4-way selection) REUSED from finalval2_geom; that (branded) geometry pass had an h020 batch native-crash then RECOVERED on isolated retry \u2014 provenance of the REUSED geometry, NOT a C5-render event.",
+  "frozen_selector": {
+    "shadow": "mesh blocking-ratio 9x9 oriented-top grid, light dir=az_el_to_dir@R_parent (from finalval2_geom)",
+    "full_rule": "occ-clear then min shadow",
+    "tie": "lowest idx",
+    "eligibility": "collision-free AND pose-ok AND no target-contact",
+    "combined": "V>=0.99 AND D<=0.05"
+  },
+  "seed": 5050,
+  "n_cases_generated": 25,
+  "n_cases_evaluated": 25,
+  "skipped_native_crash": [],
+  "delta": 0.05,
+  "v_pass": 0.99,
+  "summary": {
+    "pose": {
+      "G1": {
+        "n": 25,
+        "combined": 9,
+        "combined_rate": 0.36,
+        "visible_rate": 0.72,
+        "shadowfree_over_meas": 0.3913,
+        "mean_D_over_meas": 0.4749,
+        "not_measurable": 2,
+        "mean_oracle_gap": 0.4706
+      },
+      "S1": {
+        "n": 25,
+        "combined": 9,
+        "combined_rate": 0.36,
+        "visible_rate": 0.72,
+        "shadowfree_over_meas": 0.3913,
+        "mean_D_over_meas": 0.4231,
+        "not_measurable": 2,
+        "mean_oracle_gap": 0.4213
+      }
+    },
+    "occ": {
+      "G1": {
+        "n": 25,
+        "combined": 14,
+        "combined_rate": 0.56,
+        "visible_rate": 0.96,
+        "shadowfree_over_meas": 0.56,
+        "mean_D_over_meas": 0.3468,
+        "not_measurable": 0,
+        "mean_oracle_gap": 0.3427
+      },
+      "S1": {
+        "n": 25,
+        "combined": 12,
+        "combined_rate": 0.48,
+        "visible_rate": 0.96,
+        "shadowfree_over_meas": 0.48,
+        "mean_D_over_meas": 0.3376,
+        "not_measurable": 0,
+        "mean_oracle_gap": 0.306
+      }
+    },
+    "shadow": {
+      "G1": {
+        "n": 25,
+        "combined": 25,
+        "combined_rate": 1.0,
+        "visible_rate": 1.0,
+        "shadowfree_over_meas": 1.0,
+        "mean_D_over_meas": 0.0042,
+        "not_measurable": 0,
+        "mean_oracle_gap": 0.0001
+      },
+      "S1": {
+        "n": 25,
+        "combined": 24,
+        "combined_rate": 0.96,
+        "visible_rate": 1.0,
+        "shadowfree_over_meas": 0.96,
+        "mean_D_over_meas": 0.0341,
+        "not_measurable": 0,
+        "mean_oracle_gap": 0.0025
+      }
+    },
+    "full": {
+      "G1": {
+        "n": 25,
+        "combined": 25,
+        "combined_rate": 1.0,
+        "visible_rate": 1.0,
+        "shadowfree_over_meas": 1.0,
+        "mean_D_over_meas": 0.0042,
+        "not_measurable": 0,
+        "mean_oracle_gap": 0.0001
+      },
+      "S1": {
+        "n": 25,
+        "combined": 24,
+        "combined_rate": 0.96,
+        "visible_rate": 1.0,
+        "shadowfree_over_meas": 0.96,
+        "mean_D_over_meas": 0.0342,
+        "not_measurable": 0,
+        "mean_oracle_gap": 0.0026
+      }
+    }
+  },
+  "oracle": {
+    "G1": {
+      "n_with_oracle": 25,
+      "n_no_valid_oracle": 0,
+      "combined_rate": 1.0,
+      "mean_D": 0.0041
+    },
+    "S1": {
+      "n_with_oracle": 25,
+      "n_no_valid_oracle": 0,
+      "combined_rate": 0.96,
+      "mean_D": 0.0315
+    }
+  },
+  "contrasts": {
+    "full_vs_pose": {
+      "G1": {
+        "n": 25,
+        "same_branch": 7,
+        "full_only": 16,
+        "pose_only": 0,
+        "mcnemar_p": 0.0
+      },
+      "S1": {
+        "n": 25,
+        "same_branch": 5,
+        "full_only": 15,
+        "pose_only": 0,
+        "mcnemar_p": 0.0001
+      }
+    },
+    "full_vs_occ": {
+      "G1": {
+        "n": 25,
+        "same_branch": 12,
+        "full_only": 11,
+        "occ_only": 0,
+        "mcnemar_p": 0.001
+      },
+      "S1": {
+        "n": 25,
+        "same_branch": 11,
+        "full_only": 12,
+        "occ_only": 0,
+        "mcnemar_p": 0.0005
+      }
+    },
+    "shadow_vs_occ": {
+      "G1": {
+        "n": 25,
+        "same_branch": 12,
+        "shadow_only": 11,
+        "occ_only": 0,
+        "mcnemar_p": 0.001
+      },
+      "S1": {
+        "n": 25,
+        "same_branch": 11,
+        "shadow_only": 12,
+        "occ_only": 0,
+        "mcnemar_p": 0.0005
+      }
+    },
+    "full_vs_shadow": {
+      "G1": {
+        "n": 25,
+        "same_branch": 25,
+        "full_only": 0,
+        "shadow_only": 0,
+        "mcnemar_p": 1.0
+      },
+      "S1": {
+        "n": 25,
+        "same_branch": 24,
+        "full_only": 0,
+        "shadow_only": 0,
+        "mcnemar_p": 1.0
+      }
+    }
+  },
+  "records": [
+    {
+      "case": "h000",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.5232,
+          "D": 0.9843,
+          "visible_ok": false,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0024,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0024,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0024,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 0,
+        "measurable": true,
+        "V": 0.9999,
+        "D": 0.0024,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h000",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.5232,
+          "D": 0.9746,
+          "visible_ok": false,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.7955,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 1,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0028,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 1,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0028,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 1,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0028,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h001",
+      "cond": "G1",
+      "n_eligible": 7,
+      "picks": {
+        "pose": {
+          "branch": 6,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.9914,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.9239,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 3,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h001",
+      "cond": "S1",
+      "n_eligible": 7,
+      "picks": {
+        "pose": {
+          "branch": 6,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.9952,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.6756,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0002,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0002,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 3,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0002,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h002",
+      "cond": "G1",
+      "n_eligible": 7,
+      "picks": {
+        "pose": {
+          "branch": 6,
+          "measurable": true,
+          "V": 0.3828,
+          "D": 0.9808,
+          "visible_ok": false,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.675,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0003,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0003,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 4,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0002,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h002",
+      "cond": "S1",
+      "n_eligible": 7,
+      "picks": {
+        "pose": {
+          "branch": 6,
+          "measurable": true,
+          "V": 0.3828,
+          "D": 0.9839,
+          "visible_ok": false,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.964,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0002,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0002,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 4,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0001,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h003",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0248,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0248,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0248,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0248,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 0,
+        "measurable": true,
+        "V": 0.9999,
+        "D": 0.0248,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h003",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.9527,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.9527,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0474,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0474,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 5,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0101,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h004",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.2071,
+          "D": 0.9649,
+          "visible_ok": false,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 0,
+        "measurable": true,
+        "V": 0.9998,
+        "D": 0.001,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h004",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.2071,
+          "D": 0.9635,
+          "visible_ok": false,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0073,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0073,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0073,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 0,
+        "measurable": true,
+        "V": 0.9998,
+        "D": 0.0073,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h005",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.0337,
+          "D": 0.8535,
+          "visible_ok": false,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0018,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0018,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0018,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 3,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0016,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h005",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.0337,
+          "D": 0.9041,
+          "visible_ok": false,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0003,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0003,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0003,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 3,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h006",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 6,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.1194,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0499,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0012,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0012,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 1,
+        "measurable": true,
+        "V": 0.9998,
+        "D": 0.0012,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h006",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 6,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0244,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0015,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0015,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0015,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 1,
+        "measurable": true,
+        "V": 0.9998,
+        "D": 0.001,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h007",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.9884,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.9884,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0005,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0005,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 6,
+        "measurable": true,
+        "V": 0.9999,
+        "D": 0.0005,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h007",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.7512,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.7512,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0003,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0003,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 2,
+        "measurable": true,
+        "V": 0.9998,
+        "D": 0.0003,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h008",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0002,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0002,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0002,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0002,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 0,
+        "measurable": true,
+        "V": 0.9999,
+        "D": 0.0002,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h008",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 3,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h009",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 5,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.3568,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9996,
+          "D": 0.9833,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 3,
+          "measurable": true,
+          "V": 0.9997,
+          "D": 0.0027,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 3,
+          "measurable": true,
+          "V": 0.9997,
+          "D": 0.0027,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 3,
+        "measurable": true,
+        "V": 0.9997,
+        "D": 0.0027,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h009",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 5,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.5694,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9996,
+          "D": 0.9109,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 3,
+          "measurable": true,
+          "V": 0.9997,
+          "D": 0.0008,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 3,
+          "measurable": true,
+          "V": 0.9997,
+          "D": 0.0008,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 7,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0008,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h010",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0035,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0035,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0035,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0035,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 2,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0032,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h010",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0014,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0014,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0014,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0014,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 1,
+        "measurable": true,
+        "V": 0.9999,
+        "D": 0.0008,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h011",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 7,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.9737,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 6,
+        "measurable": true,
+        "V": 0.9999,
+        "D": 0.0007,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h011",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 7,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.6569,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0003,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0003,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0003,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 3,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0003,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h012",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 7,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0028,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0443,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 5,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0025,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 5,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0025,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 5,
+        "measurable": true,
+        "V": 0.9998,
+        "D": 0.0025,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h012",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 7,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.003,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0028,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0028,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0028,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 3,
+        "measurable": true,
+        "V": 0.9997,
+        "D": 0.0024,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h013",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9997,
+          "D": 0.0022,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9997,
+          "D": 0.0022,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9997,
+          "D": 0.0022,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9997,
+          "D": 0.0022,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 1,
+        "measurable": true,
+        "V": 0.9997,
+        "D": 0.0022,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h013",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9997,
+          "D": 0.0006,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9997,
+          "D": 0.0006,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9997,
+          "D": 0.0006,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9997,
+          "D": 0.0006,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 1,
+        "measurable": true,
+        "V": 0.9997,
+        "D": 0.0006,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h014",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.955,
+          "D": 0.9906,
+          "visible_ok": false,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9874,
+          "D": 0.616,
+          "visible_ok": false,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 4,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0023,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 4,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0023,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 5,
+        "measurable": true,
+        "V": 0.9999,
+        "D": 0.0006,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h014",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.955,
+          "D": 0.8996,
+          "visible_ok": false,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9874,
+          "D": 0.1828,
+          "visible_ok": false,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 6,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0004,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 6,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0004,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 7,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0001,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h015",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.7306,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.7306,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0033,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0033,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 7,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0032,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h015",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0934,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0934,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0037,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0037,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 1,
+        "measurable": true,
+        "V": 0.9999,
+        "D": 0.0037,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h016",
+      "cond": "G1",
+      "n_eligible": 7,
+      "picks": {
+        "pose": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9997,
+          "D": 0.9357,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 7,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h016",
+      "cond": "S1",
+      "n_eligible": 7,
+      "picks": {
+        "pose": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9997,
+          "D": 0.9448,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 1,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 2,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0023,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 7,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0001,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h017",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0006,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.7864,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0006,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0006,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 5,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0003,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h017",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.6168,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 3,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0001,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h018",
+      "cond": "G1",
+      "n_eligible": 7,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9996,
+          "D": 0.2219,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9996,
+          "D": 0.2219,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0003,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0003,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 3,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0003,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h018",
+      "cond": "S1",
+      "n_eligible": 7,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9996,
+          "D": 0.1358,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9996,
+          "D": 0.1358,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0004,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 3,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0004,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 6,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h019",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.9023,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.9023,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 1,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0008,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 1,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0008,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 1,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0008,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h019",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.5044,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.5044,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 1,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 1,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 1,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0001,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h020",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 5,
+          "measurable": true,
+          "V": 0.9994,
+          "D": 0.8287,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.7705,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 4,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0499,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 4,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0499,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 4,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0499,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h020",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 5,
+          "measurable": true,
+          "V": 0.9994,
+          "D": 0.3146,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0245,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 7,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0099,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 7,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0099,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 6,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.008,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h021",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 1,
+          "measurable": false,
+          "V": null,
+          "D": null,
+          "combined": false,
+          "status": "insufficient_overlap"
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0009,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0009,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0009,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 0,
+        "measurable": true,
+        "V": 0.9998,
+        "D": 0.0009,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h021",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 1,
+          "measurable": false,
+          "V": null,
+          "D": null,
+          "combined": false,
+          "status": "insufficient_overlap"
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0052,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0052,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0052,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 0,
+        "measurable": true,
+        "V": 0.9998,
+        "D": 0.0052,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h022",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 7,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 7,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h022",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 7,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0026,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0236,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0236,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9999,
+          "D": 0.0236,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 7,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0026,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h023",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 6,
+          "measurable": false,
+          "V": null,
+          "D": null,
+          "combined": false,
+          "status": "insufficient_overlap"
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0026,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0026,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.0026,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 3,
+        "measurable": true,
+        "V": 0.9999,
+        "D": 0.0025,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h023",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 6,
+          "measurable": false,
+          "V": null,
+          "D": null,
+          "combined": false,
+          "status": "insufficient_overlap"
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.8434,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "shadow": {
+          "branch": 2,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.7423,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        },
+        "full": {
+          "branch": 2,
+          "measurable": true,
+          "V": 1.0,
+          "D": 0.7423,
+          "visible_ok": true,
+          "shadow_ok": false,
+          "combined": false
+        }
+      },
+      "oracle": {
+        "branch": 4,
+        "measurable": true,
+        "V": 0.9999,
+        "D": 0.7419,
+        "visible_ok": true,
+        "shadow_ok": false,
+        "combined": false
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.6296,
+        "full": 0.6296
+      }
+    },
+    {
+      "case": "h024",
+      "cond": "G1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.001,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 3,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0007,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    },
+    {
+      "case": "h024",
+      "cond": "S1",
+      "n_eligible": 8,
+      "picks": {
+        "pose": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0002,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "occ": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0002,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "shadow": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0002,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        },
+        "full": {
+          "branch": 0,
+          "measurable": true,
+          "V": 0.9998,
+          "D": 0.0002,
+          "visible_ok": true,
+          "shadow_ok": true,
+          "combined": true
+        }
+      },
+      "oracle": {
+        "branch": 3,
+        "measurable": true,
+        "V": 1.0,
+        "D": 0.0,
+        "visible_ok": true,
+        "shadow_ok": true,
+        "combined": true
+      },
+      "scores": {
+        "pose": null,
+        "occ": null,
+        "shadow": 0.0,
+        "full": 0.0
+      }
+    }
+  ],
+  "c5_render": {
+    "planned": 25,
+    "rendered": 25,
+    "native_crash": [],
+    "note": "C5 render clean 25/25; h020 in records is a normally-evaluated case"
+  },
+  "geometry_provenance": "reused from finalval2_geom (branded pass: h020 batch-crashed then recovered on isolated retry; preserved, not a C5 event)"
+}

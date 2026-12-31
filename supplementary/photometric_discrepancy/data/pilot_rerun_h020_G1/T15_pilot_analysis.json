@@ -1,0 +1,1365 @@
+{
+ "A": {
+  "mode": "A",
+  "session_status": "ok",
+  "settings_mismatches": [],
+  "attach_errors": {},
+  "settings_readback": {
+   "/rtx/rendermode": "RealTimePathTracing",
+   "/rtx/post/histogram/enabled": false,
+   "/rtx/rtpt/cached/enabled": false,
+   "/physics/updateToUsd": true,
+   "/rtx/post/aa/op": 3,
+   "/rtx/rtpt/maxBounces": 3,
+   "/rtx/rtpt/maxSpecularAndTransmissionBounces": 3,
+   "/rtx/pathtracing/spp": 64,
+   "/rtx/pathtracing/totalSpp": 64,
+   "/rtx/pathtracing/clampSpp": 64,
+   "/rtx/pathtracing/maxBounces": 3,
+   "/rtx/pathtracing/maxSpecularAndTransmissionBounces": 3,
+   "/rtx/pathtracing/optixDenoiser/enabled": true,
+   "/rtx-transient/aov/enableRtxAovs": true,
+   "/rtx-transient/aov/enableRtxAovsSecondary": true,
+   "/rtx/indirectDiffuse/enabled": true,
+   "/rtx/reflections/enabled": true,
+   "/rtx/directLighting/enabled": true,
+   "/rtx/ambientOcclusion/enabled": true,
+   "/rtx/raytracing/subpixel/mode": 0,
+   "/app/renderer/resolution/width": 1280
+  },
+  "settings_readback_end": {
+   "/rtx/rendermode": "RealTimePathTracing",
+   "/rtx/post/histogram/enabled": false,
+   "/rtx/rtpt/cached/enabled": false,
+   "/physics/updateToUsd": true,
+   "/rtx/post/aa/op": 3,
+   "/rtx/rtpt/maxBounces": 3,
+   "/rtx/rtpt/maxSpecularAndTransmissionBounces": 3,
+   "/rtx/pathtracing/spp": 64,
+   "/rtx/pathtracing/totalSpp": 64,
+   "/rtx/pathtracing/clampSpp": 64,
+   "/rtx/pathtracing/maxBounces": 3,
+   "/rtx/pathtracing/maxSpecularAndTransmissionBounces": 3,
+   "/rtx/pathtracing/optixDenoiser/enabled": true,
+   "/rtx-transient/aov/enableRtxAovs": true,
+   "/rtx-transient/aov/enableRtxAovsSecondary": true,
+   "/rtx/indirectDiffuse/enabled": true,
+   "/rtx/reflections/enabled": true,
+   "/rtx/directLighting/enabled": true,
+   "/rtx/ambientOcclusion/enabled": true,
+   "/rtx/raytracing/subpixel/mode": 0,
+   "/app/renderer/resolution/width": 1280
+  },
+  "lights_inventory": [
+   {
+    "path": "/ur5/wrist_3_link/InspectionLight",
+    "type": "DiskLight",
+    "visibility": "inherited",
+    "inputs:intensity": 0.0,
+    "inputs:exposure": 0.0,
+    "inputs:color": "(1, 1, 1)",
+    "inputs:enableColorTemperature": "False",
+    "world_minusZ_dir": [
+     -0.06760441069139177,
+     -0.2698126309914802,
+     0.9605367186175263
+    ]
+   },
+   {
+    "path": "/ur5/DistantLight",
+    "type": "DistantLight",
+    "visibility": "inherited",
+    "inputs:intensity": 5000.0,
+    "inputs:exposure": 0.0,
+    "inputs:color": "(1, 1, 1)",
+    "inputs:angle": 1.0,
+    "inputs:enableColorTemperature": "False",
+    "world_minusZ_dir": [
+     0.22414389667474632,
+     0.8365162960656899,
+     -0.4999999999999998
+    ]
+   },
+   {
+    "path": "/World/case1_light",
+    "type": "SphereLight",
+    "visibility": "inherited",
+    "inputs:intensity": 0.0,
+    "inputs:exposure": 0.0,
+    "inputs:color": "(1, 1, 1)",
+    "inputs:enableColorTemperature": "False",
+    "world_minusZ_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   }
+  ],
+  "distant_light_readback": {
+   "orient": "(0.8660254037844386, 0.12940952255126015, 0.4829629131445342, 0)",
+   "intensity": 5000.0,
+   "angle": 1.0
+  },
+  "branch_geometry": {
+   "6": {
+    "joint_err": 3.442758647986821e-05,
+    "link_origins": [
+     [
+      -5.364423945486777e-26,
+      0.05000000074505806,
+      0.790000021457672
+     ],
+     [
+      2.66453525904673e-15,
+      0.05000000074505806,
+      0.8791590332984923
+     ],
+     [
+      -5.364432881801719e-26,
+      0.04999999701976776,
+      0.8791590332984923
+     ],
+     [
+      0.09191420674324037,
+      0.19110289216041565,
+      1.269372820854187
+     ],
+     [
+      0.20702032744884494,
+      0.5677868127822878,
+      1.1662534475326538
+     ],
+     [
+      0.2586813867092133,
+      0.6470948457717897,
+      1.166242241859436
+     ],
+     [
+      0.25867664813995367,
+      0.6470862030982972,
+      1.0839422941207886
+     ]
+    ]
+   },
+   "3": {
+    "joint_err": 8.037846552122474e-05,
+    "link_origins": [
+     [
+      -5.364423945486777e-26,
+      0.05000000074505806,
+      0.790000021457672
+     ],
+     [
+      -9.992007222162846e-16,
+      0.05000000074505806,
+      0.8791590929031371
+     ],
+     [
+      -5.364432881801719e-26,
+      0.04999999701976776,
+      0.8791590929031371
+     ],
+     [
+      0.1003638580441475,
+      0.4596228003501892,
+      0.9317067861557006
+     ],
+     [
+      0.28120464086532604,
+      0.7390431165695192,
+      1.166216254234314
+     ],
+     [
+      0.25868016481399536,
+      0.6471123099327087,
+      1.1662285327911377
+     ],
+     [
+      0.25867688655853277,
+      0.6471020579338074,
+      1.0839285850524902
+     ]
+    ]
+   }
+  },
+  "aovs_returned": [
+   "DirectDiffuse",
+   "DirectSpecular",
+   "HdrColor",
+   "IndirectDiffuse",
+   "Reflections"
+  ],
+  "image_metrics": {
+   "6": {
+    "measurable": true,
+    "status": "ok",
+    "V": 1.0,
+    "overlap_px": 30941,
+    "m1_px": 30941,
+    "tau": 0.035538727417588234,
+    "noise_p99": 0.011846242472529411,
+    "darkening": 0.18002003813709963,
+    "m0_px": 30941,
+    "reps": 4,
+    "D_first2reps": 0.27426392165734786,
+    "tau_first2reps": 0.03,
+    "m0_rep_consistency_px": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "m1_rep_consistency_px": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "3": {
+    "measurable": true,
+    "status": "ok",
+    "V": 1.0,
+    "overlap_px": 30948,
+    "m1_px": 30948,
+    "tau": 0.04419832304120064,
+    "noise_p99": 0.01473277434706688,
+    "darkening": 0.9783184696910947,
+    "m0_px": 30948,
+    "reps": 4,
+    "D_first2reps": 0.98148507173323,
+    "tau_first2reps": 0.03,
+    "m0_rep_consistency_px": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "m1_rep_consistency_px": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "aov_return": {
+   "DirectDiffuse": {
+    "shape": [
+     4,
+     0
+    ],
+    "dtype": "float16",
+    "finite_frac": 0.0,
+    "m0_mean": null,
+    "m0_std": null,
+    "all_zero": false,
+    "valid_return": false
+   },
+   "DirectSpecular": {
+    "shape": [
+     4,
+     0
+    ],
+    "dtype": "float16",
+    "finite_frac": 0.0,
+    "m0_mean": null,
+    "m0_std": null,
+    "all_zero": false,
+    "valid_return": false
+   },
+   "HdrColor": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": 0.451058886861044,
+    "m0_std": 0.07642229858594807,
+    "all_zero": false,
+    "valid_return": true
+   },
+   "IndirectDiffuse": {
+    "shape": [
+     4,
+     0
+    ],
+    "dtype": "float16",
+    "finite_frac": 0.0,
+    "m0_mean": null,
+    "m0_std": null,
+    "all_zero": false,
+    "valid_return": false
+   },
+   "Reflections": {
+    "shape": [
+     4,
+     0
+    ],
+    "dtype": "float32",
+    "finite_frac": 0.0,
+    "m0_mean": null,
+    "m0_std": null,
+    "all_zero": false,
+    "valid_return": false
+   }
+  },
+  "components_all_valid_return": false,
+  "closure": {
+   "pass": false,
+   "reason": "HdrColor or a component AOV not returned / invalid (criterion 1 failed)"
+  },
+  "distant_emission_world_session": [
+   0.22414389667474632,
+   0.8365162960656899,
+   -0.4999999999999998
+  ],
+  "registration": {
+   "6": {
+    "iou": 1.0,
+    "bd_median_px": 0.0,
+    "bd_p95_px": 0.0,
+    "mesh_px": 30941,
+    "m0_px": 30941,
+    "n_tris": 16384,
+    "n_top_tris": 4110,
+    "view_inverse_translation": [
+     0.2586737695731138,
+     0.6470809669172718,
+     1.0339422944778263
+    ],
+    "registered": true,
+    "camera_params_constant_across_reps": true,
+    "present_vs_hidden_view_maxdiff": 0.0,
+    "R_px": 30941,
+    "R_top_px": 29922,
+    "R_side_px": 1019,
+    "R_unlabelled_px": 0,
+    "grid65_blocked": 0,
+    "R_top_geom_blocked_px": 0
+   },
+   "3": {
+    "iou": 1.0,
+    "bd_median_px": 0.0,
+    "bd_p95_px": 0.0,
+    "mesh_px": 30948,
+    "m0_px": 30948,
+    "n_tris": 16384,
+    "n_top_tris": 4110,
+    "view_inverse_translation": [
+     0.2586748888644614,
+     0.6470958478514321,
+     1.0339285854780491
+    ],
+    "registered": true,
+    "camera_params_constant_across_reps": true,
+    "present_vs_hidden_view_maxdiff": 0.0,
+    "R_px": 30948,
+    "R_top_px": 29928,
+    "R_side_px": 1020,
+    "R_unlabelled_px": 0,
+    "grid65_blocked": 4225,
+    "R_top_geom_blocked_px": 29928
+   }
+  },
+  "baseline_eta": {
+   "6": {
+    "HdrColor": 0.008646396489348248,
+    "LDR_lum": 0.009680637158453465
+   },
+   "3": {
+    "HdrColor": 0.01446239453624002,
+    "LDR_lum": 0.01473277434706688
+   }
+  },
+  "positive_control_b3": {
+   "reason": "components invalid/missing, registration failed, or no geometric-shadow pixels",
+   "pass": false
+  },
+  "component_decomposition_valid": false,
+  "b6_component_deltas": {},
+  "dark_location": {
+   "6": {
+    "registered": true,
+    "dark_px": 5570,
+    "R_px": 30941,
+    "D": 0.18002003813709963,
+    "dY_mean_R": 0.02671421319246292,
+    "dHdr_mean_R": 0.032808823186116616,
+    "eta_Hdr_hidden": 0.008646396489348248,
+    "dark_top_px": 5255,
+    "dark_side_px": 315,
+    "D_top": 0.17562328721342158,
+    "D_side": 0.30912659470068693,
+    "dark_in_geom_shadow_px": 0,
+    "dY_mean_top": 0.02693742886185646,
+    "dY_mean_side": 0.020159738138318062,
+    "dHdr_mean_top": 0.03336224330166187,
+    "dHdr_mean_side": 0.016558149292745683
+   },
+   "3": {
+    "registered": true,
+    "dark_px": 30277,
+    "R_px": 30948,
+    "D": 0.9783184696910947,
+    "dY_mean_R": 0.17608115077018738,
+    "dHdr_mean_R": 0.4485458858944614,
+    "eta_Hdr_hidden": 0.01446239453624002,
+    "dark_top_px": 29766,
+    "dark_side_px": 511,
+    "D_top": 0.9945870088211708,
+    "D_side": 0.5009803921568627,
+    "dark_in_geom_shadow_px": 29766,
+    "dY_mean_top": 0.17575961351394653,
+    "dY_mean_side": 0.1855151504278183,
+    "dHdr_mean_top": 0.4525416314898069,
+    "dHdr_mean_side": 0.3313060092498529
+   }
+  }
+ },
+ "B": {
+  "mode": "B",
+  "session_status": "ok",
+  "settings_mismatches": [],
+  "attach_errors": {},
+  "settings_readback": {
+   "/rtx/rendermode": "PathTracing",
+   "/rtx/post/histogram/enabled": false,
+   "/rtx/rtpt/cached/enabled": false,
+   "/physics/updateToUsd": true,
+   "/rtx/post/aa/op": 3,
+   "/rtx/rtpt/maxBounces": 4,
+   "/rtx/rtpt/maxSpecularAndTransmissionBounces": 6,
+   "/rtx/pathtracing/spp": 256,
+   "/rtx/pathtracing/totalSpp": 256,
+   "/rtx/pathtracing/clampSpp": 256,
+   "/rtx/pathtracing/maxBounces": 4,
+   "/rtx/pathtracing/maxSpecularAndTransmissionBounces": 6,
+   "/rtx/pathtracing/optixDenoiser/enabled": false,
+   "/rtx-transient/aov/enableRtxAovs": true,
+   "/rtx-transient/aov/enableRtxAovsSecondary": true,
+   "/rtx/indirectDiffuse/enabled": true,
+   "/rtx/reflections/enabled": true,
+   "/rtx/directLighting/enabled": true,
+   "/rtx/ambientOcclusion/enabled": true,
+   "/rtx/raytracing/subpixel/mode": 0,
+   "/app/renderer/resolution/width": 1280
+  },
+  "settings_readback_end": {
+   "/rtx/rendermode": "PathTracing",
+   "/rtx/post/histogram/enabled": false,
+   "/rtx/rtpt/cached/enabled": false,
+   "/physics/updateToUsd": true,
+   "/rtx/post/aa/op": 3,
+   "/rtx/rtpt/maxBounces": 4,
+   "/rtx/rtpt/maxSpecularAndTransmissionBounces": 6,
+   "/rtx/pathtracing/spp": 256,
+   "/rtx/pathtracing/totalSpp": 256,
+   "/rtx/pathtracing/clampSpp": 256,
+   "/rtx/pathtracing/maxBounces": 4,
+   "/rtx/pathtracing/maxSpecularAndTransmissionBounces": 6,
+   "/rtx/pathtracing/optixDenoiser/enabled": false,
+   "/rtx-transient/aov/enableRtxAovs": true,
+   "/rtx-transient/aov/enableRtxAovsSecondary": true,
+   "/rtx/indirectDiffuse/enabled": true,
+   "/rtx/reflections/enabled": true,
+   "/rtx/directLighting/enabled": true,
+   "/rtx/ambientOcclusion/enabled": true,
+   "/rtx/raytracing/subpixel/mode": 0,
+   "/app/renderer/resolution/width": 1280
+  },
+  "lights_inventory": [
+   {
+    "path": "/ur5/wrist_3_link/InspectionLight",
+    "type": "DiskLight",
+    "visibility": "inherited",
+    "inputs:intensity": 0.0,
+    "inputs:exposure": 0.0,
+    "inputs:color": "(1, 1, 1)",
+    "inputs:enableColorTemperature": "False",
+    "world_minusZ_dir": [
+     -0.061877295049771235,
+     -0.31685615710660353,
+     0.9464530501091742
+    ]
+   },
+   {
+    "path": "/ur5/DistantLight",
+    "type": "DistantLight",
+    "visibility": "inherited",
+    "inputs:intensity": 5000.0,
+    "inputs:exposure": 0.0,
+    "inputs:color": "(1, 1, 1)",
+    "inputs:angle": 1.0,
+    "inputs:enableColorTemperature": "False",
+    "world_minusZ_dir": [
+     0.22414389667474632,
+     0.8365162960656899,
+     -0.4999999999999998
+    ]
+   },
+   {
+    "path": "/World/case1_light",
+    "type": "SphereLight",
+    "visibility": "inherited",
+    "inputs:intensity": 0.0,
+    "inputs:exposure": 0.0,
+    "inputs:color": "(1, 1, 1)",
+    "inputs:enableColorTemperature": "False",
+    "world_minusZ_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   }
+  ],
+  "distant_light_readback": {
+   "orient": "(0.8660254037844386, 0.12940952255126015, 0.4829629131445342, 0)",
+   "intensity": 5000.0,
+   "angle": 1.0
+  },
+  "branch_geometry": {
+   "6": {
+    "joint_err": 1.0548297924017902e-07,
+    "link_origins": [
+     [
+      -5.364423945486777e-26,
+      0.05000000074505806,
+      0.790000021457672
+     ],
+     [
+      -5.364423945486777e-26,
+      0.05000000074505806,
+      0.8791590332984923
+     ],
+     [
+      -5.364432881801719e-26,
+      0.04999999701976776,
+      0.8791590332984923
+     ],
+     [
+      -0.04836101084947587,
+      0.4722260534763336,
+      0.8825479745864867
+     ],
+     [
+      -0.14318138360977176,
+      0.340888112783432,
+      0.5090065002441405
+     ],
+     [
+      -0.13293863832950592,
+      0.25146186351776123,
+      0.4797377884387969
+     ],
+     [
+      -0.13803113996982574,
+      0.22538459300994873,
+      0.5576308965682982
+     ]
+    ]
+   },
+   "3": {
+    "joint_err": 3.140436399817759e-08,
+    "link_origins": [
+     [
+      -5.364423945486777e-26,
+      0.05000000074505806,
+      0.790000021457672
+     ],
+     [
+      -5.364423945486777e-26,
+      0.05000000074505806,
+      0.8791590332984923
+     ],
+     [
+      -5.364432881801719e-26,
+      0.04999999701976776,
+      0.8791590332984923
+     ],
+     [
+      -0.04836101084947587,
+      0.4722260534763336,
+      0.8825479745864867
+     ],
+     [
+      -0.14318138360977176,
+      0.340888112783432,
+      0.5090065002441405
+     ],
+     [
+      -0.13293863832950592,
+      0.25146186351776123,
+      0.4797377884387969
+     ],
+     [
+      -0.13803113996982574,
+      0.22538459300994873,
+      0.5576308965682982
+     ]
+    ]
+   }
+  },
+  "aovs_returned": [
+   "HdrColor",
+   "PtBackground",
+   "PtDirectIllumation",
+   "PtGlobalIllumination",
+   "PtReflections",
+   "PtRefractions",
+   "PtSelfIllumination",
+   "PtWorldNormal",
+   "PtWorldPos"
+  ],
+  "image_metrics": {
+   "6": {
+    "measurable": false,
+    "status": "bad_seg",
+    "V": null,
+    "overlap_px": 0,
+    "m1_px": 0,
+    "tau": null,
+    "noise_p99": null,
+    "darkening": null,
+    "m0_px": 0,
+    "reps": 4,
+    "D_first2reps": null,
+    "tau_first2reps": null,
+    "m0_rep_consistency_px": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "m1_rep_consistency_px": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "3": {
+    "measurable": false,
+    "status": "bad_seg",
+    "V": null,
+    "overlap_px": 0,
+    "m1_px": 0,
+    "tau": null,
+    "noise_p99": null,
+    "darkening": null,
+    "m0_px": 0,
+    "reps": 4,
+    "D_first2reps": null,
+    "tau_first2reps": null,
+    "m0_rep_consistency_px": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "m1_rep_consistency_px": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "aov_return": {
+   "HdrColor": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtBackground": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtDirectIllumation": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtGlobalIllumination": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtReflections": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtRefractions": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtSelfIllumination": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtWorldNormal": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float32",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtWorldPos": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float32",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   }
+  },
+  "components_all_valid_return": false,
+  "closure": {
+   "pass": false,
+   "reason": "HdrColor or a component AOV not returned / invalid (criterion 1 failed)"
+  },
+  "distant_emission_world_session": [
+   0.22414389667474632,
+   0.8365162960656899,
+   -0.4999999999999998
+  ],
+  "registration": {
+   "6": {
+    "iou": 0.0,
+    "bd_median_px": Infinity,
+    "bd_p95_px": NaN,
+    "mesh_px": 262144,
+    "m0_px": 0,
+    "n_tris": 16384,
+    "n_top_tris": 4110,
+    "view_inverse_translation": [
+     -0.14112500472231432,
+     0.2095417851546185,
+     0.604953549073757
+    ],
+    "registered": false,
+    "camera_params_constant_across_reps": true,
+    "present_vs_hidden_view_maxdiff": 0.0,
+    "R_px": 0,
+    "R_top_px": 0,
+    "R_side_px": 0,
+    "R_unlabelled_px": 0
+   },
+   "3": {
+    "iou": 0.0,
+    "bd_median_px": Infinity,
+    "bd_p95_px": NaN,
+    "mesh_px": 262144,
+    "m0_px": 0,
+    "n_tris": 16384,
+    "n_top_tris": 4110,
+    "view_inverse_translation": [
+     -0.14112500472231432,
+     0.2095417851546185,
+     0.604953549073757
+    ],
+    "registered": false,
+    "camera_params_constant_across_reps": true,
+    "present_vs_hidden_view_maxdiff": 0.0,
+    "R_px": 0,
+    "R_top_px": 0,
+    "R_side_px": 0,
+    "R_unlabelled_px": 0
+   }
+  },
+  "baseline_eta": {
+   "6": {
+    "LDR_lum": null
+   },
+   "3": {
+    "LDR_lum": null
+   }
+  },
+  "positive_control_b3": {
+   "reason": "components invalid/missing, registration failed, or no geometric-shadow pixels",
+   "pass": false
+  },
+  "component_decomposition_valid": false,
+  "b6_component_deltas": {},
+  "dark_location": {
+   "6": {
+    "registered": false,
+    "dark_px": 0,
+    "R_px": 0,
+    "D": null,
+    "dY_mean_R": NaN,
+    "dHdr_mean_R": NaN,
+    "eta_Hdr_hidden": null,
+    "figure_error": "IndexError('index -1 is out of bounds for axis 0 with size 0')"
+   },
+   "3": {
+    "registered": false,
+    "dark_px": 0,
+    "R_px": 0,
+    "D": null,
+    "dY_mean_R": NaN,
+    "dHdr_mean_R": NaN,
+    "eta_Hdr_hidden": null,
+    "figure_error": "IndexError('index -1 is out of bounds for axis 0 with size 0')"
+   }
+  }
+ },
+ "B2": {
+  "mode": "B2",
+  "session_status": "ok",
+  "settings_mismatches": [],
+  "attach_errors": {},
+  "settings_readback": {
+   "/rtx/rendermode": "PathTracing",
+   "/rtx/post/histogram/enabled": false,
+   "/rtx/rtpt/cached/enabled": false,
+   "/physics/updateToUsd": true,
+   "/rtx/post/aa/op": 3,
+   "/rtx/rtpt/maxBounces": 4,
+   "/rtx/rtpt/maxSpecularAndTransmissionBounces": 6,
+   "/rtx/pathtracing/spp": 64,
+   "/rtx/pathtracing/totalSpp": 64,
+   "/rtx/pathtracing/clampSpp": 64,
+   "/rtx/pathtracing/maxBounces": 4,
+   "/rtx/pathtracing/maxSpecularAndTransmissionBounces": 6,
+   "/rtx/pathtracing/optixDenoiser/enabled": true,
+   "/rtx-transient/aov/enableRtxAovs": true,
+   "/rtx-transient/aov/enableRtxAovsSecondary": true,
+   "/rtx/indirectDiffuse/enabled": true,
+   "/rtx/reflections/enabled": true,
+   "/rtx/directLighting/enabled": true,
+   "/rtx/ambientOcclusion/enabled": true,
+   "/rtx/raytracing/subpixel/mode": 0,
+   "/app/renderer/resolution/width": 1280
+  },
+  "settings_readback_end": {
+   "/rtx/rendermode": "PathTracing",
+   "/rtx/post/histogram/enabled": false,
+   "/rtx/rtpt/cached/enabled": false,
+   "/physics/updateToUsd": true,
+   "/rtx/post/aa/op": 3,
+   "/rtx/rtpt/maxBounces": 4,
+   "/rtx/rtpt/maxSpecularAndTransmissionBounces": 6,
+   "/rtx/pathtracing/spp": 64,
+   "/rtx/pathtracing/totalSpp": 64,
+   "/rtx/pathtracing/clampSpp": 64,
+   "/rtx/pathtracing/maxBounces": 4,
+   "/rtx/pathtracing/maxSpecularAndTransmissionBounces": 6,
+   "/rtx/pathtracing/optixDenoiser/enabled": true,
+   "/rtx-transient/aov/enableRtxAovs": true,
+   "/rtx-transient/aov/enableRtxAovsSecondary": true,
+   "/rtx/indirectDiffuse/enabled": true,
+   "/rtx/reflections/enabled": true,
+   "/rtx/directLighting/enabled": true,
+   "/rtx/ambientOcclusion/enabled": true,
+   "/rtx/raytracing/subpixel/mode": 0,
+   "/app/renderer/resolution/width": 1280
+  },
+  "lights_inventory": [
+   {
+    "path": "/ur5/wrist_3_link/InspectionLight",
+    "type": "DiskLight",
+    "visibility": "inherited",
+    "inputs:intensity": 0.0,
+    "inputs:exposure": 0.0,
+    "inputs:color": "(1, 1, 1)",
+    "inputs:enableColorTemperature": "False",
+    "world_minusZ_dir": [
+     -0.061877295049771235,
+     -0.31685615710660353,
+     0.9464530501091742
+    ]
+   },
+   {
+    "path": "/ur5/DistantLight",
+    "type": "DistantLight",
+    "visibility": "inherited",
+    "inputs:intensity": 5000.0,
+    "inputs:exposure": 0.0,
+    "inputs:color": "(1, 1, 1)",
+    "inputs:angle": 1.0,
+    "inputs:enableColorTemperature": "False",
+    "world_minusZ_dir": [
+     0.22414389667474632,
+     0.8365162960656899,
+     -0.4999999999999998
+    ]
+   },
+   {
+    "path": "/World/case1_light",
+    "type": "SphereLight",
+    "visibility": "inherited",
+    "inputs:intensity": 0.0,
+    "inputs:exposure": 0.0,
+    "inputs:color": "(1, 1, 1)",
+    "inputs:enableColorTemperature": "False",
+    "world_minusZ_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   }
+  ],
+  "distant_light_readback": {
+   "orient": "(0.8660254037844386, 0.12940952255126015, 0.4829629131445342, 0)",
+   "intensity": 5000.0,
+   "angle": 1.0
+  },
+  "branch_geometry": {
+   "6": {
+    "joint_err": 1.0548297924017902e-07,
+    "link_origins": [
+     [
+      -5.364423945486777e-26,
+      0.05000000074505806,
+      0.790000021457672
+     ],
+     [
+      -5.364423945486777e-26,
+      0.05000000074505806,
+      0.8791590332984923
+     ],
+     [
+      -5.364432881801719e-26,
+      0.04999999701976776,
+      0.8791590332984923
+     ],
+     [
+      -0.04836101084947587,
+      0.4722260534763336,
+      0.8825479745864867
+     ],
+     [
+      -0.14318138360977176,
+      0.340888112783432,
+      0.5090065002441405
+     ],
+     [
+      -0.13293863832950592,
+      0.25146186351776123,
+      0.4797377884387969
+     ],
+     [
+      -0.13803113996982574,
+      0.22538459300994873,
+      0.5576308965682982
+     ]
+    ],
+    "timeline": [
+     true,
+     0.025000000000000005
+    ]
+   },
+   "3": {
+    "joint_err": 3.140436399817759e-08,
+    "link_origins": [
+     [
+      -5.364423945486777e-26,
+      0.05000000074505806,
+      0.790000021457672
+     ],
+     [
+      -5.364423945486777e-26,
+      0.05000000074505806,
+      0.8791590332984923
+     ],
+     [
+      -5.364432881801719e-26,
+      0.04999999701976776,
+      0.8791590332984923
+     ],
+     [
+      -0.04836101084947587,
+      0.4722260534763336,
+      0.8825479745864867
+     ],
+     [
+      -0.14318138360977176,
+      0.340888112783432,
+      0.5090065002441405
+     ],
+     [
+      -0.13293863832950592,
+      0.25146186351776123,
+      0.4797377884387969
+     ],
+     [
+      -0.13803113996982574,
+      0.22538459300994873,
+      0.5576308965682982
+     ]
+    ],
+    "timeline": [
+     true,
+     0.025000000000000005
+    ]
+   }
+  },
+  "aovs_returned": [
+   "HdrColor",
+   "PtBackground",
+   "PtDirectIllumation",
+   "PtGlobalIllumination",
+   "PtReflections",
+   "PtRefractions",
+   "PtSelfIllumination",
+   "PtWorldNormal",
+   "PtWorldPos"
+  ],
+  "image_metrics": {
+   "6": {
+    "measurable": false,
+    "status": "bad_seg",
+    "V": null,
+    "overlap_px": 0,
+    "m1_px": 0,
+    "tau": null,
+    "noise_p99": null,
+    "darkening": null,
+    "m0_px": 0,
+    "reps": 4,
+    "D_first2reps": null,
+    "tau_first2reps": null,
+    "m0_rep_consistency_px": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "m1_rep_consistency_px": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "3": {
+    "measurable": false,
+    "status": "bad_seg",
+    "V": null,
+    "overlap_px": 0,
+    "m1_px": 0,
+    "tau": null,
+    "noise_p99": null,
+    "darkening": null,
+    "m0_px": 0,
+    "reps": 4,
+    "D_first2reps": null,
+    "tau_first2reps": null,
+    "m0_rep_consistency_px": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "m1_rep_consistency_px": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "aov_return": {
+   "HdrColor": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtBackground": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtDirectIllumation": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtGlobalIllumination": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtReflections": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtRefractions": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtSelfIllumination": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float16",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtWorldNormal": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float32",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   },
+   "PtWorldPos": {
+    "shape": [
+     4,
+     512,
+     512,
+     4
+    ],
+    "dtype": "float32",
+    "finite_frac": 1.0,
+    "m0_mean": NaN,
+    "m0_std": NaN,
+    "all_zero": true,
+    "valid_return": false
+   }
+  },
+  "components_all_valid_return": false,
+  "closure": {
+   "pass": false,
+   "reason": "HdrColor or a component AOV not returned / invalid (criterion 1 failed)"
+  },
+  "distant_emission_world_session": [
+   0.22414389667474632,
+   0.8365162960656899,
+   -0.4999999999999998
+  ],
+  "registration": {
+   "6": {
+    "iou": 0.0,
+    "bd_median_px": Infinity,
+    "bd_p95_px": NaN,
+    "mesh_px": 262144,
+    "m0_px": 0,
+    "n_tris": 16384,
+    "n_top_tris": 4110,
+    "view_inverse_translation": [
+     -0.14112500472231432,
+     0.2095417851546185,
+     0.604953549073757
+    ],
+    "registered": false,
+    "camera_params_constant_across_reps": true,
+    "present_vs_hidden_view_maxdiff": 0.0,
+    "R_px": 0,
+    "R_top_px": 0,
+    "R_side_px": 0,
+    "R_unlabelled_px": 0
+   },
+   "3": {
+    "iou": 0.0,
+    "bd_median_px": Infinity,
+    "bd_p95_px": NaN,
+    "mesh_px": 262144,
+    "m0_px": 0,
+    "n_tris": 16384,
+    "n_top_tris": 4110,
+    "view_inverse_translation": [
+     -0.14112500472231432,
+     0.2095417851546185,
+     0.604953549073757
+    ],
+    "registered": false,
+    "camera_params_constant_across_reps": true,
+    "present_vs_hidden_view_maxdiff": 0.0,
+    "R_px": 0,
+    "R_top_px": 0,
+    "R_side_px": 0,
+    "R_unlabelled_px": 0
+   }
+  },
+  "baseline_eta": {
+   "6": {
+    "LDR_lum": null
+   },
+   "3": {
+    "LDR_lum": null
+   }
+  },
+  "positive_control_b3": {
+   "reason": "components invalid/missing, registration failed, or no geometric-shadow pixels",
+   "pass": false
+  },
+  "component_decomposition_valid": false,
+  "b6_component_deltas": {},
+  "dark_location": {
+   "6": {
+    "registered": false,
+    "dark_px": 0,
+    "R_px": 0,
+    "D": null,
+    "dY_mean_R": NaN,
+    "dHdr_mean_R": NaN,
+    "eta_Hdr_hidden": null,
+    "figure_error": "IndexError('index -1 is out of bounds for axis 0 with size 0')"
+   },
+   "3": {
+    "registered": false,
+    "dark_px": 0,
+    "R_px": 0,
+    "D": null,
+    "dY_mean_R": NaN,
+    "dHdr_mean_R": NaN,
+    "eta_Hdr_hidden": null,
+    "figure_error": "IndexError('index -1 is out of bounds for axis 0 with size 0')"
+   }
+  }
+ }
+}

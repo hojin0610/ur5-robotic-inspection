@@ -1,0 +1,72 @@
+{
+ "scope": "T20/T21 geometry-side pose-application cost + reconstructed A (no double-count); GUI running concurrently (CPU articulation ops)",
+ "host": {
+  "python": "3.12.13",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "machine": "x86_64",
+  "numpy": "2.3.1",
+  "cpu_count": 32,
+  "scipy": "1.17.0",
+  "usd": "(0, 25, 11)",
+  "simulation_app_loaded": true,
+  "cpu_model": "Intel(R) Core(TM) i9-14900KF",
+  "gpu": "NVIDIA GeForce RTX 4070 Ti, 595.99.02, 12282 MiB",
+  "cpu_governor": "powersave",
+  "thread_env": {
+   "OMP_NUM_THREADS": null,
+   "OPENBLAS_NUM_THREADS": "16",
+   "MKL_NUM_THREADS": null
+  }
+ },
+ "n_configs": 200,
+ "gui_concurrent": true,
+ "geometry_pose_application_set_branch_20update": {
+  "mean_ms": 110.3741,
+  "median_ms": 109.9116,
+  "sd_ms": 5.2819,
+  "min_ms": 99.4695,
+  "max_ms": 134.2654,
+  "n": 200
+ },
+ "joint_readback": {
+  "mean_ms": 0.0978,
+  "median_ms": 0.0859,
+  "sd_ms": 0.0202,
+  "min_ms": 0.0769,
+  "max_ms": 0.2001,
+  "n": 200
+ },
+ "note_229ms": "the earlier 229 ms was the RENDER pipeline set_q (42 kit.update), already inside render_vis; it is NOT added to the geometry side. This script measures the GEOMETRY pipeline set_branch (20 kit.update).",
+ "render_per_branch_s": 15.6754,
+ "render_components_s": {
+  "render_vis": 14.0198,
+  "render_hid_shared": 13.2447,
+  "render_hid_per_branch_div8": 1.6556,
+  "image": 0.001257
+ },
+ "geometry_eval_frozen_s": {
+  "frozen": 3.329,
+  "opt": 1.095,
+  "raytest": 0.493
+ },
+ "t_IK_per_branch_s": 0.2067,
+ "t_filter_per_branch_s": 0.000922,
+ "reconstructed_A": {
+  "frozen": {
+   "t_geometry_incl_geom_pose_s": 3.4394,
+   "A_optical": 4.56,
+   "A_total": 4.36
+  },
+  "opt": {
+   "t_geometry_incl_geom_pose_s": 1.2054,
+   "A_optical": 13.01,
+   "A_total": 11.24
+  },
+  "raytest": {
+   "t_geometry_incl_geom_pose_s": 0.6034,
+   "A_optical": 25.98,
+   "A_total": 19.59
+  }
+ }
+}

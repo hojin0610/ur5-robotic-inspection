@@ -1,0 +1,555 @@
+{
+ "candidates": 980,
+ "eligible": 960,
+ "placements": 123,
+ "hard": 120,
+ "selections_changed_vs_capsule_rules": {
+  "Pose": 0,
+  "Collision": 1,
+  "Occ": 13,
+  "Occ+Collision": 3
+ },
+ "observations": {
+  "placement_light_rule": 2952,
+  "measurable_D": 2880,
+  "distinct_combinations": 1698,
+  "from_original_rendering": 1650,
+  "from_additional_sessions": 48,
+  "additional_rows_unused": 0
+ },
+ "table_A5": {
+  "Pose": {
+   "all": 86,
+   "hard": 83,
+   "identical_under_all_lights": true
+  },
+  "Collision": {
+   "all": 120,
+   "hard": 117,
+   "identical_under_all_lights": true
+  },
+  "Occ": {
+   "all": 123,
+   "hard": 120,
+   "identical_under_all_lights": true
+  },
+  "Occ+Collision": {
+   "all": 123,
+   "hard": 120,
+   "identical_under_all_lights": true
+  }
+ },
+ "exp2_hard_paired_occ_collision_vs_pose": {
+  "n": 120,
+  "delta_pp": 30.8,
+  "ci95_pp": [
+   22.5,
+   39.2
+  ]
+ },
+ "table_A6": {
+  "G1": {
+   "n_pairs": 111,
+   "mean_delta_D": 0.1265,
+   "ci95": [
+    0.0293,
+    0.2211
+   ],
+   "mean_D_measurable": {
+    "Pose": 0.4931,
+    "Collision": 0.3406,
+    "Occ": 0.351,
+    "Occ+Collision": 0.3253
+   },
+   "n_measurable": {
+    "Pose": 111,
+    "Collision": 123,
+    "Occ": 123,
+    "Occ+Collision": 123
+   },
+   "gains": 26,
+   "losses": 16,
+   "p_holm": 1.0
+  },
+  "G2": {
+   "n_pairs": 111,
+   "mean_delta_D": 0.0598,
+   "ci95": [
+    0.0173,
+    0.1066
+   ],
+   "mean_D_measurable": {
+    "Pose": 0.1153,
+    "Collision": 0.0566,
+    "Occ": 0.0548,
+    "Occ+Collision": 0.0487
+   },
+   "n_measurable": {
+    "Pose": 111,
+    "Collision": 123,
+    "Occ": 123,
+    "Occ+Collision": 123
+   },
+   "gains": 17,
+   "losses": 4,
+   "p_holm": 0.10796070098876953
+  },
+  "G3": {
+   "n_pairs": 111,
+   "mean_delta_D": 0.0276,
+   "ci95": [
+    -0.0155,
+    0.0746
+   ],
+   "mean_D_measurable": {
+    "Pose": 0.057,
+    "Collision": 0.0226,
+    "Occ": 0.0265,
+    "Occ+Collision": 0.0146
+   },
+   "n_measurable": {
+    "Pose": 111,
+    "Collision": 123,
+    "Occ": 123,
+    "Occ+Collision": 123
+   },
+   "gains": 6,
+   "losses": 5,
+   "p_holm": 1.0
+  },
+  "G4": {
+   "n_pairs": 111,
+   "mean_delta_D": 0.1353,
+   "ci95": [
+    0.0375,
+    0.2297
+   ],
+   "mean_D_measurable": {
+    "Pose": 0.4886,
+    "Collision": 0.3308,
+    "Occ": 0.3384,
+    "Occ+Collision": 0.3154
+   },
+   "n_measurable": {
+    "Pose": 111,
+    "Collision": 123,
+    "Occ": 123,
+    "Occ+Collision": 123
+   },
+   "gains": 27,
+   "losses": 16,
+   "p_holm": 1.0
+  },
+  "S1": {
+   "n_pairs": 111,
+   "mean_delta_D": 0.1101,
+   "ci95": [
+    0.0216,
+    0.1981
+   ],
+   "mean_D_measurable": {
+    "Pose": 0.4771,
+    "Collision": 0.3302,
+    "Occ": 0.347,
+    "Occ+Collision": 0.3159
+   },
+   "n_measurable": {
+    "Pose": 111,
+    "Collision": 123,
+    "Occ": 123,
+    "Occ+Collision": 123
+   },
+   "gains": 16,
+   "losses": 15,
+   "p_holm": 1.0
+  },
+  "S2": {
+   "n_pairs": 111,
+   "mean_delta_D": 0.0991,
+   "ci95": [
+    0.0513,
+    0.1527
+   ],
+   "mean_D_measurable": {
+    "Pose": 0.1317,
+    "Collision": 0.0246,
+    "Occ": 0.0295,
+    "Occ+Collision": 0.0245
+   },
+   "n_measurable": {
+    "Pose": 111,
+    "Collision": 123,
+    "Occ": 123,
+    "Occ+Collision": 123
+   },
+   "gains": 18,
+   "losses": 3,
+   "p_holm": 0.023834228515625
+  }
+ },
+ "binary_tests_holm18": [
+  {
+   "light": "G1",
+   "contrast": "Collision vs Pose",
+   "gains": 27,
+   "losses": 23,
+   "p_exact": 0.6718110337653656,
+   "p_holm": 1.0
+  },
+  {
+   "light": "G1",
+   "contrast": "Occ vs Pose",
+   "gains": 26,
+   "losses": 16,
+   "p_exact": 0.16414940178310644,
+   "p_holm": 1.0
+  },
+  {
+   "light": "G1",
+   "contrast": "Occ+Collision vs Pose",
+   "gains": 28,
+   "losses": 22,
+   "p_exact": 0.47988766169832786,
+   "p_holm": 1.0
+  },
+  {
+   "light": "G2",
+   "contrast": "Collision vs Pose",
+   "gains": 15,
+   "losses": 4,
+   "p_exact": 0.0192108154296875,
+   "p_holm": 0.2497406005859375
+  },
+  {
+   "light": "G2",
+   "contrast": "Occ vs Pose",
+   "gains": 17,
+   "losses": 4,
+   "p_exact": 0.007197380065917969,
+   "p_holm": 0.10796070098876953
+  },
+  {
+   "light": "G2",
+   "contrast": "Occ+Collision vs Pose",
+   "gains": 15,
+   "losses": 3,
+   "p_exact": 0.007537841796875,
+   "p_holm": 0.10796070098876953
+  },
+  {
+   "light": "G3",
+   "contrast": "Collision vs Pose",
+   "gains": 5,
+   "losses": 2,
+   "p_exact": 0.453125,
+   "p_holm": 1.0
+  },
+  {
+   "light": "G3",
+   "contrast": "Occ vs Pose",
+   "gains": 6,
+   "losses": 5,
+   "p_exact": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "light": "G3",
+   "contrast": "Occ+Collision vs Pose",
+   "gains": 6,
+   "losses": 2,
+   "p_exact": 0.2890625,
+   "p_holm": 1.0
+  },
+  {
+   "light": "G4",
+   "contrast": "Collision vs Pose",
+   "gains": 28,
+   "losses": 23,
+   "p_exact": 0.5758493477318467,
+   "p_holm": 1.0
+  },
+  {
+   "light": "G4",
+   "contrast": "Occ vs Pose",
+   "gains": 27,
+   "losses": 16,
+   "p_exact": 0.12628947438543037,
+   "p_holm": 1.0
+  },
+  {
+   "light": "G4",
+   "contrast": "Occ+Collision vs Pose",
+   "gains": 29,
+   "losses": 22,
+   "p_exact": 0.4010619910279374,
+   "p_holm": 1.0
+  },
+  {
+   "light": "S1",
+   "contrast": "Collision vs Pose",
+   "gains": 25,
+   "losses": 17,
+   "p_exact": 0.27995623852893914,
+   "p_holm": 1.0
+  },
+  {
+   "light": "S1",
+   "contrast": "Occ vs Pose",
+   "gains": 16,
+   "losses": 15,
+   "p_exact": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "light": "S1",
+   "contrast": "Occ+Collision vs Pose",
+   "gains": 26,
+   "losses": 16,
+   "p_exact": 0.16414940178310644,
+   "p_holm": 1.0
+  },
+  {
+   "light": "S2",
+   "contrast": "Collision vs Pose",
+   "gains": 19,
+   "losses": 1,
+   "p_exact": 4.00543212890625e-05,
+   "p_holm": 0.000720977783203125
+  },
+  {
+   "light": "S2",
+   "contrast": "Occ vs Pose",
+   "gains": 18,
+   "losses": 3,
+   "p_exact": 0.0014896392822265625,
+   "p_holm": 0.023834228515625
+  },
+  {
+   "light": "S2",
+   "contrast": "Occ+Collision vs Pose",
+   "gains": 19,
+   "losses": 1,
+   "p_exact": 4.00543212890625e-05,
+   "p_holm": 0.000720977783203125
+  }
+ ],
+ "sensitivity": {
+  "eta_above_0p02": [
+   {
+    "key": "c001/G4/br3",
+    "D": 0.6088,
+    "D_three_repeats": 0.5877,
+    "class_retained": true
+   },
+   {
+    "key": "c013/G2/br0",
+    "D": 0.1631,
+    "D_three_repeats": 0.1543,
+    "class_retained": true
+   },
+   {
+    "key": "c022/G3/br0",
+    "D": 0.0198,
+    "D_three_repeats": 0.0107,
+    "class_retained": true
+   },
+   {
+    "key": "c054/G4/br0",
+    "D": 0.256,
+    "D_three_repeats": 0.1542,
+    "class_retained": true
+   },
+   {
+    "key": "c054/G4/br3",
+    "D": 0.2022,
+    "D_three_repeats": 0.1433,
+    "class_retained": true
+   },
+   {
+    "key": "c069/G4/br5",
+    "D": 0.9538,
+    "D_three_repeats": 0.9503,
+    "class_retained": true
+   },
+   {
+    "key": "c083/G2/br2",
+    "D": 0.4994,
+    "D_three_repeats": 0.4816,
+    "class_retained": true
+   }
+  ],
+  "n_eta_above_0p02": 7,
+  "holm18_excluding_noisy": [
+   {
+    "light": "G1",
+    "contrast": "Collision vs Pose",
+    "gains": 27,
+    "losses": 23,
+    "p_exact": 0.6718110337653656,
+    "p_holm": 1.0
+   },
+   {
+    "light": "G1",
+    "contrast": "Occ vs Pose",
+    "gains": 26,
+    "losses": 16,
+    "p_exact": 0.16414940178310644,
+    "p_holm": 1.0
+   },
+   {
+    "light": "G1",
+    "contrast": "Occ+Collision vs Pose",
+    "gains": 28,
+    "losses": 22,
+    "p_exact": 0.47988766169832786,
+    "p_holm": 1.0
+   },
+   {
+    "light": "G2",
+    "contrast": "Collision vs Pose",
+    "gains": 13,
+    "losses": 4,
+    "p_exact": 0.049041748046875,
+    "p_holm": 0.637542724609375
+   },
+   {
+    "light": "G2",
+    "contrast": "Occ vs Pose",
+    "gains": 15,
+    "losses": 4,
+    "p_exact": 0.0192108154296875,
+    "p_holm": 0.2881622314453125
+   },
+   {
+    "light": "G2",
+    "contrast": "Occ+Collision vs Pose",
+    "gains": 13,
+    "losses": 3,
+    "p_exact": 0.021270751953125,
+    "p_holm": 0.29779052734375
+   },
+   {
+    "light": "G3",
+    "contrast": "Collision vs Pose",
+    "gains": 5,
+    "losses": 2,
+    "p_exact": 0.453125,
+    "p_holm": 1.0
+   },
+   {
+    "light": "G3",
+    "contrast": "Occ vs Pose",
+    "gains": 6,
+    "losses": 5,
+    "p_exact": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "light": "G3",
+    "contrast": "Occ+Collision vs Pose",
+    "gains": 6,
+    "losses": 2,
+    "p_exact": 0.2890625,
+    "p_holm": 1.0
+   },
+   {
+    "light": "G4",
+    "contrast": "Collision vs Pose",
+    "gains": 27,
+    "losses": 22,
+    "p_exact": 0.5681724128491652,
+    "p_holm": 1.0
+   },
+   {
+    "light": "G4",
+    "contrast": "Occ vs Pose",
+    "gains": 26,
+    "losses": 16,
+    "p_exact": 0.16414940178310644,
+    "p_holm": 1.0
+   },
+   {
+    "light": "G4",
+    "contrast": "Occ+Collision vs Pose",
+    "gains": 28,
+    "losses": 21,
+    "p_exact": 0.3916029105474905,
+    "p_holm": 1.0
+   },
+   {
+    "light": "S1",
+    "contrast": "Collision vs Pose",
+    "gains": 25,
+    "losses": 17,
+    "p_exact": 0.27995623852893914,
+    "p_holm": 1.0
+   },
+   {
+    "light": "S1",
+    "contrast": "Occ vs Pose",
+    "gains": 16,
+    "losses": 15,
+    "p_exact": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "light": "S1",
+    "contrast": "Occ+Collision vs Pose",
+    "gains": 26,
+    "losses": 16,
+    "p_exact": 0.16414940178310644,
+    "p_holm": 1.0
+   },
+   {
+    "light": "S2",
+    "contrast": "Collision vs Pose",
+    "gains": 19,
+    "losses": 1,
+    "p_exact": 4.00543212890625e-05,
+    "p_holm": 0.000720977783203125
+   },
+   {
+    "light": "S2",
+    "contrast": "Occ vs Pose",
+    "gains": 18,
+    "losses": 3,
+    "p_exact": 0.0014896392822265625,
+    "p_holm": 0.023834228515625
+   },
+   {
+    "light": "S2",
+    "contrast": "Occ+Collision vs Pose",
+    "gains": 19,
+    "losses": 1,
+    "p_exact": 4.00543212890625e-05,
+    "p_holm": 0.000720977783203125
+   }
+  ],
+  "common_region_tau0p05": {
+   "G1": {
+    "n_pairs": 99,
+    "mean_delta_D": 0.1495
+   },
+   "G2": {
+    "n_pairs": 99,
+    "mean_delta_D": 0.0703
+   },
+   "G3": {
+    "n_pairs": 99,
+    "mean_delta_D": 0.0403
+   },
+   "G4": {
+    "n_pairs": 99,
+    "mean_delta_D": 0.1584
+   },
+   "S1": {
+    "n_pairs": 99,
+    "mean_delta_D": 0.1515
+   },
+   "S2": {
+    "n_pairs": 99,
+    "mean_delta_D": 0.1134
+   }
+  }
+ }
+}

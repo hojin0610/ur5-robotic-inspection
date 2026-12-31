@@ -1,0 +1,111 @@
+{
+  "source": "<archive>/inspection_exp1_samepose_20261031/runs/exp1_c5_20261124_151644_38161604/results/result.json",
+  "target_version": "C5_painted_steel_blue",
+  "note": "D_R = darkening_pixels / common_pixels (|R|=|M0 n M1|), per eq (6) and Exp3/Exp4. D_over_M0 = darkening_pixels / m0_pixels is what Exp1 render code stored (deflated by V for V<1). No re-render; recomputed from stored pixel counts. Verdicts unchanged.",
+  "branches": [
+    {
+      "branch_id": "br0",
+      "V": 1.0,
+      "darkening_pixels": 4,
+      "common_pixels_R": 23575,
+      "m0_pixels": 23575,
+      "D_over_M0_as_stored": 0.0002,
+      "D_R_eq6": 0.0002,
+      "shadow_free_eq6": true,
+      "shadow_free_asStored": true,
+      "verdict_changed": false,
+      "inspection_valid": true
+    },
+    {
+      "branch_id": "br1",
+      "V": 0.7108,
+      "darkening_pixels": 16591,
+      "common_pixels_R": 16754,
+      "m0_pixels": 23570,
+      "D_over_M0_as_stored": 0.7039,
+      "D_R_eq6": 0.9903,
+      "shadow_free_eq6": false,
+      "shadow_free_asStored": false,
+      "verdict_changed": false,
+      "inspection_valid": false
+    },
+    {
+      "branch_id": "br2",
+      "V": 1.0,
+      "darkening_pixels": 16550,
+      "common_pixels_R": 23574,
+      "m0_pixels": 23574,
+      "D_over_M0_as_stored": 0.702,
+      "D_R_eq6": 0.702,
+      "shadow_free_eq6": false,
+      "shadow_free_asStored": false,
+      "verdict_changed": false,
+      "inspection_valid": false
+    },
+    {
+      "branch_id": "br3",
+      "V": 1.0,
+      "darkening_pixels": 7,
+      "common_pixels_R": 23575,
+      "m0_pixels": 23575,
+      "D_over_M0_as_stored": 0.0003,
+      "D_R_eq6": 0.0003,
+      "shadow_free_eq6": true,
+      "shadow_free_asStored": true,
+      "verdict_changed": false,
+      "inspection_valid": true
+    },
+    {
+      "branch_id": "br4",
+      "V": 1.0,
+      "darkening_pixels": 16264,
+      "common_pixels_R": 23572,
+      "m0_pixels": 23572,
+      "D_over_M0_as_stored": 0.69,
+      "D_R_eq6": 0.69,
+      "shadow_free_eq6": false,
+      "shadow_free_asStored": false,
+      "verdict_changed": false,
+      "inspection_valid": false
+    },
+    {
+      "branch_id": "br5",
+      "V": 0.7291,
+      "darkening_pixels": 17024,
+      "common_pixels_R": 17185,
+      "m0_pixels": 23570,
+      "D_over_M0_as_stored": 0.7223,
+      "D_R_eq6": 0.9906,
+      "shadow_free_eq6": false,
+      "shadow_free_asStored": false,
+      "verdict_changed": false,
+      "inspection_valid": false
+    },
+    {
+      "branch_id": "br6",
+      "V": 0.7078,
+      "darkening_pixels": 16519,
+      "common_pixels_R": 16682,
+      "m0_pixels": 23570,
+      "D_over_M0_as_stored": 0.7008,
+      "D_R_eq6": 0.9902,
+      "shadow_free_eq6": false,
+      "shadow_free_asStored": false,
+      "verdict_changed": false,
+      "inspection_valid": false
+    },
+    {
+      "branch_id": "br7",
+      "V": 0.6915,
+      "darkening_pixels": 16136,
+      "common_pixels_R": 16299,
+      "m0_pixels": 23570,
+      "D_over_M0_as_stored": 0.6846,
+      "D_R_eq6": 0.99,
+      "shadow_free_eq6": false,
+      "shadow_free_asStored": false,
+      "verdict_changed": false,
+      "inspection_valid": false
+    }
+  ]
+}

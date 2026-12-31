@@ -1,0 +1,9 @@
+pass,draw,reason,ik_s,hard_filter_s,total_s
+warmup,6,not hard (capsule filter),4.38346741,0.003677714,4.387183993
+warmup,7,not hard (capsule filter),5.342482954,0.001970324,5.344483962
+rep1,6,not hard (capsule filter),4.3051069,0.003626038,4.308769169
+rep1,7,not hard (capsule filter),5.26042966,0.001870692,5.262330162
+rep2,6,not hard (capsule filter),4.30273319,0.003633122,4.306405334
+rep2,7,not hard (capsule filter),5.228864534,0.001835495,5.230729042
+rep3,6,not hard (capsule filter),4.315957424,0.003612394,4.319606019
+rep3,7,not hard (capsule filter),5.248244628,0.001856742,5.250130891

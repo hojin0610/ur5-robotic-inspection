@@ -1,0 +1,9 @@
+branch,O_blocked,O_rays,S_blocked,S_rays,O_first_hit_links,S_first_hit_from_target,camera_fk_err_mm,V,D,feasible
+br0,0,4,0,81,,,0.0,1.0,0.0002,True
+br1,2,4,81,81,upper_arm_link|forearm_link,upper_arm_link:59|forearm_link:22,0.0,0.7108,0.9903,False
+br2,0,4,54,81,,upper_arm_link:54,0.0,1.0,0.702,False
+br3,0,4,0,81,,,0.0,1.0,0.0003,True
+br4,0,4,54,81,,upper_arm_link:54,0.0,1.0,0.69,False
+br5,2,4,81,81,upper_arm_link|forearm_link,upper_arm_link:52|forearm_link:29,0.0,0.7291,0.9906,False
+br6,2,4,81,81,upper_arm_link|upper_arm_link,upper_arm_link:72|forearm_link:9,0.0,0.7078,0.9902,False
+br7,2,4,81,81,upper_arm_link|upper_arm_link,upper_arm_link:72|forearm_link:9,0.0,0.6915,0.99,False

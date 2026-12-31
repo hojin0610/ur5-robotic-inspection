@@ -1,0 +1,232 @@
+{
+ "scope": "T9 co-visibility corrected: common-region D measurable iff R_i superset of C (|R_i\u2229C|=|C|) and |C|>=500; occluded px never counted; K_pass primary; no re-render",
+ "host": {
+  "python": "3.12.13",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "machine": "x86_64",
+  "numpy": "2.3.1",
+  "cpu_count": 32,
+  "scipy": "1.17.0",
+  "usd": null,
+  "simulation_app_loaded": false,
+  "cpu_model": "Intel(R) Core(TM) i9-14900KF",
+  "gpu": "NVIDIA GeForce RTX 4070 Ti, 595.99.02, 12282 MiB",
+  "cpu_governor": "powersave",
+  "thread_env": {
+   "OMP_NUM_THREADS": null,
+   "OPENBLAS_NUM_THREADS": null,
+   "MKL_NUM_THREADS": null
+  }
+ },
+ "floor_px": 500,
+ "measurable_definition": "|R_i \u2229 C| == |C| AND |C|>=500 AND status ok",
+ "kpass_reference_invariants": {
+  "n_obs": 258,
+  "succ_R": 120,
+  "succ_C": 120,
+  "flips": 0,
+  "all_covis_eq_1": true
+ },
+ "table9_frozen_picks": {
+  "R": {
+   "G1": {
+    "pose": {
+     "success": 9,
+     "measurable": 23,
+     "n_total": 25
+    },
+    "occ": {
+     "success": 13,
+     "measurable": 25,
+     "n_total": 25
+    },
+    "shadow": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    },
+    "full": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    }
+   },
+   "S1": {
+    "pose": {
+     "success": 9,
+     "measurable": 23,
+     "n_total": 25
+    },
+    "occ": {
+     "success": 12,
+     "measurable": 25,
+     "n_total": 25
+    },
+    "shadow": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    },
+    "full": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    }
+   }
+  },
+  "C_strict": {
+   "G1": {
+    "pose": {
+     "success": 9,
+     "measurable": 18,
+     "n_total": 25
+    },
+    "occ": {
+     "success": 13,
+     "measurable": 24,
+     "n_total": 25
+    },
+    "shadow": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    },
+    "full": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    }
+   },
+   "S1": {
+    "pose": {
+     "success": 9,
+     "measurable": 18,
+     "n_total": 25
+    },
+    "occ": {
+     "success": 12,
+     "measurable": 24,
+     "n_total": 25
+    },
+    "shadow": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    },
+    "full": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    }
+   }
+  },
+  "C_aux095": {
+   "G1": {
+    "pose": {
+     "success": 9,
+     "measurable": 19,
+     "n_total": 25
+    },
+    "occ": {
+     "success": 13,
+     "measurable": 25,
+     "n_total": 25
+    },
+    "shadow": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    },
+    "full": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    }
+   },
+   "S1": {
+    "pose": {
+     "success": 9,
+     "measurable": 19,
+     "n_total": 25
+    },
+    "occ": {
+     "success": 12,
+     "measurable": 25,
+     "n_total": 25
+    },
+    "shadow": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    },
+    "full": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    }
+   }
+  },
+  "C_aux099": {
+   "G1": {
+    "pose": {
+     "success": 9,
+     "measurable": 18,
+     "n_total": 25
+    },
+    "occ": {
+     "success": 13,
+     "measurable": 24,
+     "n_total": 25
+    },
+    "shadow": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    },
+    "full": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    }
+   },
+   "S1": {
+    "pose": {
+     "success": 9,
+     "measurable": 18,
+     "n_total": 25
+    },
+    "occ": {
+     "success": 12,
+     "measurable": 24,
+     "n_total": 25
+    },
+    "shadow": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    },
+    "full": {
+     "success": 24,
+     "measurable": 25,
+     "n_total": 25
+    }
+   }
+  }
+ },
+ "stored_reference_combined": {
+  "G1": {
+   "pose": 9,
+   "occ": 14,
+   "shadow": 25,
+   "full": 25
+  },
+  "S1": {
+   "pose": 9,
+   "occ": 12,
+   "shadow": 24,
+   "full": 24
+  }
+ },
+ "note": "auxiliary C_aux095/099 use per-candidate visible region (R_i\u2229C) with covis>=thr; occluded px excluded; distinct from strict same-region comparison"
+}
